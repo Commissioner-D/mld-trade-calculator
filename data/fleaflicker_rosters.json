@@ -133,6 +133,12 @@
   },
   {
     "team": "Tegetthoff Admirals",
+    "player_name": "Antonio Johnson",
+    "position": "S",
+    "roster_group": null
+  },
+  {
+    "team": "Tegetthoff Admirals",
     "player_name": "Kam Curl",
     "position": "S",
     "roster_group": null
@@ -153,12 +159,6 @@
     "team": "Tegetthoff Admirals",
     "player_name": "Travon Walker",
     "position": "EDR",
-    "roster_group": null
-  },
-  {
-    "team": "Tegetthoff Admirals",
-    "player_name": "Derrick Harmon",
-    "position": "IL",
     "roster_group": null
   },
   {
@@ -283,7 +283,7 @@
   },
   {
     "team": "Semmel Warriors",
-    "player_name": "Malaki Starks",
+    "player_name": "Javon Bullard",
     "position": "S",
     "roster_group": null
   },
@@ -301,7 +301,7 @@
   },
   {
     "team": "Semmel Warriors",
-    "player_name": "Quay Walker",
+    "player_name": "Omar Speights",
     "position": "LB",
     "roster_group": null
   },
@@ -315,12 +315,6 @@
     "team": "Semmel Warriors",
     "player_name": "Nick Bosa",
     "position": "EDR",
-    "roster_group": null
-  },
-  {
-    "team": "Semmel Warriors",
-    "player_name": "Deshaun Watson",
-    "position": "QB",
     "roster_group": null
   },
   {
@@ -373,7 +367,13 @@
   },
   {
     "team": "Semmel Warriors",
-    "player_name": "Javon Bullard",
+    "player_name": "Malaki Starks",
+    "position": "S",
+    "roster_group": null
+  },
+  {
+    "team": "Semmel Warriors",
+    "player_name": "Jalen Thompson",
     "position": "S",
     "roster_group": null
   },
@@ -391,8 +391,14 @@
   },
   {
     "team": "Semmel Warriors",
-    "player_name": "Omar Speights",
+    "player_name": "Quay Walker",
     "position": "LB",
+    "roster_group": null
+  },
+  {
+    "team": "Semmel Warriors",
+    "player_name": "Deshaun Watson",
+    "position": "QB",
     "roster_group": null
   },
   {
@@ -411,12 +417,6 @@
     "team": "Semmel Warriors",
     "player_name": "Ricky Pearsall",
     "position": "WR",
-    "roster_group": null
-  },
-  {
-    "team": "Semmel Warriors",
-    "player_name": "Jalen Thompson",
-    "position": "S",
     "roster_group": null
   },
   {
@@ -463,7 +463,13 @@
   },
   {
     "team": "Pumpkin Seed Oilers",
-    "player_name": "Jaydon Blue",
+    "player_name": "Anthony Tyus",
+    "position": "RB",
+    "roster_group": null
+  },
+  {
+    "team": "Pumpkin Seed Oilers",
+    "player_name": "Ameer Abdullah",
     "position": "RB",
     "roster_group": null
   },
@@ -483,6 +489,12 @@
     "team": "Pumpkin Seed Oilers",
     "player_name": "Savion Williams",
     "position": "WR",
+    "roster_group": null
+  },
+  {
+    "team": "Pumpkin Seed Oilers",
+    "player_name": "Bauer Sharp",
+    "position": "TE",
     "roster_group": null
   },
   {
@@ -583,8 +595,8 @@
   },
   {
     "team": "Pumpkin Seed Oilers",
-    "player_name": "Hezekiah Masses",
-    "position": "CB",
+    "player_name": "Max Klare",
+    "position": "TE",
     "roster_group": null
   },
   {
@@ -607,19 +619,7 @@
   },
   {
     "team": "Pumpkin Seed Oilers",
-    "player_name": "Zion Young",
-    "position": "EDR",
-    "roster_group": null
-  },
-  {
-    "team": "Pumpkin Seed Oilers",
     "player_name": "Branson Combs",
-    "position": "LB",
-    "roster_group": null
-  },
-  {
-    "team": "Pumpkin Seed Oilers",
-    "player_name": "Tommy Eichenberg",
     "position": "LB",
     "roster_group": null
   },
@@ -667,12 +667,6 @@
   },
   {
     "team": "Pumpkin Seed Oilers",
-    "player_name": "Max Klare",
-    "position": "TE",
-    "roster_group": null
-  },
-  {
-    "team": "Pumpkin Seed Oilers",
     "player_name": "Craig Woodson",
     "position": "S",
     "roster_group": null
@@ -681,6 +675,12 @@
     "team": "Pumpkin Seed Oilers",
     "player_name": "Robert Spears-Jennings",
     "position": "S",
+    "roster_group": null
+  },
+  {
+    "team": "Pumpkin Seed Oilers",
+    "player_name": "Zion Young",
+    "position": "EDR",
     "roster_group": null
   },
   {
@@ -775,12 +775,6 @@
   },
   {
     "team": "Graz Trash Pandas",
-    "player_name": "Drew Lock",
-    "position": "QB",
-    "roster_group": null
-  },
-  {
-    "team": "Graz Trash Pandas",
     "player_name": "Ashton Jeanty",
     "position": "RB",
     "roster_group": null
@@ -794,6 +788,12 @@
   {
     "team": "Graz Trash Pandas",
     "player_name": "Keenan Allen",
+    "position": "WR",
+    "roster_group": null
+  },
+  {
+    "team": "Graz Trash Pandas",
+    "player_name": "Michael Pittman",
     "position": "WR",
     "roster_group": null
   },
@@ -841,7 +841,7 @@
   },
   {
     "team": "Graz Trash Pandas",
-    "player_name": "Justin Strnad",
+    "player_name": "Tyrel Dodson",
     "position": "LB",
     "roster_group": null
   },
@@ -859,8 +859,8 @@
   },
   {
     "team": "Graz Trash Pandas",
-    "player_name": "Michael Pittman",
-    "position": "WR",
+    "player_name": "Drew Lock",
+    "position": "QB",
     "roster_group": null
   },
   {
@@ -919,13 +919,13 @@
   },
   {
     "team": "Vienna Seahawks",
-    "player_name": "Kimani Vidal",
+    "player_name": "Corey Kiner",
     "position": "RB",
     "roster_group": null
   },
   {
     "team": "Vienna Seahawks",
-    "player_name": "Corey Kiner",
+    "player_name": "Raheim Sanders",
     "position": "RB",
     "roster_group": null
   },
@@ -937,19 +937,19 @@
   },
   {
     "team": "Vienna Seahawks",
-    "player_name": "Malik Washington",
-    "position": "WR",
-    "roster_group": null
-  },
-  {
-    "team": "Vienna Seahawks",
-    "player_name": "Rashod Bateman",
+    "player_name": "Courtland Sutton",
     "position": "WR",
     "roster_group": null
   },
   {
     "team": "Vienna Seahawks",
     "player_name": "Chig Okonkwo",
+    "position": "TE",
+    "roster_group": null
+  },
+  {
+    "team": "Vienna Seahawks",
+    "player_name": "AJ Barner",
     "position": "TE",
     "roster_group": null
   },
@@ -1015,19 +1015,13 @@
   },
   {
     "team": "Vienna Seahawks",
-    "player_name": "Raheim Sanders",
-    "position": "RB",
-    "roster_group": null
-  },
-  {
-    "team": "Vienna Seahawks",
     "player_name": "Trevor Etienne",
     "position": "RB",
     "roster_group": null
   },
   {
     "team": "Vienna Seahawks",
-    "player_name": "Courtland Sutton",
+    "player_name": "Rashod Bateman",
     "position": "WR",
     "roster_group": null
   },
@@ -1035,12 +1029,6 @@
     "team": "Vienna Seahawks",
     "player_name": "Tory Horton",
     "position": "WR",
-    "roster_group": null
-  },
-  {
-    "team": "Vienna Seahawks",
-    "player_name": "AJ Barner",
-    "position": "TE",
     "roster_group": null
   },
   {
@@ -1069,8 +1057,20 @@
   },
   {
     "team": "Vienna Seahawks",
+    "player_name": "Kimani Vidal",
+    "position": "RB",
+    "roster_group": null
+  },
+  {
+    "team": "Vienna Seahawks",
     "player_name": "Brian Robinson",
     "position": "RB",
+    "roster_group": null
+  },
+  {
+    "team": "Vienna Seahawks",
+    "player_name": "Malik Washington",
+    "position": "WR",
     "roster_group": null
   },
   {
@@ -1231,25 +1231,31 @@
   },
   {
     "team": "Mühlviertl Raiders",
+    "player_name": "Colston Loveland",
+    "position": "TE",
+    "roster_group": null
+  },
+  {
+    "team": "Mühlviertl Raiders",
+    "player_name": "Tyler Higbee",
+    "position": "TE",
+    "roster_group": null
+  },
+  {
+    "team": "Mühlviertl Raiders",
     "player_name": "Jeremy Chinn",
     "position": "S",
     "roster_group": null
   },
   {
     "team": "Mühlviertl Raiders",
-    "player_name": "Chuck Clark",
+    "player_name": "Ar'Darius Washington",
     "position": "S",
     "roster_group": null
   },
   {
     "team": "Mühlviertl Raiders",
     "player_name": "Antoine Winfield",
-    "position": "S",
-    "roster_group": null
-  },
-  {
-    "team": "Mühlviertl Raiders",
-    "player_name": "Tyler Nubin",
     "position": "S",
     "roster_group": null
   },
@@ -1287,12 +1293,6 @@
     "team": "Mühlviertl Raiders",
     "player_name": "Alec Pierce",
     "position": "WR",
-    "roster_group": null
-  },
-  {
-    "team": "Mühlviertl Raiders",
-    "player_name": "Colston Loveland",
-    "position": "TE",
     "roster_group": null
   },
   {
@@ -1339,13 +1339,7 @@
   },
   {
     "team": "Gries Goats",
-    "player_name": "Cam Skattebo",
-    "position": "RB",
-    "roster_group": null
-  },
-  {
-    "team": "Gries Goats",
-    "player_name": "Saquon Barkley",
+    "player_name": "Ollie Gordon",
     "position": "RB",
     "roster_group": null
   },
@@ -1369,6 +1363,12 @@
   },
   {
     "team": "Gries Goats",
+    "player_name": "Stefon Diggs",
+    "position": "WR",
+    "roster_group": null
+  },
+  {
+    "team": "Gries Goats",
     "player_name": "Sam LaPorta",
     "position": "TE",
     "roster_group": null
@@ -1377,6 +1377,12 @@
     "team": "Gries Goats",
     "player_name": "Chris Boswell",
     "position": "K",
+    "roster_group": null
+  },
+  {
+    "team": "Gries Goats",
+    "player_name": "Chris Johnson",
+    "position": "CB",
     "roster_group": null
   },
   {
@@ -1393,14 +1399,14 @@
   },
   {
     "team": "Gries Goats",
-    "player_name": "A.J. Haulcy",
-    "position": "S",
+    "player_name": "Jalen Redmond",
+    "position": "IL",
     "roster_group": null
   },
   {
     "team": "Gries Goats",
-    "player_name": "Will Anderson",
-    "position": "EDR",
+    "player_name": "DeForest Buckner",
+    "position": "IL",
     "roster_group": null
   },
   {
@@ -1417,26 +1423,20 @@
   },
   {
     "team": "Gries Goats",
-    "player_name": "Maxx Crosby",
-    "position": "EDR",
-    "roster_group": null
-  },
-  {
-    "team": "Gries Goats",
     "player_name": "Brock Purdy",
     "position": "QB",
     "roster_group": null
   },
   {
     "team": "Gries Goats",
-    "player_name": "Ollie Gordon",
+    "player_name": "Cam Skattebo",
     "position": "RB",
     "roster_group": null
   },
   {
     "team": "Gries Goats",
-    "player_name": "Stefon Diggs",
-    "position": "WR",
+    "player_name": "Saquon Barkley",
+    "position": "RB",
     "roster_group": null
   },
   {
@@ -1465,14 +1465,20 @@
   },
   {
     "team": "Gries Goats",
-    "player_name": "Jalen Redmond",
-    "position": "IL",
+    "player_name": "Dante Trader",
+    "position": "S",
     "roster_group": null
   },
   {
     "team": "Gries Goats",
-    "player_name": "DeForest Buckner",
-    "position": "IL",
+    "player_name": "Will Anderson",
+    "position": "EDR",
+    "roster_group": null
+  },
+  {
+    "team": "Gries Goats",
+    "player_name": "Maxx Crosby",
+    "position": "EDR",
     "roster_group": null
   },
   {
@@ -1513,20 +1519,14 @@
   },
   {
     "team": "Gries Goats",
-    "player_name": "Dante Trader",
-    "position": "S",
-    "roster_group": null
-  },
-  {
-    "team": "Gries Goats",
     "player_name": "Adam Randall",
     "position": "RB",
     "roster_group": null
   },
   {
     "team": "Gries Goats",
-    "player_name": "Chris Johnson",
-    "position": "CB",
+    "player_name": "A.J. Haulcy",
+    "position": "S",
     "roster_group": null
   },
   {
@@ -1669,12 +1669,6 @@
   },
   {
     "team": "Styrian Sombreros",
-    "player_name": "David Njoku",
-    "position": "TE",
-    "roster_group": null
-  },
-  {
-    "team": "Styrian Sombreros",
     "player_name": "Dane Belton",
     "position": "S",
     "roster_group": null
@@ -1693,7 +1687,19 @@
   },
   {
     "team": "Styrian Sombreros",
+    "player_name": "Ethan Burke",
+    "position": "EDR",
+    "roster_group": null
+  },
+  {
+    "team": "Styrian Sombreros",
     "player_name": "T.J. Edwards",
+    "position": "LB",
+    "roster_group": null
+  },
+  {
+    "team": "Styrian Sombreros",
+    "player_name": "Devin White",
     "position": "LB",
     "roster_group": null
   },
@@ -2311,13 +2317,13 @@
   },
   {
     "team": "AlohaHe",
-    "player_name": "Sione Vaki",
+    "player_name": "Dylan Sampson",
     "position": "RB",
     "roster_group": null
   },
   {
     "team": "AlohaHe",
-    "player_name": "Dylan Sampson",
+    "player_name": "Sean Tucker",
     "position": "RB",
     "roster_group": null
   },
@@ -2365,13 +2371,13 @@
   },
   {
     "team": "AlohaHe",
-    "player_name": "Derrick Barnes",
+    "player_name": "DeMarvion Overshown",
     "position": "LB",
     "roster_group": null
   },
   {
     "team": "AlohaHe",
-    "player_name": "DeMarvion Overshown",
+    "player_name": "Bobby Wagner",
     "position": "LB",
     "roster_group": null
   },
@@ -2397,12 +2403,6 @@
     "team": "AlohaHe",
     "player_name": "Derwin James",
     "position": "S",
-    "roster_group": null
-  },
-  {
-    "team": "AlohaHe",
-    "player_name": "Jake Hansen",
-    "position": "LB",
     "roster_group": null
   },
   {
@@ -2437,7 +2437,7 @@
   },
   {
     "team": "New Fernitz Dudemeisters",
-    "player_name": "Fernando Mendoza",
+    "player_name": "Tommy DeVito",
     "position": "QB",
     "roster_group": null
   },
@@ -2527,7 +2527,7 @@
   },
   {
     "team": "New Fernitz Dudemeisters",
-    "player_name": "Tua Tagovailoa",
+    "player_name": "Fernando Mendoza",
     "position": "QB",
     "roster_group": null
   },
@@ -3133,7 +3133,7 @@
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Ryan Fitzgerald",
+    "player_name": "Dominic Zvada",
     "position": "K",
     "roster_group": null
   },
@@ -3187,13 +3187,19 @@
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "DJ Giddens",
-    "position": "RB",
+    "player_name": "Spencer Rattler",
+    "position": "QB",
     "roster_group": null
   },
   {
     "team": "Graz Moeflers",
     "player_name": "Myles Price",
+    "position": "WR",
+    "roster_group": null
+  },
+  {
+    "team": "Graz Moeflers",
+    "player_name": "Devaughn Vele",
     "position": "WR",
     "roster_group": null
   },
@@ -3206,12 +3212,6 @@
   {
     "team": "Graz Moeflers",
     "player_name": "Brian Thomas",
-    "position": "WR",
-    "roster_group": null
-  },
-  {
-    "team": "Graz Moeflers",
-    "player_name": "Max Hurleman",
     "position": "WR",
     "roster_group": null
   },
@@ -3433,6 +3433,12 @@
   },
   {
     "team": "Stehbuffet Seagulls",
+    "player_name": "Tee Higgins",
+    "position": "WR",
+    "roster_group": null
+  },
+  {
+    "team": "Stehbuffet Seagulls",
     "player_name": "Jakobi Meyers",
     "position": "WR",
     "roster_group": null
@@ -3463,8 +3469,8 @@
   },
   {
     "team": "Stehbuffet Seagulls",
-    "player_name": "Leonard Williams",
-    "position": "IL",
+    "player_name": "DJ Wonnum",
+    "position": "EDR",
     "roster_group": null
   },
   {
@@ -3475,20 +3481,8 @@
   },
   {
     "team": "Stehbuffet Seagulls",
-    "player_name": "CJ Allen",
-    "position": "LB",
-    "roster_group": null
-  },
-  {
-    "team": "Stehbuffet Seagulls",
     "player_name": "James Conner",
     "position": "RB",
-    "roster_group": null
-  },
-  {
-    "team": "Stehbuffet Seagulls",
-    "player_name": "Tee Higgins",
-    "position": "WR",
     "roster_group": null
   },
   {
@@ -3505,8 +3499,8 @@
   },
   {
     "team": "Stehbuffet Seagulls",
-    "player_name": "DJ Wonnum",
-    "position": "EDR",
+    "player_name": "Gracen Halton",
+    "position": "IL",
     "roster_group": null
   },
   {
@@ -3535,8 +3529,8 @@
   },
   {
     "team": "Stehbuffet Seagulls",
-    "player_name": "Gracen Halton",
-    "position": "IL",
+    "player_name": "CJ Allen",
+    "position": "LB",
     "roster_group": null
   }
 ]
