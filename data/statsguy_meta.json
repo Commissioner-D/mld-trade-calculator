@@ -1,7 +1,7 @@
 {
  "meta": {
-  "asOf": "2026-12-05T13:01:18.452Z",
-  "idpAsOf": "2026-12-05T13:01:18.452Z",
+  "asOf": "2026-12-06T13:01:15.660Z",
+  "idpAsOf": "2026-12-06T13:01:15.660Z",
   "format": "non_sf_dynasty",
   "idp": "std",
   "idpScoring": "tackle"
@@ -11,7 +11,7 @@
   "RB": 112,
   "WR": 152,
   "TE": 60,
-  "LB": 99,
+  "LB": 100,
   "DB": 65,
   "DL": 60
  },
@@ -21,8 +21,8 @@
   "passTd": "blend",
   "idp": "std",
   "idpScoring": "tackle",
-  "asOf": "2026-12-05T13:01:18.452Z",
-  "idpAsOf": "2026-12-05T13:01:18.452Z",
+  "asOf": "2026-12-06T13:01:15.660Z",
+  "idpAsOf": "2026-12-06T13:01:15.660Z",
   "total": 55,
   "limit": 1000,
   "offset": 0,
@@ -35,19 +35,19 @@
     "team": "BUF",
     "position": "QB",
     "positionRank": 1,
-    "value": 4964,
+    "value": 5013,
     "age": 30.5,
     "yearsExperience": 8
    },
    {
-    "rank": 20,
+    "rank": 19,
     "id": "6770",
     "name": "Joe Burrow",
     "url": "https://statsguyfantasy.com/player/joe-burrow-sfyixi",
     "team": "CIN",
     "position": "QB",
     "positionRank": 2,
-    "value": 3368,
+    "value": 3449,
     "age": 30,
     "yearsExperience": 6
    },
@@ -59,7 +59,7 @@
     "team": "CHI",
     "position": "QB",
     "positionRank": 3,
-    "value": 2645,
+    "value": 2675,
     "age": 25,
     "yearsExperience": 2
    }
