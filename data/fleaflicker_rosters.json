@@ -1393,6 +1393,12 @@
   },
   {
     "team": "Gries Goats",
+    "player_name": "Chris Johnson",
+    "position": "CB",
+    "roster_group": null
+  },
+  {
+    "team": "Gries Goats",
     "player_name": "Kool-Aid McKinstry",
     "position": "CB",
     "roster_group": null
@@ -1417,13 +1423,7 @@
   },
   {
     "team": "Gries Goats",
-    "player_name": "DeForest Buckner",
-    "position": "IL",
-    "roster_group": null
-  },
-  {
-    "team": "Gries Goats",
-    "player_name": "Demetrius Knight",
+    "player_name": "Del'Shawn Phillips",
     "position": "LB",
     "roster_group": null
   },
@@ -1471,12 +1471,6 @@
   },
   {
     "team": "Gries Goats",
-    "player_name": "Chris Johnson",
-    "position": "CB",
-    "roster_group": null
-  },
-  {
-    "team": "Gries Goats",
     "player_name": "Brandon Stephens",
     "position": "CB",
     "roster_group": null
@@ -1489,13 +1483,19 @@
   },
   {
     "team": "Gries Goats",
+    "player_name": "DeForest Buckner",
+    "position": "IL",
+    "roster_group": null
+  },
+  {
+    "team": "Gries Goats",
     "player_name": "Maxx Crosby",
     "position": "EDR",
     "roster_group": null
   },
   {
     "team": "Gries Goats",
-    "player_name": "Del'Shawn Phillips",
+    "player_name": "Demetrius Knight",
     "position": "LB",
     "roster_group": null
   },
@@ -1777,12 +1777,6 @@
   },
   {
     "team": "Ragnitz Couchpotatos",
-    "player_name": "Breece Hall",
-    "position": "RB",
-    "roster_group": null
-  },
-  {
-    "team": "Ragnitz Couchpotatos",
     "player_name": "Matthew Golden",
     "position": "WR",
     "roster_group": null
@@ -1790,6 +1784,12 @@
   {
     "team": "Ragnitz Couchpotatos",
     "player_name": "Ladd McConkey",
+    "position": "WR",
+    "roster_group": null
+  },
+  {
+    "team": "Ragnitz Couchpotatos",
+    "player_name": "Jordan Addison",
     "position": "WR",
     "roster_group": null
   },
@@ -1819,8 +1819,8 @@
   },
   {
     "team": "Ragnitz Couchpotatos",
-    "player_name": "Marcus Jones",
-    "position": "CB",
+    "player_name": "Talanoa Hufanga",
+    "position": "S",
     "roster_group": null
   },
   {
@@ -1843,8 +1843,20 @@
   },
   {
     "team": "Ragnitz Couchpotatos",
+    "player_name": "Justin Jefferson",
+    "position": "LB",
+    "roster_group": null
+  },
+  {
+    "team": "Ragnitz Couchpotatos",
     "player_name": "Baker Mayfield",
     "position": "QB",
+    "roster_group": null
+  },
+  {
+    "team": "Ragnitz Couchpotatos",
+    "player_name": "Breece Hall",
+    "position": "RB",
     "roster_group": null
   },
   {
@@ -1862,12 +1874,6 @@
   {
     "team": "Ragnitz Couchpotatos",
     "player_name": "Xavier Worthy",
-    "position": "WR",
-    "roster_group": null
-  },
-  {
-    "team": "Ragnitz Couchpotatos",
-    "player_name": "Jordan Addison",
     "position": "WR",
     "roster_group": null
   },
@@ -1891,6 +1897,12 @@
   },
   {
     "team": "Ragnitz Couchpotatos",
+    "player_name": "Marcus Jones",
+    "position": "CB",
+    "roster_group": null
+  },
+  {
+    "team": "Ragnitz Couchpotatos",
     "player_name": "Rasul Douglas",
     "position": "CB",
     "roster_group": null
@@ -1903,32 +1915,14 @@
   },
   {
     "team": "Ragnitz Couchpotatos",
-    "player_name": "Talanoa Hufanga",
-    "position": "S",
-    "roster_group": null
-  },
-  {
-    "team": "Ragnitz Couchpotatos",
     "player_name": "Jalen Pitre",
     "position": "S",
     "roster_group": null
   },
   {
     "team": "Ragnitz Couchpotatos",
-    "player_name": "Josh Sweat",
-    "position": "EDR",
-    "roster_group": null
-  },
-  {
-    "team": "Ragnitz Couchpotatos",
     "player_name": "Nakobe Dean",
     "position": "LB",
-    "roster_group": null
-  },
-  {
-    "team": "Ragnitz Couchpotatos",
-    "player_name": "Zach Sieler",
-    "position": "IL",
     "roster_group": null
   },
   {
@@ -1980,12 +1974,6 @@
     "roster_group": null
   },
   {
-    "team": "Ragnitz Couchpotatos",
-    "player_name": "Justin Jefferson",
-    "position": "LB",
-    "roster_group": null
-  },
-  {
     "team": "Purple Cobras",
     "player_name": "Jordan Love",
     "position": "QB",
@@ -2029,19 +2017,19 @@
   },
   {
     "team": "Purple Cobras",
-    "player_name": "Joey Slye",
+    "player_name": "Jason Myers",
     "position": "K",
     "roster_group": null
   },
   {
     "team": "Purple Cobras",
-    "player_name": "Nick Cross",
+    "player_name": "Kevin Winston",
     "position": "S",
     "roster_group": null
   },
   {
     "team": "Purple Cobras",
-    "player_name": "Brian Branch",
+    "player_name": "Nick Cross",
     "position": "S",
     "roster_group": null
   },
@@ -2065,7 +2053,7 @@
   },
   {
     "team": "Purple Cobras",
-    "player_name": "Abdul Carter",
+    "player_name": "Odafe Oweh",
     "position": "EDR",
     "roster_group": null
   },
@@ -2131,19 +2119,19 @@
   },
   {
     "team": "Purple Cobras",
-    "player_name": "Jason Myers",
-    "position": "K",
-    "roster_group": null
-  },
-  {
-    "team": "Purple Cobras",
-    "player_name": "Kevin Winston",
+    "player_name": "Brian Branch",
     "position": "S",
     "roster_group": null
   },
   {
     "team": "Purple Cobras",
     "player_name": "Jared Verse",
+    "position": "EDR",
+    "roster_group": null
+  },
+  {
+    "team": "Purple Cobras",
+    "player_name": "Abdul Carter",
     "position": "EDR",
     "roster_group": null
   },
@@ -2239,13 +2227,13 @@
   },
   {
     "team": "AlohaHe",
-    "player_name": "DeVonta Smith",
+    "player_name": "Mike Evans",
     "position": "WR",
     "roster_group": null
   },
   {
     "team": "AlohaHe",
-    "player_name": "Mike Evans",
+    "player_name": "DeVonta Smith",
     "position": "WR",
     "roster_group": null
   },
@@ -2881,7 +2869,7 @@
   },
   {
     "team": "Vienna BBB",
-    "player_name": "Jadarian Price",
+    "player_name": "RJ Harvey",
     "position": "RB",
     "roster_group": null
   },
@@ -2941,13 +2929,13 @@
   },
   {
     "team": "Vienna BBB",
-    "player_name": "Blake Cashman",
+    "player_name": "Dorian Williams",
     "position": "LB",
     "roster_group": null
   },
   {
     "team": "Vienna BBB",
-    "player_name": "Dorian Williams",
+    "player_name": "Kaden Elliss",
     "position": "LB",
     "roster_group": null
   },
@@ -3031,13 +3019,13 @@
   },
   {
     "team": "Vienna BBB",
-    "player_name": "Kaden Elliss",
+    "player_name": "Blake Cashman",
     "position": "LB",
     "roster_group": null
   },
   {
     "team": "Vienna BBB",
-    "player_name": "RJ Harvey",
+    "player_name": "Jadarian Price",
     "position": "RB",
     "roster_group": null
   },
@@ -3109,7 +3097,7 @@
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Lan Larison",
+    "player_name": "Ameer Abdullah",
     "position": "RB",
     "roster_group": null
   },
