@@ -1,7 +1,7 @@
 {
  "meta": {
-  "asOf": "2026-12-08T13:01:43.723Z",
-  "idpAsOf": "2026-12-08T13:01:43.723Z",
+  "asOf": "2026-12-09T13:01:26.316Z",
+  "idpAsOf": "2026-12-09T13:01:26.316Z",
   "format": "non_sf_dynasty",
   "idp": "std",
   "idpScoring": "tackle"
@@ -12,7 +12,7 @@
   "WR": 152,
   "TE": 60,
   "LB": 101,
-  "DB": 65,
+  "DB": 64,
   "DL": 60
  },
  "raw_sample": {
@@ -21,8 +21,8 @@
   "passTd": "blend",
   "idp": "std",
   "idpScoring": "tackle",
-  "asOf": "2026-12-08T13:01:43.723Z",
-  "idpAsOf": "2026-12-08T13:01:43.723Z",
+  "asOf": "2026-12-09T13:01:26.316Z",
+  "idpAsOf": "2026-12-09T13:01:26.316Z",
   "total": 55,
   "limit": 1000,
   "offset": 0,
@@ -35,31 +35,31 @@
     "team": "BUF",
     "position": "QB",
     "positionRank": 1,
-    "value": 5315,
-    "age": 30.5,
+    "value": 5129,
+    "age": 30.6,
     "yearsExperience": 8
    },
    {
-    "rank": 19,
+    "rank": 21,
     "id": "6770",
     "name": "Joe Burrow",
     "url": "https://statsguyfantasy.com/player/joe-burrow-sfyixi",
     "team": "CIN",
     "position": "QB",
     "positionRank": 2,
-    "value": 3729,
+    "value": 3519,
     "age": 30,
     "yearsExperience": 6
    },
    {
-    "rank": 33,
+    "rank": 35,
     "id": "11560",
     "name": "Caleb Williams",
     "url": "https://statsguyfantasy.com/player/caleb-williams-flfdak",
     "team": "CHI",
     "position": "QB",
     "positionRank": 3,
-    "value": 2841,
+    "value": 2718,
     "age": 25.1,
     "yearsExperience": 2
    }
