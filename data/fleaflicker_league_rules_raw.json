@@ -272,7 +272,8 @@
             "id": 3,
             "abbreviation": "Yd",
             "nameSingular": "Passing Yard",
-            "namePlural": "Passing Yards"
+            "namePlural": "Passing Yards",
+            "isAddable": true
           },
           "points": {
             "value": 1.0,
@@ -304,7 +305,8 @@
             "id": 5,
             "abbreviation": "TD",
             "nameSingular": "Passing TD",
-            "namePlural": "Passing TDs"
+            "namePlural": "Passing TDs",
+            "isAddable": true
           },
           "points": {
             "value": 4.0,
@@ -332,7 +334,8 @@
             "id": 4,
             "abbreviation": "2PC",
             "nameSingular": "2 Pt Conversion Passing",
-            "namePlural": "2 Pt Conversions Passing"
+            "namePlural": "2 Pt Conversions Passing",
+            "isAddable": true
           },
           "points": {
             "value": 2.0,
@@ -361,7 +364,8 @@
             "abbreviation": "INT",
             "nameSingular": "Interception",
             "namePlural": "Interceptions",
-            "lowerIsBetter": true
+            "lowerIsBetter": true,
+            "isAddable": true
           },
           "points": {
             "value": -2.0,
@@ -390,44 +394,51 @@
           "id": 2,
           "abbreviation": "Cmp",
           "nameSingular": "Passing Completion",
-          "namePlural": "Passing Completions"
+          "namePlural": "Passing Completions",
+          "isAddable": true
         },
         {
           "id": 166,
           "abbreviation": "Cmp20+",
           "nameSingular": "Passing Completion of 20+ Yards",
-          "namePlural": "Passing Completions of 20+ Yards"
+          "namePlural": "Passing Completions of 20+ Yards",
+          "isAddable": true
         },
         {
           "id": 167,
           "abbreviation": "Cmp40+",
           "nameSingular": "Passing Completion of 40+ Yards",
-          "namePlural": "Passing Completions of 40+ Yards"
+          "namePlural": "Passing Completions of 40+ Yards",
+          "isAddable": true
         },
         {
           "id": 168,
           "abbreviation": "Cmp60+",
           "nameSingular": "Passing Completion of 60+ Yards",
-          "namePlural": "Passing Completions of 60+ Yards"
+          "namePlural": "Passing Completions of 60+ Yards",
+          "isAddable": true
         },
         {
           "id": 1,
           "abbreviation": "Att",
           "nameSingular": "Passing Attempt",
-          "namePlural": "Passing Attempts"
+          "namePlural": "Passing Attempts",
+          "isAddable": true
         },
         {
           "id": 10,
           "abbreviation": "I",
           "nameSingular": "Incomplete Pass",
           "namePlural": "Incomplete Passes",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 145,
           "abbreviation": "Drp",
           "nameSingular": "Dropped Pass",
-          "namePlural": "Dropped Passes"
+          "namePlural": "Dropped Passes",
+          "isAddable": true
         },
         {
           "id": 12,
@@ -439,7 +450,8 @@
           "id": 3,
           "abbreviation": "Yd",
           "nameSingular": "Passing Yard",
-          "namePlural": "Passing Yards"
+          "namePlural": "Passing Yards",
+          "isAddable": true
         },
         {
           "id": 18,
@@ -451,48 +463,55 @@
           "id": 5,
           "abbreviation": "TD",
           "nameSingular": "Passing TD",
-          "namePlural": "Passing TDs"
+          "namePlural": "Passing TDs",
+          "isAddable": true
         },
         {
           "id": 6,
           "abbreviation": "TY",
           "nameSingular": "Passing TD",
           "namePlural": "Passing TDs",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 4,
           "abbreviation": "2PC",
           "nameSingular": "2 Pt Conversion Passing",
-          "namePlural": "2 Pt Conversions Passing"
+          "namePlural": "2 Pt Conversions Passing",
+          "isAddable": true
         },
         {
           "id": 7,
           "abbreviation": "INT",
           "nameSingular": "Interception",
           "namePlural": "Interceptions",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 8,
           "abbreviation": "IFT",
           "nameSingular": "Interception For TD",
           "namePlural": "Interceptions For TD",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 9,
           "abbreviation": "S",
           "nameSingular": "Time Sacked",
           "namePlural": "Times Sacked",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 165,
           "abbreviation": "SkYds",
           "nameSingular": "Sacked Yard",
           "namePlural": "Sacked Yards",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 11,
@@ -504,7 +523,8 @@
           "id": 133,
           "abbreviation": "FD",
           "nameSingular": "Passing First Down",
-          "namePlural": "Passing First Downs"
+          "namePlural": "Passing First Downs",
+          "isAddable": true
         }
       ]
     },
@@ -516,7 +536,8 @@
             "id": 22,
             "abbreviation": "Yd",
             "nameSingular": "Rushing Yard",
-            "namePlural": "Rushing Yards"
+            "namePlural": "Rushing Yards",
+            "isAddable": true
           },
           "points": {
             "value": 1.0,
@@ -548,7 +569,8 @@
             "id": 23,
             "abbreviation": "2PC",
             "nameSingular": "2 Pt Conversion Rushing",
-            "namePlural": "2 Pt Conversions Rushing"
+            "namePlural": "2 Pt Conversions Rushing",
+            "isAddable": true
           },
           "points": {
             "value": 2.0,
@@ -576,7 +598,8 @@
             "id": 24,
             "abbreviation": "TD",
             "nameSingular": "Rushing TD",
-            "namePlural": "Rushing TDs"
+            "namePlural": "Rushing TDs",
+            "isAddable": true
           },
           "points": {
             "value": 6.0,
@@ -605,31 +628,36 @@
           "id": 21,
           "abbreviation": "Att",
           "nameSingular": "Rushing Attempt",
-          "namePlural": "Rushing Attempts"
+          "namePlural": "Rushing Attempts",
+          "isAddable": true
         },
         {
           "id": 172,
           "abbreviation": "Att20+",
           "nameSingular": "Rushing Attempt of 20+ Yards",
-          "namePlural": "Rushing Attempts of 20+ Yards"
+          "namePlural": "Rushing Attempts of 20+ Yards",
+          "isAddable": true
         },
         {
           "id": 173,
           "abbreviation": "Att40+",
           "nameSingular": "Rushing Attempt of 40+ Yards",
-          "namePlural": "Rushing Attempts of 40+ Yards"
+          "namePlural": "Rushing Attempts of 40+ Yards",
+          "isAddable": true
         },
         {
           "id": 174,
           "abbreviation": "Att60+",
           "nameSingular": "Rushing Attempt of 60+ Yards",
-          "namePlural": "Rushing Attempts of 60+ Yards"
+          "namePlural": "Rushing Attempts of 60+ Yards",
+          "isAddable": true
         },
         {
           "id": 22,
           "abbreviation": "Yd",
           "nameSingular": "Rushing Yard",
-          "namePlural": "Rushing Yards"
+          "namePlural": "Rushing Yards",
+          "isAddable": true
         },
         {
           "id": 30,
@@ -641,26 +669,30 @@
           "id": 23,
           "abbreviation": "2PC",
           "nameSingular": "2 Pt Conversion Rushing",
-          "namePlural": "2 Pt Conversions Rushing"
+          "namePlural": "2 Pt Conversions Rushing",
+          "isAddable": true
         },
         {
           "id": 24,
           "abbreviation": "TD",
           "nameSingular": "Rushing TD",
-          "namePlural": "Rushing TDs"
+          "namePlural": "Rushing TDs",
+          "isAddable": true
         },
         {
           "id": 25,
           "abbreviation": "TY",
           "nameSingular": "Rushing TD",
           "namePlural": "Rushing TDs",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 132,
           "abbreviation": "FD",
           "nameSingular": "Rushing First Down",
-          "namePlural": "Rushing First Downs"
+          "namePlural": "Rushing First Downs",
+          "isAddable": true
         }
       ]
     },
@@ -672,7 +704,8 @@
             "id": 41,
             "abbreviation": "Rec",
             "nameSingular": "Catch",
-            "namePlural": "Catches"
+            "namePlural": "Catches",
+            "isAddable": true
           },
           "points": {
             "value": 1.0,
@@ -704,7 +737,8 @@
             "id": 42,
             "abbreviation": "Yd",
             "nameSingular": "Receiving Yard",
-            "namePlural": "Receiving Yards"
+            "namePlural": "Receiving Yards",
+            "isAddable": true
           },
           "points": {
             "value": 1.0,
@@ -736,7 +770,8 @@
             "id": 43,
             "abbreviation": "2PC",
             "nameSingular": "2 Pt Conversion Receiving",
-            "namePlural": "2 Pt Conversions Receiving"
+            "namePlural": "2 Pt Conversions Receiving",
+            "isAddable": true
           },
           "points": {
             "value": 2.0,
@@ -764,7 +799,8 @@
             "id": 44,
             "abbreviation": "TD",
             "nameSingular": "Receiving TD",
-            "namePlural": "Receiving TDs"
+            "namePlural": "Receiving TDs",
+            "isAddable": true
           },
           "points": {
             "value": 6.0,
@@ -793,31 +829,36 @@
           "id": 41,
           "abbreviation": "Rec",
           "nameSingular": "Catch",
-          "namePlural": "Catches"
+          "namePlural": "Catches",
+          "isAddable": true
         },
         {
           "id": 169,
           "abbreviation": "Rec20+",
           "nameSingular": "Catch of 20+ Yards",
-          "namePlural": "Catches of 20+ Yards"
+          "namePlural": "Catches of 20+ Yards",
+          "isAddable": true
         },
         {
           "id": 170,
           "abbreviation": "Rec40+",
           "nameSingular": "Catch of 40+ Yards",
-          "namePlural": "Catches of 40+ Yards"
+          "namePlural": "Catches of 40+ Yards",
+          "isAddable": true
         },
         {
           "id": 171,
           "abbreviation": "Rec60+",
           "nameSingular": "Catch of 60+ Yards",
-          "namePlural": "Catches of 60+ Yards"
+          "namePlural": "Catches of 60+ Yards",
+          "isAddable": true
         },
         {
           "id": 123,
           "abbreviation": "Tar",
           "nameSingular": "Target",
-          "namePlural": "Targets"
+          "namePlural": "Targets",
+          "isAddable": true
         },
         {
           "id": 175,
@@ -829,19 +870,22 @@
           "id": 144,
           "abbreviation": "Drp",
           "nameSingular": "Drop",
-          "namePlural": "Drops"
+          "namePlural": "Drops",
+          "isAddable": true
         },
         {
           "id": 42,
           "abbreviation": "Yd",
           "nameSingular": "Receiving Yard",
-          "namePlural": "Receiving Yards"
+          "namePlural": "Receiving Yards",
+          "isAddable": true
         },
         {
           "id": 141,
           "abbreviation": "YAC",
           "nameSingular": "Yard After Catch",
-          "namePlural": "Yards After Catch"
+          "namePlural": "Yards After Catch",
+          "isAddable": true
         },
         {
           "id": 46,
@@ -853,26 +897,30 @@
           "id": 43,
           "abbreviation": "2PC",
           "nameSingular": "2 Pt Conversion Receiving",
-          "namePlural": "2 Pt Conversions Receiving"
+          "namePlural": "2 Pt Conversions Receiving",
+          "isAddable": true
         },
         {
           "id": 44,
           "abbreviation": "TD",
           "nameSingular": "Receiving TD",
-          "namePlural": "Receiving TDs"
+          "namePlural": "Receiving TDs",
+          "isAddable": true
         },
         {
           "id": 45,
           "abbreviation": "TY",
           "nameSingular": "Receiving TD",
           "namePlural": "Receiving TDs",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 131,
           "abbreviation": "FD",
           "nameSingular": "Receiving First Down",
-          "namePlural": "Receiving First Downs"
+          "namePlural": "Receiving First Downs",
+          "isAddable": true
         }
       ]
     },
@@ -885,7 +933,8 @@
             "abbreviation": "Fum",
             "nameSingular": "Fumble",
             "namePlural": "Fumbles",
-            "lowerIsBetter": true
+            "lowerIsBetter": true,
+            "isAddable": true
           },
           "points": {
             "value": -1.0,
@@ -914,7 +963,8 @@
             "abbreviation": "Lost",
             "nameSingular": "Fumble Lost",
             "namePlural": "Fumbles Lost",
-            "lowerIsBetter": true
+            "lowerIsBetter": true,
+            "isAddable": true
           },
           "points": {
             "value": -1.0,
@@ -942,7 +992,8 @@
             "id": 118,
             "abbreviation": "TD",
             "nameSingular": "Offensive Fumble Recovery TD",
-            "namePlural": "Offensive Fumble Recovery TDs"
+            "namePlural": "Offensive Fumble Recovery TDs",
+            "isAddable": true
           },
           "points": {
             "value": 6.0,
@@ -972,119 +1023,138 @@
           "abbreviation": "Fum",
           "nameSingular": "Fumble",
           "namePlural": "Fumbles",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 27,
           "abbreviation": "Lost",
           "nameSingular": "Fumble Lost",
           "namePlural": "Fumbles Lost",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 153,
           "abbreviation": "LFT",
           "nameSingular": "Fumble Lost for TD",
           "namePlural": "Fumbles Lost for TD",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 120,
           "abbreviation": "Own",
           "nameSingular": "Own Fumble Recovery",
-          "namePlural": "Own Fumble Recoveries"
+          "namePlural": "Own Fumble Recoveries",
+          "isAddable": true
         },
         {
           "id": 118,
           "abbreviation": "TD",
           "nameSingular": "Offensive Fumble Recovery TD",
-          "namePlural": "Offensive Fumble Recovery TDs"
+          "namePlural": "Offensive Fumble Recovery TDs",
+          "isAddable": true
         },
         {
           "id": 119,
           "abbreviation": "ROTY",
           "nameSingular": "Offensive Fumble Recovery TD",
           "namePlural": "Offensive Fumble Recovery TDs",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 28,
           "abbreviation": "Yd",
           "nameSingular": "Scrimmage Yard",
-          "namePlural": "Scrimmage Yards"
+          "namePlural": "Scrimmage Yards",
+          "isAddable": true
         },
         {
           "id": 148,
           "abbreviation": "Tch",
           "nameSingular": "Touch",
-          "namePlural": "Touches"
+          "namePlural": "Touches",
+          "isAddable": true
         },
         {
           "id": 142,
           "abbreviation": "YACT",
           "nameSingular": "Yard After Contact",
-          "namePlural": "Yards After Contact"
+          "namePlural": "Yards After Contact",
+          "isAddable": true
         },
         {
           "id": 143,
           "abbreviation": "T",
           "nameSingular": "Broken Tackle",
-          "namePlural": "Broken Tackles"
+          "namePlural": "Broken Tackles",
+          "isAddable": true
         },
         {
           "id": 146,
           "abbreviation": "Pen",
           "nameSingular": "Penalty",
-          "namePlural": "Penalties"
+          "namePlural": "Penalties",
+          "isAddable": true
         },
         {
           "id": 147,
           "abbreviation": "Yds",
           "nameSingular": "Penalty Yard",
-          "namePlural": "Yards Penalized"
+          "namePlural": "Yards Penalized",
+          "isAddable": true
         },
         {
           "id": 29,
           "abbreviation": "TD",
           "nameSingular": "Offensive + Special Teams TD",
-          "namePlural": "Offensive + Special Teams TDs"
+          "namePlural": "Offensive + Special Teams TDs",
+          "isAddable": true
         },
         {
           "id": 122,
           "abbreviation": "TD",
           "nameSingular": "Touchdown",
-          "namePlural": "Touchdowns"
+          "namePlural": "Touchdowns",
+          "isAddable": true
         },
         {
           "id": 134,
           "abbreviation": "FD",
           "nameSingular": "First Down",
-          "namePlural": "First Downs"
+          "namePlural": "First Downs",
+          "isAddable": true
         },
         {
           "id": 111,
           "abbreviation": "Yd",
           "nameSingular": "All-Purpose Yard",
-          "namePlural": "All-Purpose Yards"
+          "namePlural": "All-Purpose Yards",
+          "isAddable": true
         },
         {
           "id": 135,
           "abbreviation": "T",
           "nameSingular": "Turnover",
           "namePlural": "Turnovers",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 151,
           "abbreviation": "W",
           "nameSingular": "Win",
-          "namePlural": "Wins"
+          "namePlural": "Wins",
+          "isAddable": true
         },
         {
           "id": 152,
           "abbreviation": "L",
           "nameSingular": "Loss",
-          "namePlural": "Losses"
+          "namePlural": "Losses",
+          "isAddable": true
         }
       ]
     },
@@ -1096,7 +1166,8 @@
             "id": 101,
             "abbreviation": "FG",
             "nameSingular": "Field Goal Made",
-            "namePlural": "Field Goals Made"
+            "namePlural": "Field Goals Made",
+            "isAddable": true
           },
           "points": {
             "value": 3.0,
@@ -1125,7 +1196,8 @@
             "abbreviation": "FY",
             "nameSingular": "Field Goal Made",
             "namePlural": "Field Goals Made",
-            "multiValue": true
+            "multiValue": true,
+            "isAddable": true
           },
           "points": {
             "value": 1.0,
@@ -1157,7 +1229,8 @@
             "abbreviation": "FY",
             "nameSingular": "Field Goal Made",
             "namePlural": "Field Goals Made",
-            "multiValue": true
+            "multiValue": true,
+            "isAddable": true
           },
           "points": {
             "value": 2.0,
@@ -1189,7 +1262,8 @@
             "abbreviation": "FY",
             "nameSingular": "Field Goal Made",
             "namePlural": "Field Goals Made",
-            "multiValue": true
+            "multiValue": true,
+            "isAddable": true
           },
           "points": {
             "value": 3.0,
@@ -1221,7 +1295,8 @@
             "abbreviation": "FY",
             "nameSingular": "Field Goal Made",
             "namePlural": "Field Goals Made",
-            "multiValue": true
+            "multiValue": true,
+            "isAddable": true
           },
           "points": {
             "value": 4.0,
@@ -1251,7 +1326,8 @@
             "id": 104,
             "abbreviation": "XP",
             "nameSingular": "XP",
-            "namePlural": "XPs"
+            "namePlural": "XPs",
+            "isAddable": true
           },
           "points": {
             "value": 1.0,
@@ -1280,34 +1356,39 @@
           "id": 101,
           "abbreviation": "FG",
           "nameSingular": "Field Goal Made",
-          "namePlural": "Field Goals Made"
+          "namePlural": "Field Goals Made",
+          "isAddable": true
         },
         {
           "id": 102,
           "abbreviation": "FY",
           "nameSingular": "Field Goal Made",
           "namePlural": "Field Goals Made",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 103,
           "abbreviation": "FM",
           "nameSingular": "Field Goal Missed",
           "namePlural": "Field Goal Missed",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 106,
           "abbreviation": "FMY",
           "nameSingular": "Field Goal Missed",
           "namePlural": "Field Goals Missed",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 107,
           "abbreviation": "Att",
           "nameSingular": "Field Goal Attempt",
-          "namePlural": "Field Goal Attempts"
+          "namePlural": "Field Goal Attempts",
+          "isAddable": true
         },
         {
           "id": 109,
@@ -1320,20 +1401,23 @@
           "id": 104,
           "abbreviation": "XP",
           "nameSingular": "XP",
-          "namePlural": "XPs"
+          "namePlural": "XPs",
+          "isAddable": true
         },
         {
           "id": 105,
           "abbreviation": "XM",
           "nameSingular": "XP Missed",
           "namePlural": "XPs Missed",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 108,
           "abbreviation": "Att",
           "nameSingular": "Extra Point Attempt",
-          "namePlural": "Extra Point Attempts"
+          "namePlural": "Extra Point Attempts",
+          "isAddable": true
         },
         {
           "id": 110,
@@ -1352,7 +1436,8 @@
             "id": 62,
             "abbreviation": "Yd",
             "nameSingular": "Kick Return Yard",
-            "namePlural": "Kick Return Yards"
+            "namePlural": "Kick Return Yards",
+            "isAddable": true
           },
           "points": {
             "value": 1.0,
@@ -1384,7 +1469,8 @@
             "id": 63,
             "abbreviation": "TD",
             "nameSingular": "Kick Return TD",
-            "namePlural": "Kick Return TDs"
+            "namePlural": "Kick Return TDs",
+            "isAddable": true
           },
           "points": {
             "value": 6.0,
@@ -1412,7 +1498,8 @@
             "id": 66,
             "abbreviation": "Yd",
             "nameSingular": "Punt Return Yard",
-            "namePlural": "Punt Return Yards"
+            "namePlural": "Punt Return Yards",
+            "isAddable": true
           },
           "points": {
             "value": 1.0,
@@ -1444,7 +1531,8 @@
             "id": 67,
             "abbreviation": "TD",
             "nameSingular": "Punt Return TD",
-            "namePlural": "Punt Return TDs"
+            "namePlural": "Punt Return TDs",
+            "isAddable": true
           },
           "points": {
             "value": 6.0,
@@ -1473,51 +1561,59 @@
           "id": 61,
           "abbreviation": "KR",
           "nameSingular": "Kick Return Attempt",
-          "namePlural": "Kick Return Attempts"
+          "namePlural": "Kick Return Attempts",
+          "isAddable": true
         },
         {
           "id": 62,
           "abbreviation": "Yd",
           "nameSingular": "Kick Return Yard",
-          "namePlural": "Kick Return Yards"
+          "namePlural": "Kick Return Yards",
+          "isAddable": true
         },
         {
           "id": 63,
           "abbreviation": "TD",
           "nameSingular": "Kick Return TD",
-          "namePlural": "Kick Return TDs"
+          "namePlural": "Kick Return TDs",
+          "isAddable": true
         },
         {
           "id": 64,
           "abbreviation": "KTY",
           "nameSingular": "Kick Return TD",
           "namePlural": "Kick Return TDs",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 65,
           "abbreviation": "PR",
           "nameSingular": "Punt Return Attempt",
-          "namePlural": "Punt Return Attempts"
+          "namePlural": "Punt Return Attempts",
+          "isAddable": true
         },
         {
           "id": 66,
           "abbreviation": "Yd",
           "nameSingular": "Punt Return Yard",
-          "namePlural": "Punt Return Yards"
+          "namePlural": "Punt Return Yards",
+          "isAddable": true
         },
         {
           "id": 67,
           "abbreviation": "TD",
           "nameSingular": "Punt Return TD",
-          "namePlural": "Punt Return TDs"
+          "namePlural": "Punt Return TDs",
+          "isAddable": true
         },
         {
           "id": 68,
           "abbreviation": "PTY",
           "nameSingular": "Punt Return TD",
           "namePlural": "Punt Return TDs",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         }
       ]
     },
@@ -1529,7 +1625,8 @@
             "id": 82,
             "abbreviation": "Ast",
             "nameSingular": "Assisted Tackle",
-            "namePlural": "Assisted Tackles"
+            "namePlural": "Assisted Tackles",
+            "isAddable": true
           },
           "points": {
             "value": 3.0,
@@ -1561,7 +1658,8 @@
             "id": 83,
             "abbreviation": "Solo",
             "nameSingular": "Solo Tackle",
-            "namePlural": "Solo Tackles"
+            "namePlural": "Solo Tackles",
+            "isAddable": true
           },
           "points": {
             "value": 3.0,
@@ -1593,7 +1691,8 @@
             "id": 124,
             "abbreviation": "TFL",
             "nameSingular": "Tackle for Loss",
-            "namePlural": "Tackles for Loss"
+            "namePlural": "Tackles for Loss",
+            "isAddable": true
           },
           "points": {
             "value": 1.0,
@@ -1621,7 +1720,8 @@
             "id": 84,
             "abbreviation": "INT",
             "nameSingular": "Interception",
-            "namePlural": "Interceptions"
+            "namePlural": "Interceptions",
+            "isAddable": true
           },
           "points": {
             "value": 4.0,
@@ -1649,7 +1749,8 @@
             "id": 85,
             "abbreviation": "Sack",
             "nameSingular": "Sack",
-            "namePlural": "Sacks"
+            "namePlural": "Sacks",
+            "isAddable": true
           },
           "points": {
             "value": 2.0,
@@ -1677,7 +1778,8 @@
             "id": 164,
             "abbreviation": "SkYd",
             "nameSingular": "Sack Yard",
-            "namePlural": "Sack Yards"
+            "namePlural": "Sack Yards",
+            "isAddable": true
           },
           "points": {
             "value": 1.0,
@@ -1709,7 +1811,8 @@
             "id": 86,
             "abbreviation": "FF",
             "nameSingular": "Fumble Forced",
-            "namePlural": "Fumbles Forced"
+            "namePlural": "Fumbles Forced",
+            "isAddable": true
           },
           "points": {
             "value": 3.0,
@@ -1737,7 +1840,8 @@
             "id": 87,
             "abbreviation": "FR",
             "nameSingular": "Fumble Recovered",
-            "namePlural": "Fumbles Recovered"
+            "namePlural": "Fumbles Recovered",
+            "isAddable": true
           },
           "points": {
             "value": 1.0,
@@ -1765,7 +1869,8 @@
             "id": 88,
             "abbreviation": "Saf",
             "nameSingular": "Safety",
-            "namePlural": "Safeties"
+            "namePlural": "Safeties",
+            "isAddable": true
           },
           "points": {
             "value": 4.0,
@@ -1793,7 +1898,8 @@
             "id": 89,
             "abbreviation": "TD",
             "nameSingular": "Defensive TD",
-            "namePlural": "Defensive TDs"
+            "namePlural": "Defensive TDs",
+            "isAddable": true
           },
           "points": {
             "value": 6.0,
@@ -1821,7 +1927,8 @@
             "id": 96,
             "abbreviation": "PD",
             "nameSingular": "Pass Defended",
-            "namePlural": "Passes Defended"
+            "namePlural": "Passes Defended",
+            "isAddable": true
           },
           "points": {
             "value": 3.0,
@@ -1853,7 +1960,8 @@
             "id": 125,
             "abbreviation": "CR",
             "nameSingular": "Conversion Return",
-            "namePlural": "Conversion Returns"
+            "namePlural": "Conversion Returns",
+            "isAddable": true
           },
           "points": {
             "value": 2.0,
@@ -1881,7 +1989,8 @@
             "id": 128,
             "abbreviation": "IRY",
             "nameSingular": "Interception Return Yard",
-            "namePlural": "Interception Return Yards"
+            "namePlural": "Interception Return Yards",
+            "isAddable": true
           },
           "points": {
             "value": 1.0,
@@ -1913,7 +2022,8 @@
             "id": 129,
             "abbreviation": "OFRY",
             "nameSingular": "Fumble Return Yard",
-            "namePlural": "Fumble Return Yards"
+            "namePlural": "Fumble Return Yards",
+            "isAddable": true
           },
           "points": {
             "value": 1.0,
@@ -1946,297 +2056,344 @@
           "id": 81,
           "abbreviation": "Total",
           "nameSingular": "Total Tackle",
-          "namePlural": "Total Tackles"
+          "namePlural": "Total Tackles",
+          "isAddable": true
         },
         {
           "id": 82,
           "abbreviation": "Ast",
           "nameSingular": "Assisted Tackle",
-          "namePlural": "Assisted Tackles"
+          "namePlural": "Assisted Tackles",
+          "isAddable": true
         },
         {
           "id": 83,
           "abbreviation": "Solo",
           "nameSingular": "Solo Tackle",
-          "namePlural": "Solo Tackles"
+          "namePlural": "Solo Tackles",
+          "isAddable": true
         },
         {
           "id": 124,
           "abbreviation": "TFL",
           "nameSingular": "Tackle for Loss",
-          "namePlural": "Tackles for Loss"
+          "namePlural": "Tackles for Loss",
+          "isAddable": true
         },
         {
           "id": 84,
           "abbreviation": "INT",
           "nameSingular": "Interception",
-          "namePlural": "Interceptions"
+          "namePlural": "Interceptions",
+          "isAddable": true
         },
         {
           "id": 85,
           "abbreviation": "Sack",
           "nameSingular": "Sack",
-          "namePlural": "Sacks"
+          "namePlural": "Sacks",
+          "isAddable": true
         },
         {
           "id": 164,
           "abbreviation": "SkYd",
           "nameSingular": "Sack Yard",
-          "namePlural": "Sack Yards"
+          "namePlural": "Sack Yards",
+          "isAddable": true
         },
         {
           "id": 86,
           "abbreviation": "FF",
           "nameSingular": "Fumble Forced",
-          "namePlural": "Fumbles Forced"
+          "namePlural": "Fumbles Forced",
+          "isAddable": true
         },
         {
           "id": 87,
           "abbreviation": "FR",
           "nameSingular": "Fumble Recovered",
-          "namePlural": "Fumbles Recovered"
+          "namePlural": "Fumbles Recovered",
+          "isAddable": true
         },
         {
           "id": 121,
           "abbreviation": "FR",
           "nameSingular": "Opposing Fumble Recovery",
-          "namePlural": "Opposing Fumble Recoveries"
+          "namePlural": "Opposing Fumble Recoveries",
+          "isAddable": true
         },
         {
           "id": 88,
           "abbreviation": "Saf",
           "nameSingular": "Safety",
-          "namePlural": "Safeties"
+          "namePlural": "Safeties",
+          "isAddable": true
         },
         {
           "id": 89,
           "abbreviation": "TD",
           "nameSingular": "Defensive TD",
-          "namePlural": "Defensive TDs"
+          "namePlural": "Defensive TDs",
+          "isAddable": true
         },
         {
           "id": 90,
           "abbreviation": "TY",
           "nameSingular": "Defensive TD",
           "namePlural": "Defensive TDs",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 97,
           "abbreviation": "TD",
           "nameSingular": "Blocked FG Return TD",
-          "namePlural": "Blocked FG Return TDs"
+          "namePlural": "Blocked FG Return TDs",
+          "isAddable": true
         },
         {
           "id": 98,
           "abbreviation": "TD",
           "nameSingular": "Missed FG Return TD",
-          "namePlural": "Missed FG Return TDs"
+          "namePlural": "Missed FG Return TDs",
+          "isAddable": true
         },
         {
           "id": 99,
           "abbreviation": "TD",
           "nameSingular": "Fumble Return TD",
-          "namePlural": "Fumble Return TDs"
+          "namePlural": "Fumble Return TDs",
+          "isAddable": true
         },
         {
           "id": 100,
           "abbreviation": "TD",
           "nameSingular": "INT Return TD",
-          "namePlural": "INT Return TDs"
+          "namePlural": "INT Return TDs",
+          "isAddable": true
         },
         {
           "id": 69,
           "abbreviation": "TD",
           "nameSingular": "Blocked Punt Return TD",
-          "namePlural": "Blocked Punt Return TDs"
+          "namePlural": "Blocked Punt Return TDs",
+          "isAddable": true
         },
         {
           "id": 13,
           "abbreviation": "FBTY",
           "nameSingular": "Blocked FG Return TD",
           "namePlural": "Blocked FG Return TDs",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 14,
           "abbreviation": "FMTY",
           "nameSingular": "Missed FG Return TD",
           "namePlural": "Missed FG Return TDs",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 15,
           "abbreviation": "FTY",
           "nameSingular": "Fumble Return TD",
           "namePlural": "Fumble Return TDs",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 16,
           "abbreviation": "ITY",
           "nameSingular": "INT Return TD",
           "namePlural": "INT Return TDs",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 17,
           "abbreviation": "PBTY",
           "nameSingular": "Blocked Punt Return TD",
           "namePlural": "Blocked Punt Return TDs",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 91,
           "abbreviation": "XB",
           "nameSingular": "XP Blocked",
-          "namePlural": "XPs Blocked"
+          "namePlural": "XPs Blocked",
+          "isAddable": true
         },
         {
           "id": 92,
           "abbreviation": "FB",
           "nameSingular": "FG Blocked",
-          "namePlural": "FGs Blocked"
+          "namePlural": "FGs Blocked",
+          "isAddable": true
         },
         {
           "id": 93,
           "abbreviation": "PB",
           "nameSingular": "Punt Blocked",
-          "namePlural": "Punts Blocked"
+          "namePlural": "Punts Blocked",
+          "isAddable": true
         },
         {
           "id": 117,
           "abbreviation": "KB",
           "nameSingular": "Blocked Kick",
-          "namePlural": "Blocked Kicks"
+          "namePlural": "Blocked Kicks",
+          "isAddable": true
         },
         {
           "id": 149,
           "abbreviation": "KBT",
           "nameSingular": "Blocked Kick Td",
-          "namePlural": "Blocked Kick TDs"
+          "namePlural": "Blocked Kick TDs",
+          "isAddable": true
         },
         {
           "id": 150,
           "abbreviation": "KBTY",
           "nameSingular": "Blocked Kick Td Yard",
           "namePlural": "Blocked Kick TD Yards",
-          "multiValue": true
+          "multiValue": true,
+          "isAddable": true
         },
         {
           "id": 96,
           "abbreviation": "PD",
           "nameSingular": "Pass Defended",
-          "namePlural": "Passes Defended"
+          "namePlural": "Passes Defended",
+          "isAddable": true
         },
         {
           "id": 139,
           "abbreviation": "T",
           "nameSingular": "Time Targeted",
-          "namePlural": "Times Targeted"
+          "namePlural": "Times Targeted",
+          "isAddable": true
         },
         {
           "id": 140,
           "abbreviation": "CA",
           "nameSingular": "Completion Against",
-          "namePlural": "Completions Against"
+          "namePlural": "Completions Against",
+          "isAddable": true
         },
         {
           "id": 94,
           "abbreviation": "Pts",
           "nameSingular": "Point Allowed",
           "namePlural": "Points Allowed",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 112,
           "abbreviation": "O-Pts",
           "nameSingular": "Offensive Point Allowed (FG, Pass TD, Rush TD)",
           "namePlural": "Offensive Points Allowed (FG, Pass TD, Rush TD)",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 115,
           "abbreviation": "STPA",
           "nameSingular": "Special Teams Point Allowed (Return TD, XP, 2-Pt Conv)",
           "namePlural": "Special Teams Points Allowed (Return TD, XP, 2-Pt Conv)",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 116,
           "abbreviation": "O/SP-Pts",
           "nameSingular": "Offensive + Special Teams Point Allowed",
           "namePlural": "Offensive + Special Teams Points Allowed",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 95,
           "abbreviation": "Yd",
           "nameSingular": "Net Yard Allowed",
           "namePlural": "Net Yards Allowed",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 113,
           "abbreviation": "PYA",
           "nameSingular": "Net Passing Yard Allowed",
           "namePlural": "Net Passing Yards Allowed",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 114,
           "abbreviation": "RYA",
           "nameSingular": "Net Rushing Yard Allowed",
           "namePlural": "Net Rushing Yards Allowed",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 136,
           "abbreviation": "QH",
           "nameSingular": "QB Hit",
-          "namePlural": "QB Hits"
+          "namePlural": "QB Hits",
+          "isAddable": true
         },
         {
           "id": 137,
           "abbreviation": "QH",
           "nameSingular": "QB Hurry",
-          "namePlural": "QB Hurries"
+          "namePlural": "QB Hurries",
+          "isAddable": true
         },
         {
           "id": 138,
           "abbreviation": "B",
           "nameSingular": "Blitz",
-          "namePlural": "Blitzes"
+          "namePlural": "Blitzes",
+          "isAddable": true
         },
         {
           "id": 125,
           "abbreviation": "CR",
           "nameSingular": "Conversion Return",
-          "namePlural": "Conversion Returns"
+          "namePlural": "Conversion Returns",
+          "isAddable": true
         },
         {
           "id": 126,
           "abbreviation": "4Stp",
           "nameSingular": "Fourth-Down Stop",
-          "namePlural": "Fourth-Down Stops"
+          "namePlural": "Fourth-Down Stops",
+          "isAddable": true
         },
         {
           "id": 127,
           "abbreviation": "3Out",
           "nameSingular": "Three and Out",
-          "namePlural": "Three and Outs"
+          "namePlural": "Three and Outs",
+          "isAddable": true
         },
         {
           "id": 128,
           "abbreviation": "IRY",
           "nameSingular": "Interception Return Yard",
-          "namePlural": "Interception Return Yards"
+          "namePlural": "Interception Return Yards",
+          "isAddable": true
         },
         {
           "id": 129,
           "abbreviation": "OFRY",
           "nameSingular": "Fumble Return Yard",
-          "namePlural": "Fumble Return Yards"
+          "namePlural": "Fumble Return Yards",
+          "isAddable": true
         }
       ]
     },
@@ -2247,38 +2404,44 @@
           "id": 154,
           "abbreviation": "Att",
           "nameSingular": "Punt Attempt",
-          "namePlural": "Punt Attempt"
+          "namePlural": "Punt Attempt",
+          "isAddable": true
         },
         {
           "id": 155,
           "abbreviation": "Yd",
           "nameSingular": "Punt Yard",
-          "namePlural": "Punt Yard"
+          "namePlural": "Punt Yard",
+          "isAddable": true
         },
         {
           "id": 156,
           "abbreviation": "IN20",
           "nameSingular": "Punt Inside 20",
-          "namePlural": "Punts Inside 20"
+          "namePlural": "Punts Inside 20",
+          "isAddable": true
         },
         {
           "id": 157,
           "abbreviation": "BP",
           "nameSingular": "Blocked Punt",
           "namePlural": "Blocked Punt",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 158,
           "abbreviation": "TB",
           "nameSingular": "Touchback Punt",
-          "namePlural": "Touchback Punt"
+          "namePlural": "Touchback Punt",
+          "isAddable": true
         },
         {
           "id": 159,
           "abbreviation": "NET",
           "nameSingular": "Punt Net Yard",
-          "namePlural": "Punt Net Yard"
+          "namePlural": "Punt Net Yard",
+          "isAddable": true
         },
         {
           "id": 160,
@@ -2291,7 +2454,8 @@
           "abbreviation": "RETY",
           "nameSingular": "Yard on Returned Punt",
           "namePlural": "Yards on Returned Punts",
-          "lowerIsBetter": true
+          "lowerIsBetter": true,
+          "isAddable": true
         },
         {
           "id": 162,
