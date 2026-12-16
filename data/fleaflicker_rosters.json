@@ -403,12 +403,6 @@
   },
   {
     "team": "Semmel Warriors",
-    "player_name": "Seth McGowan",
-    "position": "RB",
-    "roster_group": null
-  },
-  {
-    "team": "Semmel Warriors",
     "player_name": "Tyler Goodson",
     "position": "RB",
     "roster_group": null
@@ -417,6 +411,12 @@
     "team": "Semmel Warriors",
     "player_name": "Ricky Pearsall",
     "position": "WR",
+    "roster_group": null
+  },
+  {
+    "team": "Semmel Warriors",
+    "player_name": "Joe Royer",
+    "position": "TE",
     "roster_group": null
   },
   {
@@ -433,7 +433,7 @@
   },
   {
     "team": "Semmel Warriors",
-    "player_name": "Tahj Brooks",
+    "player_name": "Seth McGowan",
     "position": "RB",
     "roster_group": null
   },
@@ -487,8 +487,8 @@
   },
   {
     "team": "Pumpkin Seed Oilers",
-    "player_name": "Michael Mayer",
-    "position": "TE",
+    "player_name": "Savion Williams",
+    "position": "WR",
     "roster_group": null
   },
   {
@@ -529,13 +529,13 @@
   },
   {
     "team": "Pumpkin Seed Oilers",
-    "player_name": "Devin Lloyd",
+    "player_name": "Ivan Pace",
     "position": "LB",
     "roster_group": null
   },
   {
     "team": "Pumpkin Seed Oilers",
-    "player_name": "Ivan Pace",
+    "player_name": "Branson Combs",
     "position": "LB",
     "roster_group": null
   },
@@ -565,12 +565,6 @@
   },
   {
     "team": "Pumpkin Seed Oilers",
-    "player_name": "Savion Williams",
-    "position": "WR",
-    "roster_group": null
-  },
-  {
-    "team": "Pumpkin Seed Oilers",
     "player_name": "Colbie Young",
     "position": "WR",
     "roster_group": null
@@ -585,6 +579,12 @@
     "team": "Pumpkin Seed Oilers",
     "player_name": "Tyreek Hill",
     "position": "WR",
+    "roster_group": null
+  },
+  {
+    "team": "Pumpkin Seed Oilers",
+    "player_name": "Michael Mayer",
+    "position": "TE",
     "roster_group": null
   },
   {
@@ -613,13 +613,13 @@
   },
   {
     "team": "Pumpkin Seed Oilers",
-    "player_name": "Tremaine Edmunds",
+    "player_name": "Devin Lloyd",
     "position": "LB",
     "roster_group": null
   },
   {
     "team": "Pumpkin Seed Oilers",
-    "player_name": "Branson Combs",
+    "player_name": "Tremaine Edmunds",
     "position": "LB",
     "roster_group": null
   },
@@ -781,6 +781,12 @@
   },
   {
     "team": "Graz Trash Pandas",
+    "player_name": "Sean Tucker",
+    "position": "RB",
+    "roster_group": null
+  },
+  {
+    "team": "Graz Trash Pandas",
     "player_name": "Keenan Allen",
     "position": "WR",
     "roster_group": null
@@ -819,12 +825,6 @@
     "team": "Graz Trash Pandas",
     "player_name": "Cole Bishop",
     "position": "S",
-    "roster_group": null
-  },
-  {
-    "team": "Graz Trash Pandas",
-    "player_name": "Alex Wright",
-    "position": "EDR",
     "roster_group": null
   },
   {
@@ -2263,12 +2263,6 @@
   },
   {
     "team": "AlohaHe",
-    "player_name": "Myles Garrett",
-    "position": "EDR",
-    "roster_group": null
-  },
-  {
-    "team": "AlohaHe",
     "player_name": "Micah McFadden",
     "position": "LB",
     "roster_group": null
@@ -2277,6 +2271,12 @@
     "team": "AlohaHe",
     "player_name": "Easton Mascarenas-Arnold",
     "position": "LB",
+    "roster_group": null
+  },
+  {
+    "team": "AlohaHe",
+    "player_name": "Greg Rousseau",
+    "position": "EDR",
     "roster_group": null
   },
   {
@@ -2329,7 +2329,7 @@
   },
   {
     "team": "AlohaHe",
-    "player_name": "Greg Rousseau",
+    "player_name": "Myles Garrett",
     "position": "EDR",
     "roster_group": null
   },
@@ -2473,19 +2473,19 @@
   },
   {
     "team": "New Fernitz Dudemeisters",
-    "player_name": "Xavier Watts",
-    "position": "S",
-    "roster_group": null
-  },
-  {
-    "team": "New Fernitz Dudemeisters",
-    "player_name": "Montez Sweat",
-    "position": "EDR",
+    "player_name": "Travis Hunter",
+    "position": "WR/CB",
     "roster_group": null
   },
   {
     "team": "New Fernitz Dudemeisters",
     "player_name": "Cameron Heyward",
+    "position": "IL",
+    "roster_group": null
+  },
+  {
+    "team": "New Fernitz Dudemeisters",
+    "player_name": "Quinnen Williams",
     "position": "IL",
     "roster_group": null
   },
@@ -2497,7 +2497,7 @@
   },
   {
     "team": "New Fernitz Dudemeisters",
-    "player_name": "Devin Bush",
+    "player_name": "Mack Wilson",
     "position": "LB",
     "roster_group": null
   },
@@ -2517,12 +2517,6 @@
     "team": "New Fernitz Dudemeisters",
     "player_name": "Tank Bigsby",
     "position": "RB",
-    "roster_group": null
-  },
-  {
-    "team": "New Fernitz Dudemeisters",
-    "player_name": "Darnell Mooney",
-    "position": "WR",
     "roster_group": null
   },
   {
@@ -2551,8 +2545,8 @@
   },
   {
     "team": "New Fernitz Dudemeisters",
-    "player_name": "Travis Hunter",
-    "position": "WR/CB",
+    "player_name": "Xavier Watts",
+    "position": "S",
     "roster_group": null
   },
   {
@@ -2563,14 +2557,8 @@
   },
   {
     "team": "New Fernitz Dudemeisters",
-    "player_name": "Quinnen Williams",
-    "position": "IL",
-    "roster_group": null
-  },
-  {
-    "team": "New Fernitz Dudemeisters",
-    "player_name": "Mack Wilson",
-    "position": "LB",
+    "player_name": "Montez Sweat",
+    "position": "EDR",
     "roster_group": null
   },
   {
@@ -2593,8 +2581,8 @@
   },
   {
     "team": "New Fernitz Dudemeisters",
-    "player_name": "Bam Knight",
-    "position": "RB",
+    "player_name": "Devin Bush",
+    "position": "LB",
     "roster_group": null
   },
   {
