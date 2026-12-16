@@ -1,7 +1,7 @@
 {
  "meta": {
-  "asOf": "2026-12-15T13:00:57.812Z",
-  "idpAsOf": "2026-12-15T13:00:57.812Z",
+  "asOf": "2026-12-16T13:01:28.122Z",
+  "idpAsOf": "2026-12-16T13:01:28.122Z",
   "format": "non_sf_dynasty",
   "idp": "std",
   "idpScoring": "tackle"
@@ -12,7 +12,7 @@
   "WR": 152,
   "TE": 60,
   "LB": 100,
-  "DB": 65,
+  "DB": 66,
   "DL": 60
  },
  "raw_sample": {
@@ -21,8 +21,8 @@
   "passTd": "blend",
   "idp": "std",
   "idpScoring": "tackle",
-  "asOf": "2026-12-15T13:00:57.812Z",
-  "idpAsOf": "2026-12-15T13:00:57.812Z",
+  "asOf": "2026-12-16T13:01:28.122Z",
+  "idpAsOf": "2026-12-16T13:01:28.122Z",
   "total": 57,
   "limit": 1000,
   "offset": 0,
@@ -35,7 +35,7 @@
     "team": "BUF",
     "position": "QB",
     "positionRank": 1,
-    "value": 5031,
+    "value": 4805,
     "age": 30.6,
     "yearsExperience": 8
    },
@@ -47,19 +47,19 @@
     "team": "CIN",
     "position": "QB",
     "positionRank": 2,
-    "value": 3467,
+    "value": 3278,
     "age": 30,
     "yearsExperience": 6
    },
    {
-    "rank": 37,
+    "rank": 36,
     "id": "11560",
     "name": "Caleb Williams",
     "url": "https://statsguyfantasy.com/player/caleb-williams-flfdak",
     "team": "CHI",
     "position": "QB",
     "positionRank": 3,
-    "value": 2566,
+    "value": 2543,
     "age": 25.1,
     "yearsExperience": 2
    }
