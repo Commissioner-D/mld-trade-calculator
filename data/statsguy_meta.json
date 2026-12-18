@@ -1,7 +1,7 @@
 {
  "meta": {
-  "asOf": "2026-12-16T13:01:28.122Z",
-  "idpAsOf": "2026-12-16T13:01:28.122Z",
+  "asOf": "2026-12-17T13:01:35.380Z",
+  "idpAsOf": "2026-12-17T13:01:35.380Z",
   "format": "non_sf_dynasty",
   "idp": "std",
   "idpScoring": "tackle"
@@ -21,8 +21,8 @@
   "passTd": "blend",
   "idp": "std",
   "idpScoring": "tackle",
-  "asOf": "2026-12-16T13:01:28.122Z",
-  "idpAsOf": "2026-12-16T13:01:28.122Z",
+  "asOf": "2026-12-17T13:01:35.380Z",
+  "idpAsOf": "2026-12-17T13:01:35.380Z",
   "total": 57,
   "limit": 1000,
   "offset": 0,
@@ -35,7 +35,7 @@
     "team": "BUF",
     "position": "QB",
     "positionRank": 1,
-    "value": 4805,
+    "value": 4965,
     "age": 30.6,
     "yearsExperience": 8
    },
@@ -47,7 +47,7 @@
     "team": "CIN",
     "position": "QB",
     "positionRank": 2,
-    "value": 3278,
+    "value": 3377,
     "age": 30,
     "yearsExperience": 6
    },
@@ -59,7 +59,7 @@
     "team": "CHI",
     "position": "QB",
     "positionRank": 3,
-    "value": 2543,
+    "value": 2601,
     "age": 25.1,
     "yearsExperience": 2
    }
