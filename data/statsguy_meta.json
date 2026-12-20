@@ -1,15 +1,15 @@
 {
  "meta": {
-  "asOf": "2026-12-18T13:01:02.671Z",
-  "idpAsOf": "2026-12-18T13:01:02.671Z",
+  "asOf": "2026-12-19T13:01:06.287Z",
+  "idpAsOf": "2026-12-19T13:01:06.287Z",
   "format": "non_sf_dynasty",
   "idp": "std",
   "idpScoring": "tackle"
  },
  "counts": {
   "QB": 57,
-  "RB": 110,
-  "WR": 152,
+  "RB": 111,
+  "WR": 151,
   "TE": 60,
   "LB": 100,
   "DB": 66,
@@ -21,8 +21,8 @@
   "passTd": "blend",
   "idp": "std",
   "idpScoring": "tackle",
-  "asOf": "2026-12-18T13:01:02.671Z",
-  "idpAsOf": "2026-12-18T13:01:02.671Z",
+  "asOf": "2026-12-19T13:01:06.287Z",
+  "idpAsOf": "2026-12-19T13:01:06.287Z",
   "total": 57,
   "limit": 1000,
   "offset": 0,
@@ -35,7 +35,7 @@
     "team": "BUF",
     "position": "QB",
     "positionRank": 1,
-    "value": 4903,
+    "value": 4914,
     "age": 30.6,
     "yearsExperience": 8
    },
@@ -47,7 +47,7 @@
     "team": "CIN",
     "position": "QB",
     "positionRank": 2,
-    "value": 3421,
+    "value": 3362,
     "age": 30,
     "yearsExperience": 6
    },
@@ -59,7 +59,7 @@
     "team": "CHI",
     "position": "QB",
     "positionRank": 3,
-    "value": 2595,
+    "value": 2519,
     "age": 25.1,
     "yearsExperience": 2
    }
