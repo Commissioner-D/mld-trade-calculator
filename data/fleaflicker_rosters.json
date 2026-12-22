@@ -133,6 +133,12 @@
   },
   {
     "team": "Tegetthoff Admirals",
+    "player_name": "Laiatu Latu",
+    "position": "EDR",
+    "roster_group": null
+  },
+  {
+    "team": "Tegetthoff Admirals",
     "player_name": "Travon Walker",
     "position": "EDR",
     "roster_group": null
@@ -140,12 +146,6 @@
   {
     "team": "Tegetthoff Admirals",
     "player_name": "Ashton Gillotte",
-    "position": "EDR",
-    "roster_group": null
-  },
-  {
-    "team": "Tegetthoff Admirals",
-    "player_name": "Laiatu Latu",
     "position": "EDR",
     "roster_group": null
   },
@@ -733,13 +733,13 @@
   },
   {
     "team": "Graz Trash Pandas",
-    "player_name": "Amani Hooker",
+    "player_name": "Tykee Smith",
     "position": "S",
     "roster_group": null
   },
   {
     "team": "Graz Trash Pandas",
-    "player_name": "Tykee Smith",
+    "player_name": "Cole Bishop",
     "position": "S",
     "roster_group": null
   },
@@ -757,7 +757,7 @@
   },
   {
     "team": "Graz Trash Pandas",
-    "player_name": "Dre Greenlaw",
+    "player_name": "Ventrell Miller",
     "position": "LB",
     "roster_group": null
   },
@@ -811,13 +811,13 @@
   },
   {
     "team": "Graz Trash Pandas",
-    "player_name": "Jevón Holland",
+    "player_name": "Amani Hooker",
     "position": "S",
     "roster_group": null
   },
   {
     "team": "Graz Trash Pandas",
-    "player_name": "Cole Bishop",
+    "player_name": "Jevón Holland",
     "position": "S",
     "roster_group": null
   },
@@ -829,7 +829,7 @@
   },
   {
     "team": "Graz Trash Pandas",
-    "player_name": "Ventrell Miller",
+    "player_name": "Dre Greenlaw",
     "position": "LB",
     "roster_group": null
   },
@@ -937,13 +937,13 @@
   },
   {
     "team": "Vienna Seahawks",
-    "player_name": "Rashod Bateman",
+    "player_name": "Dohnte Meyers",
     "position": "WR",
     "roster_group": null
   },
   {
     "team": "Vienna Seahawks",
-    "player_name": "Harrison Wallace",
+    "player_name": "Rashod Bateman",
     "position": "WR",
     "roster_group": null
   },
@@ -1027,8 +1027,8 @@
   },
   {
     "team": "Vienna Seahawks",
-    "player_name": "Dohnte Meyers",
-    "position": "WR",
+    "player_name": "Brian Robinson",
+    "position": "RB",
     "roster_group": null
   },
   {
@@ -1075,12 +1075,6 @@
   },
   {
     "team": "Vienna Seahawks",
-    "player_name": "Brian Robinson",
-    "position": "RB",
-    "roster_group": null
-  },
-  {
-    "team": "Vienna Seahawks",
     "player_name": "Malik Washington",
     "position": "WR",
     "roster_group": null
@@ -1105,14 +1099,14 @@
   },
   {
     "team": "Vienna Seahawks",
-    "player_name": "Will Lee",
-    "position": "CB",
+    "player_name": "Harrison Wallace",
+    "position": "WR",
     "roster_group": null
   },
   {
     "team": "Vienna Seahawks",
-    "player_name": "Jacob Thomas",
-    "position": "S",
+    "player_name": "Will Lee",
+    "position": "CB",
     "roster_group": null
   },
   {
@@ -1369,13 +1363,13 @@
   },
   {
     "team": "Gries Goats",
-    "player_name": "Stefon Diggs",
+    "player_name": "DJ Moore",
     "position": "WR",
     "roster_group": null
   },
   {
     "team": "Gries Goats",
-    "player_name": "DJ Moore",
+    "player_name": "Stefon Diggs",
     "position": "WR",
     "roster_group": null
   },
@@ -1501,13 +1495,13 @@
   },
   {
     "team": "Gries Goats",
-    "player_name": "Del'Shawn Phillips",
+    "player_name": "Derrick Barnes",
     "position": "LB",
     "roster_group": null
   },
   {
     "team": "Gries Goats",
-    "player_name": "Derrick Barnes",
+    "player_name": "Del'Shawn Phillips",
     "position": "LB",
     "roster_group": null
   },
@@ -2221,7 +2215,7 @@
   },
   {
     "team": "AlohaHe",
-    "player_name": "Mike Evans",
+    "player_name": "Romeo Doubs",
     "position": "WR",
     "roster_group": null
   },
@@ -2263,12 +2257,6 @@
   },
   {
     "team": "AlohaHe",
-    "player_name": "Myles Garrett",
-    "position": "EDR",
-    "roster_group": null
-  },
-  {
-    "team": "AlohaHe",
     "player_name": "Micah McFadden",
     "position": "LB",
     "roster_group": null
@@ -2277,6 +2265,12 @@
     "team": "AlohaHe",
     "player_name": "Easton Mascarenas-Arnold",
     "position": "LB",
+    "roster_group": null
+  },
+  {
+    "team": "AlohaHe",
+    "player_name": "Chase Young",
+    "position": "EDR",
     "roster_group": null
   },
   {
@@ -2323,13 +2317,7 @@
   },
   {
     "team": "AlohaHe",
-    "player_name": "Greg Rousseau",
-    "position": "EDR",
-    "roster_group": null
-  },
-  {
-    "team": "AlohaHe",
-    "player_name": "Chase Young",
+    "player_name": "Myles Garrett",
     "position": "EDR",
     "roster_group": null
   },
@@ -2371,7 +2359,7 @@
   },
   {
     "team": "AlohaHe",
-    "player_name": "Romeo Doubs",
+    "player_name": "Mike Evans",
     "position": "WR",
     "roster_group": null
   },
@@ -2379,6 +2367,12 @@
     "team": "AlohaHe",
     "player_name": "Derwin James",
     "position": "S",
+    "roster_group": null
+  },
+  {
+    "team": "AlohaHe",
+    "player_name": "Greg Rousseau",
+    "position": "EDR",
     "roster_group": null
   },
   {
@@ -2809,13 +2803,13 @@
   },
   {
     "team": "Romo's Call",
-    "player_name": "Jalen Royals",
+    "player_name": "Ja'Kobi Lane",
     "position": "WR",
     "roster_group": null
   },
   {
     "team": "Romo's Call",
-    "player_name": "Ja'Kobi Lane",
+    "player_name": "Jalen Royals",
     "position": "WR",
     "roster_group": null
   },
@@ -2971,13 +2965,13 @@
   },
   {
     "team": "Vienna BBB",
-    "player_name": "Christian Gonzalez",
+    "player_name": "D.J. Reed",
     "position": "CB",
     "roster_group": null
   },
   {
     "team": "Vienna BBB",
-    "player_name": "D.J. Reed",
+    "player_name": "Christian Gonzalez",
     "position": "CB",
     "roster_group": null
   },
@@ -3157,13 +3151,13 @@
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Adonai Mitchell",
+    "player_name": "Jahan Dotson",
     "position": "WR",
     "roster_group": null
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Jahan Dotson",
+    "player_name": "Adonai Mitchell",
     "position": "WR",
     "roster_group": null
   },
