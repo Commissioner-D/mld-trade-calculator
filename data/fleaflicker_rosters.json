@@ -97,19 +97,19 @@
   },
   {
     "team": "Tegetthoff Admirals",
+    "player_name": "Will Howard",
+    "position": "QB",
+    "roster_group": null
+  },
+  {
+    "team": "Tegetthoff Admirals",
     "player_name": "Kaleb Johnson",
     "position": "RB",
     "roster_group": null
   },
   {
     "team": "Tegetthoff Admirals",
-    "player_name": "Zachariah Branch",
-    "position": "WR",
-    "roster_group": null
-  },
-  {
-    "team": "Tegetthoff Admirals",
-    "player_name": "Deion Burks",
+    "player_name": "Troy Franklin",
     "position": "WR",
     "roster_group": null
   },
@@ -199,6 +199,12 @@
   },
   {
     "team": "Tegetthoff Admirals",
+    "player_name": "Zachariah Branch",
+    "position": "WR",
+    "roster_group": null
+  },
+  {
+    "team": "Tegetthoff Admirals",
     "player_name": "Cyrus Allen",
     "position": "WR",
     "roster_group": null
@@ -212,12 +218,6 @@
   {
     "team": "Tegetthoff Admirals",
     "player_name": "Oscar Delp",
-    "position": "TE",
-    "roster_group": null
-  },
-  {
-    "team": "Tegetthoff Admirals",
-    "player_name": "Elijah Arroyo",
     "position": "TE",
     "roster_group": null
   },
@@ -283,13 +283,13 @@
   },
   {
     "team": "Semmel Warriors",
-    "player_name": "Javon Bullard",
+    "player_name": "Malaki Starks",
     "position": "S",
     "roster_group": null
   },
   {
     "team": "Semmel Warriors",
-    "player_name": "Chamarri Conner",
+    "player_name": "Javon Bullard",
     "position": "S",
     "roster_group": null
   },
@@ -367,7 +367,7 @@
   },
   {
     "team": "Semmel Warriors",
-    "player_name": "Malaki Starks",
+    "player_name": "Chamarri Conner",
     "position": "S",
     "roster_group": null
   },
@@ -1111,7 +1111,7 @@
   },
   {
     "team": "Mühlviertl Raiders",
-    "player_name": "Andy Dalton",
+    "player_name": "Trevor Lawrence",
     "position": "QB",
     "roster_group": null
   },
@@ -1147,7 +1147,7 @@
   },
   {
     "team": "Mühlviertl Raiders",
-    "player_name": "Tyler Higbee",
+    "player_name": "Dallas Goedert",
     "position": "TE",
     "roster_group": null
   },
@@ -1201,12 +1201,6 @@
   },
   {
     "team": "Mühlviertl Raiders",
-    "player_name": "Trevor Lawrence",
-    "position": "QB",
-    "roster_group": null
-  },
-  {
-    "team": "Mühlviertl Raiders",
     "player_name": "D'Andre Swift",
     "position": "RB",
     "roster_group": null
@@ -1239,12 +1233,6 @@
     "team": "Mühlviertl Raiders",
     "player_name": "Jack Bech",
     "position": "WR",
-    "roster_group": null
-  },
-  {
-    "team": "Mühlviertl Raiders",
-    "player_name": "Dallas Goedert",
-    "position": "TE",
     "roster_group": null
   },
   {
@@ -1987,6 +1975,12 @@
   },
   {
     "team": "Purple Cobras",
+    "player_name": "Omarion Hampton",
+    "position": "RB",
+    "roster_group": null
+  },
+  {
+    "team": "Purple Cobras",
     "player_name": "Jaxon Smith-Njigba",
     "position": "WR",
     "roster_group": null
@@ -1994,12 +1988,6 @@
   {
     "team": "Purple Cobras",
     "player_name": "Rome Odunze",
-    "position": "WR",
-    "roster_group": null
-  },
-  {
-    "team": "Purple Cobras",
-    "player_name": "Garrett Wilson",
     "position": "WR",
     "roster_group": null
   },
@@ -2059,7 +2047,7 @@
   },
   {
     "team": "Purple Cobras",
-    "player_name": "Kyle McCord",
+    "player_name": "Malik Willis",
     "position": "QB",
     "roster_group": null
   },
@@ -2071,31 +2059,19 @@
   },
   {
     "team": "Purple Cobras",
-    "player_name": "Omarion Hampton",
-    "position": "RB",
-    "roster_group": null
-  },
-  {
-    "team": "Purple Cobras",
-    "player_name": "Quinshon Judkins",
-    "position": "RB",
-    "roster_group": null
-  },
-  {
-    "team": "Purple Cobras",
     "player_name": "Woody Marks",
     "position": "RB",
     "roster_group": null
   },
   {
     "team": "Purple Cobras",
-    "player_name": "Marvin Harrison",
+    "player_name": "Garrett Wilson",
     "position": "WR",
     "roster_group": null
   },
   {
     "team": "Purple Cobras",
-    "player_name": "Roman Wilson",
+    "player_name": "Marvin Harrison",
     "position": "WR",
     "roster_group": null
   },
@@ -2107,6 +2083,12 @@
   },
   {
     "team": "Purple Cobras",
+    "player_name": "David Njoku",
+    "position": "TE",
+    "roster_group": null
+  },
+  {
+    "team": "Purple Cobras",
     "player_name": "Kevin Winston",
     "position": "S",
     "roster_group": null
@@ -2114,6 +2096,12 @@
   {
     "team": "Purple Cobras",
     "player_name": "Jared Verse",
+    "position": "EDR",
+    "roster_group": null
+  },
+  {
+    "team": "Purple Cobras",
+    "player_name": "Khalil Mack",
     "position": "EDR",
     "roster_group": null
   },
@@ -2131,8 +2119,14 @@
   },
   {
     "team": "Purple Cobras",
-    "player_name": "Malik Willis",
-    "position": "QB",
+    "player_name": "Jack Gibbens",
+    "position": "LB",
+    "roster_group": null
+  },
+  {
+    "team": "Purple Cobras",
+    "player_name": "Quinshon Judkins",
+    "position": "RB",
     "roster_group": null
   },
   {
@@ -2419,14 +2413,14 @@
   },
   {
     "team": "New Fernitz Dudemeisters",
-    "player_name": "Jonathon Brooks",
+    "player_name": "Tank Bigsby",
     "position": "RB",
     "roster_group": null
   },
   {
     "team": "New Fernitz Dudemeisters",
-    "player_name": "Carnell Tate",
-    "position": "WR",
+    "player_name": "J.K. Dobbins",
+    "position": "RB",
     "roster_group": null
   },
   {
@@ -2503,13 +2497,7 @@
   },
   {
     "team": "New Fernitz Dudemeisters",
-    "player_name": "J.K. Dobbins",
-    "position": "RB",
-    "roster_group": null
-  },
-  {
-    "team": "New Fernitz Dudemeisters",
-    "player_name": "Tank Bigsby",
+    "player_name": "Jonathon Brooks",
     "position": "RB",
     "roster_group": null
   },
@@ -2577,6 +2565,12 @@
     "team": "New Fernitz Dudemeisters",
     "player_name": "Devin Bush",
     "position": "LB",
+    "roster_group": null
+  },
+  {
+    "team": "New Fernitz Dudemeisters",
+    "player_name": "Carnell Tate",
+    "position": "WR",
     "roster_group": null
   },
   {
@@ -3097,7 +3091,7 @@
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Dominic Zvada",
+    "player_name": "Trey Smack",
     "position": "K",
     "roster_group": null
   },
@@ -3337,7 +3331,7 @@
   },
   {
     "team": "Stehbuffet Seagulls",
-    "player_name": "Jacob Martin",
+    "player_name": "DJ Wonnum",
     "position": "EDR",
     "roster_group": null
   },
@@ -3361,7 +3355,7 @@
   },
   {
     "team": "Stehbuffet Seagulls",
-    "player_name": "CJ Allen",
+    "player_name": "Trenton Simpson",
     "position": "LB",
     "roster_group": null
   },
@@ -3415,6 +3409,12 @@
   },
   {
     "team": "Stehbuffet Seagulls",
+    "player_name": "KaVontae Turpin",
+    "position": "WR",
+    "roster_group": null
+  },
+  {
+    "team": "Stehbuffet Seagulls",
     "player_name": "Treylon Burks",
     "position": "WR",
     "roster_group": null
@@ -3427,14 +3427,8 @@
   },
   {
     "team": "Stehbuffet Seagulls",
-    "player_name": "DJ Wonnum",
+    "player_name": "Jacob Martin",
     "position": "EDR",
-    "roster_group": null
-  },
-  {
-    "team": "Stehbuffet Seagulls",
-    "player_name": "Trenton Simpson",
-    "position": "LB",
     "roster_group": null
   },
   {
@@ -3457,20 +3451,14 @@
   },
   {
     "team": "Stehbuffet Seagulls",
-    "player_name": "KaVontae Turpin",
-    "position": "WR",
-    "roster_group": null
-  },
-  {
-    "team": "Stehbuffet Seagulls",
     "player_name": "Kendrick Bourne",
     "position": "WR",
     "roster_group": null
   },
   {
     "team": "Stehbuffet Seagulls",
-    "player_name": "Gracen Halton",
-    "position": "IL",
+    "player_name": "CJ Allen",
+    "position": "LB",
     "roster_group": null
   },
   {
@@ -3495,6 +3483,12 @@
     "team": "Stehbuffet Seagulls",
     "player_name": "Keionte Scott",
     "position": "CB",
+    "roster_group": null
+  },
+  {
+    "team": "Stehbuffet Seagulls",
+    "player_name": "Gracen Halton",
+    "position": "IL",
     "roster_group": null
   }
 ]
