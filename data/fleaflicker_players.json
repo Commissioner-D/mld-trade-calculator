@@ -28,6 +28,13 @@
     "is_rookie": true
   },
   {
+    "fleaflicker_id": 18383,
+    "name": "Caleb Williams",
+    "position": "QB",
+    "team": "CHI",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 16242,
     "name": "Trevor Lawrence",
     "position": "QB",
@@ -46,13 +53,6 @@
     "name": "Cam Ward",
     "position": "QB",
     "team": "TEN",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18383,
-    "name": "Caleb Williams",
-    "position": "QB",
-    "team": "CHI",
     "is_rookie": false
   },
   {
@@ -182,17 +182,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 15540,
-    "name": "Justin Jefferson",
-    "position": "WR",
-    "team": "MIN",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16839,
     "name": "James Cook",
     "position": "RB",
     "team": "BUF",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 15540,
+    "name": "Justin Jefferson",
+    "position": "WR",
+    "team": "MIN",
     "is_rookie": false
   },
   {
@@ -210,17 +210,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18372,
-    "name": "Jayden Daniels",
-    "position": "QB",
-    "team": "WAS",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16896,
     "name": "Christian Watson",
     "position": "WR",
     "team": "GB",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18372,
+    "name": "Jayden Daniels",
+    "position": "QB",
+    "team": "WAS",
     "is_rookie": false
   },
   {
@@ -252,17 +252,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19415,
-    "name": "Shedeur Sanders",
-    "position": "QB",
-    "team": "CLE",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 19349,
     "name": "Bhayshul Tuten",
     "position": "RB",
     "team": "JAC",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19415,
+    "name": "Shedeur Sanders",
+    "position": "QB",
+    "team": "CLE",
     "is_rookie": false
   },
   {
@@ -315,13 +315,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16282,
-    "name": "Javonte Williams",
-    "position": "RB",
-    "team": "DAL",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 19248,
     "name": "Omarion Hampton",
     "position": "RB",
@@ -329,10 +322,24 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 16282,
+    "name": "Javonte Williams",
+    "position": "RB",
+    "team": "DAL",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 14673,
     "name": "Josh Jacobs",
     "position": "RB",
     "team": "GB",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16339,
+    "name": "Rhamondre Stevenson",
+    "position": "RB",
+    "team": "NE",
     "is_rookie": false
   },
   {
@@ -350,10 +357,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16339,
-    "name": "Rhamondre Stevenson",
-    "position": "RB",
-    "team": "NE",
+    "fleaflicker_id": 12079,
+    "name": "Jacoby Brissett",
+    "position": "QB",
+    "team": "BAL",
     "is_rookie": false
   },
   {
@@ -364,10 +371,10 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 12079,
-    "name": "Jacoby Brissett",
-    "position": "QB",
-    "team": "BAL",
+    "fleaflicker_id": 18234,
+    "name": "Emanuel Wilson",
+    "position": "RB",
+    "team": "SEA",
     "is_rookie": false
   },
   {
@@ -420,13 +427,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17761,
-    "name": "Tanner McKee",
-    "position": "QB",
-    "team": "PHI",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16241,
     "name": "Travis Etienne",
     "position": "RB",
@@ -441,10 +441,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 14668,
-    "name": "Daniel Jones",
+    "fleaflicker_id": 17761,
+    "name": "Tanner McKee",
     "position": "QB",
-    "team": "ATL",
+    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -455,10 +455,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 6038,
-    "name": "Matthew Stafford",
+    "fleaflicker_id": 14668,
+    "name": "Daniel Jones",
     "position": "QB",
-    "team": "LAR",
+    "team": "ATL",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19351,
+    "name": "Woody Marks",
+    "position": "RB",
+    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -469,10 +476,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18234,
-    "name": "Emanuel Wilson",
-    "position": "RB",
-    "team": "SEA",
+    "fleaflicker_id": 6038,
+    "name": "Matthew Stafford",
+    "position": "QB",
+    "team": "LAR",
     "is_rookie": false
   },
   {
@@ -480,13 +487,6 @@
     "name": "Cairo Santos",
     "position": "K",
     "team": "CHI",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 17625,
-    "name": "Tank Bigsby",
-    "position": "RB",
-    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -504,13 +504,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16830,
-    "name": "Jameson Williams",
-    "position": "WR",
-    "team": "DET",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 15412,
     "name": "Chase McLaughlin",
     "position": "K",
@@ -518,10 +511,24 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 16830,
+    "name": "Jameson Williams",
+    "position": "WR",
+    "team": "DET",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 19258,
     "name": "Tetairoa McMillan",
     "position": "WR",
     "team": "CAR",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 17625,
+    "name": "Tank Bigsby",
+    "position": "RB",
+    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -581,24 +588,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19380,
-    "name": "Ollie Gordon",
-    "position": "RB",
-    "team": "MIA",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16895,
     "name": "Trey McBride",
     "position": "TE",
     "team": "ARI",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18384,
-    "name": "Rome Odunze",
-    "position": "WR",
-    "team": "CHI",
     "is_rookie": false
   },
   {
@@ -616,10 +609,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16253,
-    "name": "DeVonta Smith",
+    "fleaflicker_id": 10252,
+    "name": "Mike Evans",
     "position": "WR",
-    "team": "PHI",
+    "team": "SF",
     "is_rookie": false
   },
   {
@@ -630,17 +623,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18407,
-    "name": "Ladd McConkey",
-    "position": "WR",
-    "team": "LAC",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 12611,
     "name": "Wil Lutz",
     "position": "K",
     "team": "DEN",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18407,
+    "name": "Ladd McConkey",
+    "position": "WR",
+    "team": "LAC",
     "is_rookie": false
   },
   {
@@ -658,10 +651,31 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 16253,
+    "name": "DeVonta Smith",
+    "position": "WR",
+    "team": "PHI",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 19361,
     "name": "Cam Skattebo",
     "position": "RB",
     "team": "NYG",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18384,
+    "name": "Rome Odunze",
+    "position": "WR",
+    "team": "CHI",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19380,
+    "name": "Ollie Gordon",
+    "position": "RB",
+    "team": "MIA",
     "is_rookie": false
   },
   {
@@ -693,13 +707,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20243,
-    "name": "Trey Smack",
-    "position": "K",
-    "team": "GB",
-    "is_rookie": true
-  },
-  {
     "fleaflicker_id": 16457,
     "name": "Evan McPherson",
     "position": "K",
@@ -714,16 +721,9 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16281,
-    "name": "Nico Collins",
-    "position": "WR",
-    "team": "HOU",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 10252,
-    "name": "Mike Evans",
-    "position": "WR",
+    "fleaflicker_id": 13023,
+    "name": "George Kittle",
+    "position": "TE",
     "team": "SF",
     "is_rookie": false
   },
@@ -735,10 +735,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 13023,
-    "name": "George Kittle",
-    "position": "TE",
-    "team": "SF",
+    "fleaflicker_id": 16281,
+    "name": "Nico Collins",
+    "position": "WR",
+    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -798,10 +798,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16325,
-    "name": "Ernest Jones",
-    "position": "LB",
-    "team": "SEA",
+    "fleaflicker_id": 16587,
+    "name": "Riley Patterson",
+    "position": "K",
+    "team": "WAS",
     "is_rookie": false
   },
   {
@@ -812,17 +812,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16587,
-    "name": "Riley Patterson",
-    "position": "K",
-    "team": "WAS",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 11524,
-    "name": "Alex Singleton",
+    "fleaflicker_id": 16325,
+    "name": "Ernest Jones",
     "position": "LB",
-    "team": "DEN",
+    "team": "SEA",
     "is_rookie": false
   },
   {
@@ -882,6 +875,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 16947,
+    "name": "Khalil Shakir",
+    "position": "WR",
+    "team": "BUF",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 12347,
     "name": "Ka'imi Fairbairn",
     "position": "K",
@@ -896,20 +896,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16947,
-    "name": "Khalil Shakir",
-    "position": "WR",
-    "team": "BUF",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 19351,
-    "name": "Woody Marks",
-    "position": "RB",
-    "team": "HOU",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 14791,
     "name": "Blake Cashman",
     "position": "LB",
@@ -917,10 +903,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19305,
-    "name": "Harold Fannin",
-    "position": "TE",
-    "team": "CLE",
+    "fleaflicker_id": 11329,
+    "name": "Stefon Diggs",
+    "position": "WR",
+    "team": "WAS",
     "is_rookie": false
   },
   {
@@ -928,6 +914,13 @@
     "name": "Fred Warner",
     "position": "LB",
     "team": "SF",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19305,
+    "name": "Harold Fannin",
+    "position": "TE",
+    "team": "CLE",
     "is_rookie": false
   },
   {
@@ -994,13 +987,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 11329,
-    "name": "Stefon Diggs",
-    "position": "WR",
-    "team": "WAS",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 14949,
     "name": "Jakobi Meyers",
     "position": "WR",
@@ -1064,20 +1050,6 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 17741,
-    "name": "Henry To'oTo'o",
-    "position": "LB",
-    "team": "HOU",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 14702,
-    "name": "Deebo Samuel",
-    "position": "WR",
-    "team": "SF",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 14767,
     "name": "Justice Hill",
     "position": "RB",
@@ -1092,17 +1064,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17613,
-    "name": "Jordan Addison",
-    "position": "WR",
-    "team": "MIN",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 19308,
     "name": "Demetrius Knight",
     "position": "LB",
     "team": "CIN",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 17613,
+    "name": "Jordan Addison",
+    "position": "WR",
+    "team": "MIN",
     "is_rookie": false
   },
   {
@@ -1127,17 +1099,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18514,
-    "name": "Jawhar Jordan",
-    "position": "RB",
-    "team": "HOU",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16382,
     "name": "Jamien Sherwood",
     "position": "LB",
     "team": "NYJ",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19347,
+    "name": "Elic Ayomanor",
+    "position": "WR",
+    "team": "TEN",
     "is_rookie": false
   },
   {
@@ -1155,10 +1127,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19347,
-    "name": "Elic Ayomanor",
+    "fleaflicker_id": 14706,
+    "name": "DK Metcalf",
     "position": "WR",
-    "team": "TEN",
+    "team": "PIT",
     "is_rookie": false
   },
   {
@@ -1169,13 +1141,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 14706,
-    "name": "DK Metcalf",
-    "position": "WR",
-    "team": "PIT",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 19360,
     "name": "Barrett Carter",
     "position": "LB",
@@ -1183,10 +1148,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17681,
-    "name": "Sam LaPorta",
-    "position": "TE",
-    "team": "DET",
+    "fleaflicker_id": 18514,
+    "name": "Jawhar Jordan",
+    "position": "RB",
+    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -1197,10 +1162,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17004,
-    "name": "Kyren Williams",
-    "position": "RB",
-    "team": "LAR",
+    "fleaflicker_id": 17681,
+    "name": "Sam LaPorta",
+    "position": "TE",
+    "team": "DET",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 17593,
+    "name": "Quentin Johnston",
+    "position": "WR",
+    "team": "LAC",
     "is_rookie": false
   },
   {
@@ -1232,11 +1204,11 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17593,
-    "name": "Quentin Johnston",
-    "position": "WR",
-    "team": "LAC",
-    "is_rookie": false
+    "fleaflicker_id": 20066,
+    "name": "Dillon Thieneman",
+    "position": "S",
+    "team": "CHI",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 17219,
@@ -1246,10 +1218,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20066,
-    "name": "Dillon Thieneman",
-    "position": "S",
-    "team": "CHI",
+    "fleaflicker_id": 20065,
+    "name": "Jeremiyah Love",
+    "position": "RB",
+    "team": "ARI",
     "is_rookie": true
   },
   {
@@ -1260,10 +1232,24 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 14702,
+    "name": "Deebo Samuel",
+    "position": "WR",
+    "team": "SF",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 19256,
     "name": "Jihaad Campbell",
     "position": "LB",
     "team": "PHI",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 17004,
+    "name": "Kyren Williams",
+    "position": "RB",
+    "team": "LAR",
     "is_rookie": false
   },
   {
@@ -1293,13 +1279,6 @@
     "position": "LB",
     "team": "NO",
     "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 20065,
-    "name": "Jeremiyah Love",
-    "position": "RB",
-    "team": "ARI",
-    "is_rookie": true
   },
   {
     "fleaflicker_id": 20057,
@@ -1358,20 +1337,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 14021,
-    "name": "Zaire Franklin",
-    "position": "LB",
-    "team": "GB",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 14777,
-    "name": "Julian Love",
-    "position": "S",
-    "team": "SEA",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 20239,
     "name": "Reggie Virgil",
     "position": "WR",
@@ -1379,10 +1344,10 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 19261,
-    "name": "Emeka Egbuka",
-    "position": "WR",
-    "team": "TB",
+    "fleaflicker_id": 14021,
+    "name": "Zaire Franklin",
+    "position": "LB",
+    "team": "GB",
     "is_rookie": false
   },
   {
@@ -1397,6 +1362,13 @@
     "name": "Daiyan Henley",
     "position": "LB",
     "team": "LAC",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19261,
+    "name": "Emeka Egbuka",
+    "position": "WR",
+    "team": "TB",
     "is_rookie": false
   },
   {
@@ -1421,10 +1393,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19535,
-    "name": "Konata Mumpfield",
-    "position": "WR",
-    "team": "LAR",
+    "fleaflicker_id": 14777,
+    "name": "Julian Love",
+    "position": "S",
+    "team": "SEA",
     "is_rookie": false
   },
   {
@@ -1438,6 +1410,13 @@
     "fleaflicker_id": 17006,
     "name": "Quentin Lake",
     "position": "S",
+    "team": "LAR",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19535,
+    "name": "Konata Mumpfield",
+    "position": "WR",
     "team": "LAR",
     "is_rookie": false
   },
@@ -1470,17 +1449,24 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 19267,
-    "name": "Colston Loveland",
-    "position": "TE",
-    "team": "CHI",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 18515,
     "name": "Audric Estime",
     "position": "RB",
     "team": "NO",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16036,
+    "name": "Juwan Johnson",
+    "position": "TE",
+    "team": "NO",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19267,
+    "name": "Colston Loveland",
+    "position": "TE",
+    "team": "CHI",
     "is_rookie": false
   },
   {
@@ -1568,6 +1554,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 19752,
+    "name": "Xavier Restrepo",
+    "position": "WR",
+    "team": "TEN",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 17607,
     "name": "Devon Witherspoon",
     "position": "CB",
@@ -1603,20 +1596,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19325,
-    "name": "Nick Emmanwori",
-    "position": "S",
-    "team": "SEA",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 19752,
-    "name": "Xavier Restrepo",
-    "position": "WR",
-    "team": "TEN",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 15518,
     "name": "Patrick Queen",
     "position": "LB",
@@ -1645,17 +1624,17 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 16036,
-    "name": "Juwan Johnson",
-    "position": "TE",
-    "team": "NO",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 8547,
     "name": "Demario Davis",
     "position": "LB",
     "team": "NYJ",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19325,
+    "name": "Nick Emmanwori",
+    "position": "S",
+    "team": "SEA",
     "is_rookie": false
   },
   {
@@ -1736,17 +1715,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 15588,
-    "name": "Brandon Jones",
-    "position": "S",
-    "team": "DEN",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 17774,
     "name": "Dee Winters",
     "position": "LB",
     "team": "DAL",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 15588,
+    "name": "Brandon Jones",
+    "position": "S",
+    "team": "DEN",
     "is_rookie": false
   },
   {
@@ -1757,13 +1736,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20153,
-    "name": "Mike Washington",
-    "position": "RB",
-    "team": "LV",
-    "is_rookie": true
-  },
-  {
     "fleaflicker_id": 17622,
     "name": "Josh Downs",
     "position": "WR",
@@ -1771,17 +1743,24 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 14718,
-    "name": "Byron Murphy",
-    "position": "CB",
-    "team": "MIN",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 17735,
     "name": "Antonio Johnson",
     "position": "S",
     "team": "JAC",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20153,
+    "name": "Mike Washington",
+    "position": "RB",
+    "team": "LV",
+    "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 14718,
+    "name": "Byron Murphy",
+    "position": "CB",
+    "team": "MIN",
     "is_rookie": false
   },
   {
@@ -1810,6 +1789,13 @@
     "name": "J.K. Dobbins",
     "position": "RB",
     "team": "JAC",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16314,
+    "name": "Tommy Tremble",
+    "position": "TE",
+    "team": "CAR",
     "is_rookie": false
   },
   {
@@ -1869,10 +1855,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19298,
-    "name": "Tre' Harris",
+    "fleaflicker_id": 18587,
+    "name": "Devaughn Vele",
     "position": "WR",
-    "team": "LAC",
+    "team": "NO",
     "is_rookie": false
   },
   {
@@ -1890,13 +1876,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18587,
-    "name": "Devaughn Vele",
-    "position": "WR",
-    "team": "NO",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 17228,
     "name": "Jack Gibbens",
     "position": "LB",
@@ -1911,10 +1890,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17590,
-    "name": "Will Anderson",
-    "position": "EDR",
-    "team": "HOU",
+    "fleaflicker_id": 19332,
+    "name": "Savion Williams",
+    "position": "WR",
+    "team": "GB",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18507,
+    "name": "Anthony Gould",
+    "position": "WR",
+    "team": "IND",
     "is_rookie": false
   },
   {
@@ -1925,18 +1911,18 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18381,
-    "name": "Marvin Harrison",
-    "position": "WR",
+    "fleaflicker_id": 17590,
+    "name": "Will Anderson",
+    "position": "EDR",
     "team": "HOU",
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18507,
-    "name": "Anthony Gould",
+    "fleaflicker_id": 20062,
+    "name": "Jordyn Tyson",
     "position": "WR",
-    "team": "IND",
-    "is_rookie": false
+    "team": "NO",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 18261,
@@ -1950,13 +1936,6 @@
     "name": "Ryan Flournoy",
     "position": "WR",
     "team": "DAL",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 19279,
-    "name": "Justin Walley",
-    "position": "CB",
-    "team": "IND",
     "is_rookie": false
   },
   {
@@ -1979,13 +1958,6 @@
     "position": "LB",
     "team": "CLE",
     "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 20062,
-    "name": "Jordyn Tyson",
-    "position": "WR",
-    "team": "NO",
-    "is_rookie": true
   },
   {
     "fleaflicker_id": 16288,
@@ -2016,10 +1988,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16256,
-    "name": "Kyle Pitts",
-    "position": "TE",
-    "team": "ATL",
+    "fleaflicker_id": 18381,
+    "name": "Marvin Harrison",
+    "position": "WR",
+    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -2030,10 +2002,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16808,
-    "name": "Trent McDuffie",
+    "fleaflicker_id": 20570,
+    "name": "Kapena Gushiken",
     "position": "CB",
-    "team": "LAR",
+    "team": "IND",
+    "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 16256,
+    "name": "Kyle Pitts",
+    "position": "TE",
+    "team": "ATL",
     "is_rookie": false
   },
   {
@@ -2051,6 +2030,27 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 18371,
+    "name": "Quinyon Mitchell",
+    "position": "CB",
+    "team": "PHI",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20109,
+    "name": "Antonio Williams",
+    "position": "WR",
+    "team": "WAS",
+    "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 16808,
+    "name": "Trent McDuffie",
+    "position": "CB",
+    "team": "LAR",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 16844,
     "name": "Roger McCreary",
     "position": "CB",
@@ -2062,13 +2062,6 @@
     "name": "Shemar James",
     "position": "LB",
     "team": "DAL",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18371,
-    "name": "Quinyon Mitchell",
-    "position": "CB",
-    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -2100,10 +2093,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17292,
-    "name": "Josh Jobe",
-    "position": "CB",
-    "team": "SEA",
+    "fleaflicker_id": 17740,
+    "name": "Xavier Hutchinson",
+    "position": "WR",
+    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -2149,18 +2142,18 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20109,
-    "name": "Antonio Williams",
+    "fleaflicker_id": 9380,
+    "name": "Keenan Allen",
     "position": "WR",
-    "team": "WAS",
-    "is_rookie": true
+    "team": "SF",
+    "is_rookie": false
   },
   {
-    "fleaflicker_id": 9754,
-    "name": "Brandon McManus",
+    "fleaflicker_id": 20243,
+    "name": "Trey Smack",
     "position": "K",
-    "team": "LAR",
-    "is_rookie": false
+    "team": "GB",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 12017,
@@ -2170,10 +2163,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17627,
-    "name": "Tank Dell",
-    "position": "WR",
-    "team": "HOU",
+    "fleaflicker_id": 9754,
+    "name": "Brandon McManus",
+    "position": "K",
+    "team": "LAR",
     "is_rookie": false
   },
   {
@@ -2181,20 +2174,6 @@
     "name": "Dallas Turner",
     "position": "EDR",
     "team": "MIN",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 9380,
-    "name": "Keenan Allen",
-    "position": "WR",
-    "team": "SF",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 17740,
-    "name": "Xavier Hutchinson",
-    "position": "WR",
-    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -2219,9 +2198,23 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 20148,
+    "name": "Wade Woodaz",
+    "position": "LB",
+    "team": "HOU",
+    "is_rookie": true
+  },
+  {
     "fleaflicker_id": 14656,
     "name": "Jeffery Simmons",
     "position": "IL",
+    "team": "CHI",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 14916,
+    "name": "Cam Lewis",
+    "position": "S",
     "team": "CHI",
     "is_rookie": false
   },
@@ -2230,13 +2223,6 @@
     "name": "Elijah Molden",
     "position": "S",
     "team": "LAC",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 19332,
-    "name": "Savion Williams",
-    "position": "WR",
-    "team": "GB",
     "is_rookie": false
   },
   {
@@ -2303,13 +2289,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 12441,
-    "name": "Kalif Raymond",
-    "position": "WR",
-    "team": "CHI",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 15605,
     "name": "Julian Blackmon",
     "position": "S",
@@ -2345,10 +2324,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 14655,
-    "name": "Quinnen Williams",
-    "position": "IL",
-    "team": "DAL",
+    "fleaflicker_id": 13776,
+    "name": "Calvin Ridley",
+    "position": "WR",
+    "team": "TEN",
     "is_rookie": false
   },
   {
@@ -2366,18 +2345,18 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 14655,
+    "name": "Quinnen Williams",
+    "position": "IL",
+    "team": "DAL",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 20046,
     "name": "Mansoor Delane",
     "position": "CB",
     "team": "KC",
     "is_rookie": true
-  },
-  {
-    "fleaflicker_id": 13776,
-    "name": "Calvin Ridley",
-    "position": "WR",
-    "team": "TEN",
-    "is_rookie": false
   },
   {
     "fleaflicker_id": 19342,
@@ -2387,10 +2366,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17003,
-    "name": "Riq Woolen",
-    "position": "CB",
-    "team": "PHI",
+    "fleaflicker_id": 16912,
+    "name": "Chig Okonkwo",
+    "position": "TE",
+    "team": "WAS",
     "is_rookie": false
   },
   {
@@ -2415,13 +2394,6 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 16912,
-    "name": "Chig Okonkwo",
-    "position": "TE",
-    "team": "WAS",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 14780,
     "name": "Maxx Crosby",
     "position": "EDR",
@@ -2436,6 +2408,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 20095,
+    "name": "Germie Bernard",
+    "position": "WR",
+    "team": "PIT",
+    "is_rookie": true
+  },
+  {
     "fleaflicker_id": 16950,
     "name": "Christian Benford",
     "position": "CB",
@@ -2448,13 +2427,6 @@
     "position": "CB",
     "team": "SF",
     "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 20095,
-    "name": "Germie Bernard",
-    "position": "WR",
-    "team": "PIT",
-    "is_rookie": true
   },
   {
     "fleaflicker_id": 16821,
@@ -2478,10 +2450,10 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 13035,
-    "name": "Jake Elliott",
-    "position": "K",
-    "team": "PHI",
+    "fleaflicker_id": 17978,
+    "name": "Emari Demercado",
+    "position": "RB",
+    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -2492,6 +2464,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 15679,
+    "name": "Colby Parkinson",
+    "position": "TE",
+    "team": "LAR",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 20144,
     "name": "Bryce Boettcher",
     "position": "LB",
@@ -2499,17 +2478,10 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 18941,
-    "name": "Josh Wallace",
-    "position": "CB",
-    "team": "LAR",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 16314,
-    "name": "Tommy Tremble",
-    "position": "TE",
-    "team": "CAR",
+    "fleaflicker_id": 13035,
+    "name": "Jake Elliott",
+    "position": "K",
+    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -2520,10 +2492,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 15568,
-    "name": "A.J. Dillon",
-    "position": "RB",
-    "team": "PHI",
+    "fleaflicker_id": 12970,
+    "name": "Cooper Kupp",
+    "position": "WR",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18941,
+    "name": "Josh Wallace",
+    "position": "CB",
+    "team": "LAR",
     "is_rookie": false
   },
   {
@@ -2534,24 +2513,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 12970,
-    "name": "Cooper Kupp",
-    "position": "WR",
-    "team": "SEA",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 18119,
     "name": "Ronnie Hickman",
     "position": "S",
     "team": "CLE",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 11261,
-    "name": "Darren Waller",
-    "position": "TE",
-    "team": "CAR",
     "is_rookie": false
   },
   {
@@ -2583,6 +2548,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 12441,
+    "name": "Kalif Raymond",
+    "position": "WR",
+    "team": "CHI",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 15623,
     "name": "Alohi Gilman",
     "position": "S",
@@ -2608,13 +2580,6 @@
     "name": "Riley Moss",
     "position": "CB",
     "team": "DEN",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 13813,
-    "name": "Dallas Goedert",
-    "position": "TE",
-    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -2646,17 +2611,17 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 15718,
+    "name": "Justin Strnad",
+    "position": "LB",
+    "team": "DEN",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 19271,
     "name": "Azareye'h Thomas",
     "position": "CB",
     "team": "NYJ",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 12902,
-    "name": "Myles Garrett",
-    "position": "EDR",
-    "team": "LAR",
     "is_rookie": false
   },
   {
@@ -2681,6 +2646,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 12902,
+    "name": "Myles Garrett",
+    "position": "EDR",
+    "team": "LAR",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 16546,
     "name": "Isaiah McDuffie",
     "position": "LB",
@@ -2695,11 +2667,11 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20058,
-    "name": "Makai Lemon",
-    "position": "WR",
+    "fleaflicker_id": 13813,
+    "name": "Dallas Goedert",
+    "position": "TE",
     "team": "PHI",
-    "is_rookie": true
+    "is_rookie": false
   },
   {
     "fleaflicker_id": 19784,
@@ -2716,24 +2688,17 @@
     "is_rookie": true
   },
   {
+    "fleaflicker_id": 17075,
+    "name": "Jake Hansen",
+    "position": "LB",
+    "team": "HOU",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 16901,
     "name": "Kerby Joseph",
     "position": "S",
     "team": "DET",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 15679,
-    "name": "Colby Parkinson",
-    "position": "TE",
-    "team": "LAR",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18015,
-    "name": "Ty Okada",
-    "position": "S",
-    "team": "SEA",
     "is_rookie": false
   },
   {
@@ -2744,11 +2709,11 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16806,
-    "name": "Derek Stingley",
-    "position": "CB",
-    "team": "HOU",
-    "is_rookie": false
+    "fleaflicker_id": 20058,
+    "name": "Makai Lemon",
+    "position": "WR",
+    "team": "PHI",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 13871,
@@ -2772,9 +2737,16 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 13853,
-    "name": "Dalton Schultz",
-    "position": "TE",
+    "fleaflicker_id": 15574,
+    "name": "Jaylon Johnson",
+    "position": "CB",
+    "team": "CHI",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16806,
+    "name": "Derek Stingley",
+    "position": "CB",
     "team": "HOU",
     "is_rookie": false
   },
@@ -2783,6 +2755,20 @@
     "name": "Harrison Butker",
     "position": "K",
     "team": "KC",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18015,
+    "name": "Ty Okada",
+    "position": "S",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 13853,
+    "name": "Dalton Schultz",
+    "position": "TE",
+    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -2807,24 +2793,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20285,
-    "name": "Harold Perkins",
-    "position": "LB",
-    "team": "ATL",
-    "is_rookie": true
-  },
-  {
-    "fleaflicker_id": 12140,
-    "name": "Tyler Higbee",
-    "position": "TE",
-    "team": "LAR",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 20200,
     "name": "Emmett Johnson",
     "position": "RB",
     "team": "KC",
+    "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 20285,
+    "name": "Harold Perkins",
+    "position": "LB",
+    "team": "ATL",
     "is_rookie": true
   },
   {
@@ -2835,10 +2814,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 15574,
-    "name": "Jaylon Johnson",
-    "position": "CB",
-    "team": "CHI",
+    "fleaflicker_id": 19298,
+    "name": "Tre' Harris",
+    "position": "WR",
+    "team": "LAC",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 12140,
+    "name": "Tyler Higbee",
+    "position": "TE",
+    "team": "LAR",
     "is_rookie": false
   },
   {
@@ -2870,6 +2856,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 16852,
+    "name": "Nik Bonitto",
+    "position": "EDR",
+    "team": "DEN",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 16047,
     "name": "Joe Bachie",
     "position": "LB",
@@ -2882,6 +2875,13 @@
     "position": "IL",
     "team": "CIN",
     "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20175,
+    "name": "Malik Muhammad",
+    "position": "CB",
+    "team": "CHI",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 16809,
@@ -2912,13 +2912,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20175,
-    "name": "Malik Muhammad",
-    "position": "CB",
-    "team": "CHI",
-    "is_rookie": true
-  },
-  {
     "fleaflicker_id": 18392,
     "name": "Keon Coleman",
     "position": "WR",
@@ -2940,13 +2933,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20118,
-    "name": "Kaelon Black",
-    "position": "RB",
-    "team": "SF",
-    "is_rookie": true
-  },
-  {
     "fleaflicker_id": 13795,
     "name": "Courtland Sutton",
     "position": "WR",
@@ -2961,11 +2947,11 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 16351,
-    "name": "Tommy Togiai",
-    "position": "IL",
-    "team": "HOU",
-    "is_rookie": false
+    "fleaflicker_id": 20118,
+    "name": "Kaelon Black",
+    "position": "RB",
+    "team": "SF",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 19323,
@@ -3000,6 +2986,13 @@
     "name": "Jalen McMillan",
     "position": "WR",
     "team": "TB",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 11524,
+    "name": "Alex Singleton",
+    "position": "LB",
+    "team": "DEN",
     "is_rookie": false
   },
   {
@@ -3059,13 +3052,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16852,
-    "name": "Nik Bonitto",
-    "position": "EDR",
-    "team": "DEN",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 20152,
     "name": "Jermod McCoy",
     "position": "CB",
@@ -3087,6 +3073,13 @@
     "is_rookie": true
   },
   {
+    "fleaflicker_id": 15568,
+    "name": "A.J. Dillon",
+    "position": "RB",
+    "team": "PHI",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 11221,
     "name": "Danielle Hunter",
     "position": "EDR",
@@ -3105,6 +3098,13 @@
     "name": "Cor'Dale Flott",
     "position": "CB",
     "team": "TEN",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16867,
+    "name": "Cam Taylor-Britt",
+    "position": "CB",
+    "team": "IND",
     "is_rookie": false
   },
   {
@@ -3185,13 +3185,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18484,
-    "name": "AJ Barner",
-    "position": "TE",
-    "team": "SEA",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16804,
     "name": "Travon Walker",
     "position": "EDR",
@@ -3213,6 +3206,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 13325,
+    "name": "Austin Ekeler",
+    "position": "RB",
+    "team": "WAS",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 15538,
     "name": "Derrick Brown",
     "position": "IL",
@@ -3227,17 +3227,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 11176,
-    "name": "Leonard Williams",
-    "position": "IL",
+    "fleaflicker_id": 18484,
+    "name": "AJ Barner",
+    "position": "TE",
     "team": "SEA",
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 13325,
-    "name": "Austin Ekeler",
-    "position": "RB",
-    "team": "WAS",
+    "fleaflicker_id": 11176,
+    "name": "Leonard Williams",
+    "position": "IL",
+    "team": "SEA",
     "is_rookie": false
   },
   {
@@ -3304,10 +3304,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 14916,
-    "name": "Cam Lewis",
-    "position": "S",
-    "team": "CHI",
+    "fleaflicker_id": 18361,
+    "name": "Brian Thomas",
+    "position": "WR",
+    "team": "JAC",
     "is_rookie": false
   },
   {
@@ -3346,13 +3346,6 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 18361,
-    "name": "Brian Thomas",
-    "position": "WR",
-    "team": "JAC",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 20132,
     "name": "Derrick Moore",
     "position": "EDR",
@@ -3388,10 +3381,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 15718,
-    "name": "Justin Strnad",
-    "position": "LB",
-    "team": "DEN",
+    "fleaflicker_id": 18169,
+    "name": "Chris Brooks",
+    "position": "RB",
+    "team": "GB",
     "is_rookie": false
   },
   {
@@ -3444,38 +3437,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 13829,
-    "name": "Mark Andrews",
-    "position": "TE",
-    "team": "BAL",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 17075,
-    "name": "Jake Hansen",
-    "position": "LB",
-    "team": "HOU",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 17243,
-    "name": "Rashid Shaheed",
-    "position": "WR",
-    "team": "SEA",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 15618,
-    "name": "Josh Uche",
-    "position": "EDR",
-    "team": "MIA",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 14223,
     "name": "Charvarius Ward",
     "position": "CB",
     "team": "IND",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 13829,
+    "name": "Mark Andrews",
+    "position": "TE",
+    "team": "BAL",
     "is_rookie": false
   },
   {
@@ -3486,10 +3458,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18169,
-    "name": "Chris Brooks",
-    "position": "RB",
-    "team": "GB",
+    "fleaflicker_id": 15618,
+    "name": "Josh Uche",
+    "position": "EDR",
+    "team": "MIA",
     "is_rookie": false
   },
   {
@@ -3497,20 +3469,6 @@
     "name": "Mike Hughes",
     "position": "CB",
     "team": "ATL",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 17667,
-    "name": "Zach Charbonnet",
-    "position": "RB",
-    "team": "SEA",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 19272,
-    "name": "TreVeyon Henderson",
-    "position": "RB",
-    "team": "NE",
     "is_rookie": false
   },
   {
@@ -3539,6 +3497,13 @@
     "name": "Yaya Diaby",
     "position": "EDR",
     "team": "TB",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 17243,
+    "name": "Rashid Shaheed",
+    "position": "WR",
+    "team": "SEA",
     "is_rookie": false
   },
   {
@@ -3640,6 +3605,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 12974,
+    "name": "Jonnu Smith",
+    "position": "TE",
+    "team": "GB",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 19251,
     "name": "Mason Graham",
     "position": "IL",
@@ -3661,24 +3633,17 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 18459,
+    "name": "Jaylen Wright",
+    "position": "RB",
+    "team": "MIA",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 18655,
     "name": "Levi Drake Rodriguez",
     "position": "IL",
     "team": "MIN",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 17599,
-    "name": "Jalen Carter",
-    "position": "IL",
-    "team": "PHI",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 12974,
-    "name": "Jonnu Smith",
-    "position": "TE",
-    "team": "GB",
     "is_rookie": false
   },
   {
@@ -3693,6 +3658,13 @@
     "name": "Deonte Banks",
     "position": "CB",
     "team": "NYG",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 17599,
+    "name": "Jalen Carter",
+    "position": "IL",
+    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -3780,10 +3752,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 10290,
-    "name": "DeMarcus Lawrence",
-    "position": "EDR",
-    "team": "SEA",
+    "fleaflicker_id": 19966,
+    "name": "Jordan Turner",
+    "position": "LB",
+    "team": "DEN",
     "is_rookie": false
   },
   {
@@ -3798,6 +3770,20 @@
     "name": "Marcus Epps",
     "position": "S",
     "team": "PHI",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 10290,
+    "name": "DeMarcus Lawrence",
+    "position": "EDR",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 14765,
+    "name": "C.J. Gardner-Johnson",
+    "position": "CB",
+    "team": "CHI",
     "is_rookie": false
   },
   {
@@ -3850,17 +3836,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16828,
-    "name": "Devonte Wyatt",
-    "position": "IL",
-    "team": "GB",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 12965,
     "name": "Alvin Kamara",
     "position": "RB",
     "team": "NO",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16828,
+    "name": "Devonte Wyatt",
+    "position": "IL",
+    "team": "GB",
     "is_rookie": false
   },
   {
@@ -3885,6 +3871,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 11261,
+    "name": "Darren Waller",
+    "position": "TE",
+    "team": "CAR",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 14721,
     "name": "Dre'Mont Jones",
     "position": "EDR",
@@ -3892,10 +3885,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17668,
-    "name": "Kobie Turner",
-    "position": "IL",
-    "team": "LAR",
+    "fleaflicker_id": 17639,
+    "name": "Darnell Washington",
+    "position": "TE",
+    "team": "PIT",
     "is_rookie": false
   },
   {
@@ -3913,13 +3906,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17650,
-    "name": "DeMarvion Overshown",
-    "position": "LB",
-    "team": "DAL",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 14675,
     "name": "Rashan Gary",
     "position": "EDR",
@@ -3927,17 +3913,31 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17639,
-    "name": "Darnell Washington",
-    "position": "TE",
-    "team": "PIT",
+    "fleaflicker_id": 17650,
+    "name": "DeMarvion Overshown",
+    "position": "LB",
+    "team": "DAL",
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16867,
-    "name": "Cam Taylor-Britt",
+    "fleaflicker_id": 17668,
+    "name": "Kobie Turner",
+    "position": "IL",
+    "team": "LAR",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18556,
+    "name": "Nehemiah Pritchett",
     "position": "CB",
-    "team": "IND",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 12009,
+    "name": "Sheldon Rankins",
+    "position": "IL",
+    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -3948,13 +3948,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18459,
-    "name": "Jaylen Wright",
-    "position": "RB",
-    "team": "MIA",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 10245,
     "name": "Khalil Mack",
     "position": "EDR",
@@ -3962,17 +3955,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16247,
-    "name": "Odafe Oweh",
-    "position": "EDR",
-    "team": "WAS",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 14665,
     "name": "Noah Fant",
     "position": "TE",
     "team": "NO",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16247,
+    "name": "Odafe Oweh",
+    "position": "EDR",
+    "team": "WAS",
     "is_rookie": false
   },
   {
@@ -4001,6 +3994,13 @@
     "name": "Mekhi Blackmon",
     "position": "CB",
     "team": "CLE",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 13797,
+    "name": "Isaac Yiadom",
+    "position": "CB",
+    "team": "CHI",
     "is_rookie": false
   },
   {
@@ -4053,13 +4053,6 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 12009,
-    "name": "Sheldon Rankins",
-    "position": "IL",
-    "team": "HOU",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16856,
     "name": "Leo Chenal",
     "position": "LB",
@@ -4095,6 +4088,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 17725,
+    "name": "Kayshon Boutte",
+    "position": "WR",
+    "team": "HOU",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 17785,
     "name": "Kei'Trel Clark",
     "position": "CB",
@@ -4107,13 +4107,6 @@
     "position": "EDR",
     "team": "LAC",
     "is_rookie": true
-  },
-  {
-    "fleaflicker_id": 16819,
-    "name": "Jordan Davis",
-    "position": "IL",
-    "team": "JAC",
-    "is_rookie": false
   },
   {
     "fleaflicker_id": 19311,
@@ -4134,6 +4127,20 @@
     "name": "Tershawn Wharton",
     "position": "IL",
     "team": "CAR",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16819,
+    "name": "Jordan Davis",
+    "position": "IL",
+    "team": "JAC",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19205,
+    "name": "Dondrea Tillman",
+    "position": "EDR",
+    "team": "DEN",
     "is_rookie": false
   },
   {
@@ -4165,13 +4172,6 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 15531,
-    "name": "Brandon Aiyuk",
-    "position": "WR",
-    "team": "WAS",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 19520,
     "name": "Tez Johnson",
     "position": "WR",
@@ -4179,17 +4179,17 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 16326,
+    "name": "Tutu Atwell",
+    "position": "WR",
+    "team": "LAR",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 17470,
     "name": "Isaiah Pola-Mao",
     "position": "S",
     "team": "LV",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 13825,
-    "name": "Uchenna Nwosu",
-    "position": "EDR",
-    "team": "SEA",
     "is_rookie": false
   },
   {
@@ -4207,24 +4207,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17015,
-    "name": "Malcolm Rodriguez",
-    "position": "LB",
-    "team": "DET",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 12975,
-    "name": "Joe Mixon",
-    "position": "RB",
+    "fleaflicker_id": 13825,
+    "name": "Uchenna Nwosu",
+    "position": "EDR",
     "team": "SEA",
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19158,
-    "name": "Te'Cory Couch",
-    "position": "CB",
-    "team": "BUF",
+    "fleaflicker_id": 17015,
+    "name": "Malcolm Rodriguez",
+    "position": "LB",
+    "team": "DET",
     "is_rookie": false
   },
   {
@@ -4242,10 +4235,24 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 12975,
+    "name": "Joe Mixon",
+    "position": "RB",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 17829,
     "name": "Moro Ojomo",
     "position": "IL",
     "team": "PHI",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19272,
+    "name": "TreVeyon Henderson",
+    "position": "RB",
+    "team": "NE",
     "is_rookie": false
   },
   {
@@ -4270,17 +4277,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16815,
-    "name": "Kayvon Thibodeaux",
-    "position": "EDR",
-    "team": "NYG",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16430,
     "name": "Noah Gray",
     "position": "TE",
     "team": "KC",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19428,
+    "name": "Mac McWilliams",
+    "position": "CB",
+    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -4298,6 +4305,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 19158,
+    "name": "Te'Cory Couch",
+    "position": "CB",
+    "team": "BUF",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 19938,
     "name": "Keyon Martin",
     "position": "CB",
@@ -4305,11 +4319,18 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20148,
-    "name": "Wade Woodaz",
-    "position": "LB",
-    "team": "HOU",
-    "is_rookie": true
+    "fleaflicker_id": 16898,
+    "name": "Velus Jones",
+    "position": "WR",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16815,
+    "name": "Kayvon Thibodeaux",
+    "position": "EDR",
+    "team": "NYG",
+    "is_rookie": false
   },
   {
     "fleaflicker_id": 20159,
@@ -4319,38 +4340,10 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 18440,
-    "name": "Braden Fiske",
-    "position": "IL",
-    "team": "LAR",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 12054,
-    "name": "Jarran Reed",
-    "position": "IL",
-    "team": "SEA",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 16326,
-    "name": "Tutu Atwell",
-    "position": "WR",
-    "team": "LAR",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16800,
     "name": "Jermaine Johnson",
     "position": "EDR",
     "team": "TEN",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 19404,
-    "name": "Oronde Gadsden",
-    "position": "TE",
-    "team": "LAC",
     "is_rookie": false
   },
   {
@@ -4361,24 +4354,24 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 17666,
-    "name": "Derick Hall",
-    "position": "EDR",
-    "team": "SEA",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 16872,
-    "name": "Jalen Tolbert",
-    "position": "WR",
-    "team": "MIA",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18949,
-    "name": "Omar Speights",
-    "position": "LB",
+    "fleaflicker_id": 18440,
+    "name": "Braden Fiske",
+    "position": "IL",
     "team": "LAR",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19404,
+    "name": "Oronde Gadsden",
+    "position": "TE",
+    "team": "LAC",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 12054,
+    "name": "Jarran Reed",
+    "position": "IL",
+    "team": "SEA",
     "is_rookie": false
   },
   {
@@ -4389,6 +4382,27 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 16872,
+    "name": "Jalen Tolbert",
+    "position": "WR",
+    "team": "MIA",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19352,
+    "name": "Que Robinson",
+    "position": "EDR",
+    "team": "DEN",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20225,
+    "name": "Kaytron Allen",
+    "position": "RB",
+    "team": "MIA",
+    "is_rookie": true
+  },
+  {
     "fleaflicker_id": 20134,
     "name": "Jake Golday",
     "position": "LB",
@@ -4396,10 +4410,24 @@
     "is_rookie": true
   },
   {
+    "fleaflicker_id": 17666,
+    "name": "Derick Hall",
+    "position": "EDR",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 15667,
     "name": "Quez Watkins",
     "position": "WR",
     "team": "IND",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18949,
+    "name": "Omar Speights",
+    "position": "LB",
+    "team": "LAR",
     "is_rookie": false
   },
   {
@@ -4417,13 +4445,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20069,
-    "name": "D'Angelo Ponds",
-    "position": "CB",
-    "team": "NYJ",
-    "is_rookie": true
-  },
-  {
     "fleaflicker_id": 17558,
     "name": "KaVontae Turpin",
     "position": "WR",
@@ -4431,10 +4452,24 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 20069,
+    "name": "D'Angelo Ponds",
+    "position": "CB",
+    "team": "NYJ",
+    "is_rookie": true
+  },
+  {
     "fleaflicker_id": 16304,
     "name": "Osa Odighizuwa",
     "position": "IL",
     "team": "SF",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18409,
+    "name": "Roman Wilson",
+    "position": "WR",
+    "team": "PIT",
     "is_rookie": false
   },
   {
@@ -4449,13 +4484,6 @@
     "name": "Calijah Kancey",
     "position": "IL",
     "team": "TB",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18409,
-    "name": "Roman Wilson",
-    "position": "WR",
-    "team": "PIT",
     "is_rookie": false
   },
   {
@@ -4494,13 +4522,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17624,
-    "name": "Tyjae Spears",
-    "position": "RB",
-    "team": "TEN",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 19240,
     "name": "Kenneth Grant",
     "position": "IL",
@@ -4522,6 +4543,20 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 19809,
+    "name": "Corey Kiner",
+    "position": "RB",
+    "team": "NE",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 15603,
+    "name": "Michael Pittman",
+    "position": "WR",
+    "team": "PIT",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 18467,
     "name": "Jaden Hicks",
     "position": "S",
@@ -4529,24 +4564,17 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 15515,
+    "name": "Kenneth Murray",
+    "position": "LB",
+    "team": "HOU",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 16332,
     "name": "Alim McNeill",
     "position": "IL",
     "team": "DET",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 20123,
-    "name": "Max Klare",
-    "position": "TE",
-    "team": "LAR",
-    "is_rookie": true
-  },
-  {
-    "fleaflicker_id": 17707,
-    "name": "Clark Phillips",
-    "position": "CB",
-    "team": "CHI",
     "is_rookie": false
   },
   {
@@ -4564,18 +4592,18 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 20085,
-    "name": "Marlin Klein",
-    "position": "TE",
-    "team": "HOU",
-    "is_rookie": true
-  },
-  {
     "fleaflicker_id": 17793,
     "name": "Noah Sewell",
     "position": "LB",
     "team": "CHI",
     "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20123,
+    "name": "Max Klare",
+    "position": "TE",
+    "team": "LAR",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 15594,
@@ -4585,11 +4613,11 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20225,
-    "name": "Kaytron Allen",
+    "fleaflicker_id": 17175,
+    "name": "Tyler Goodson",
     "position": "RB",
-    "team": "MIA",
-    "is_rookie": true
+    "team": "DAL",
+    "is_rookie": false
   },
   {
     "fleaflicker_id": 16899,
@@ -4627,10 +4655,24 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19809,
-    "name": "Corey Kiner",
-    "position": "RB",
-    "team": "NE",
+    "fleaflicker_id": 20129,
+    "name": "Zavion Thomas",
+    "position": "WR",
+    "team": "CHI",
+    "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 17292,
+    "name": "Josh Jobe",
+    "position": "CB",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 15564,
+    "name": "Van Jefferson",
+    "position": "WR",
+    "team": "WAS",
     "is_rookie": false
   },
   {
@@ -4655,11 +4697,11 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20238,
-    "name": "CJ Daniels",
-    "position": "WR",
-    "team": "LAR",
-    "is_rookie": true
+    "fleaflicker_id": 15149,
+    "name": "Shy Tuttle",
+    "position": "IL",
+    "team": "WAS",
+    "is_rookie": false
   },
   {
     "fleaflicker_id": 14981,
@@ -4667,13 +4709,6 @@
     "position": "S",
     "team": "ARI",
     "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 20129,
-    "name": "Zavion Thomas",
-    "position": "WR",
-    "team": "CHI",
-    "is_rookie": true
   },
   {
     "fleaflicker_id": 17679,
@@ -4690,17 +4725,24 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17956,
-    "name": "Xavier Smith",
-    "position": "WR",
-    "team": "LAR",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16932,
     "name": "Daniel Bellinger",
     "position": "TE",
     "team": "TEN",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16849,
+    "name": "John Metchie",
+    "position": "WR",
+    "team": "CAR",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 17956,
+    "name": "Xavier Smith",
+    "position": "WR",
+    "team": "LAR",
     "is_rookie": false
   },
   {
@@ -4718,6 +4760,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 17697,
+    "name": "Derius Davis",
+    "position": "WR",
+    "team": "LAC",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 14868,
     "name": "E.J. Speed",
     "position": "LB",
@@ -4725,16 +4774,16 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19205,
-    "name": "Dondrea Tillman",
-    "position": "EDR",
-    "team": "DEN",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 14714,
     "name": "Drew Sample",
     "position": "TE",
+    "team": "CIN",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 15615,
+    "name": "Kyle Dugger",
+    "position": "S",
     "team": "CIN",
     "is_rookie": false
   },
@@ -4746,11 +4795,11 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 10250,
-    "name": "Aaron Donald",
-    "position": "IL",
+    "fleaflicker_id": 20238,
+    "name": "CJ Daniels",
+    "position": "WR",
     "team": "LAR",
-    "is_rookie": false
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 18380,
@@ -4767,10 +4816,17 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 15603,
-    "name": "Michael Pittman",
-    "position": "WR",
-    "team": "PIT",
+    "fleaflicker_id": 10250,
+    "name": "Aaron Donald",
+    "position": "IL",
+    "team": "LAR",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 10389,
+    "name": "Shelby Harris",
+    "position": "IL",
+    "team": "NYG",
     "is_rookie": false
   },
   {
@@ -4779,13 +4835,6 @@
     "position": "TE",
     "team": "JAC",
     "is_rookie": true
-  },
-  {
-    "fleaflicker_id": 10389,
-    "name": "Shelby Harris",
-    "position": "IL",
-    "team": "NYG",
-    "is_rookie": false
   },
   {
     "fleaflicker_id": 20261,
@@ -4858,10 +4907,24 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 19244,
+    "name": "Travis Hunter",
+    "position": "WR/CB",
+    "team": "JAC",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 15911,
     "name": "LaCale London",
     "position": "IL",
     "team": "ATL",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16883,
+    "name": "Logan Hall",
+    "position": "IL",
+    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -4872,17 +4935,17 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 19244,
-    "name": "Travis Hunter",
-    "position": "WR/CB",
-    "team": "JAC",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 17690,
     "name": "Adetomiwa Adebawore",
     "position": "IL",
     "team": "IND",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19484,
+    "name": "Karene Reid",
+    "position": "LB",
+    "team": "DEN",
     "is_rookie": false
   },
   {
@@ -4891,13 +4954,6 @@
     "position": "IL",
     "team": "LAC",
     "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 20128,
-    "name": "Brandon Cisse",
-    "position": "CB",
-    "team": "GB",
-    "is_rookie": true
   },
   {
     "fleaflicker_id": 13030,
@@ -5012,13 +5068,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16849,
-    "name": "John Metchie",
-    "position": "WR",
-    "team": "CAR",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 13839,
     "name": "B.J. Hill",
     "position": "IL",
@@ -5030,6 +5079,13 @@
     "name": "Quincy Riley",
     "position": "CB",
     "team": "NO",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19431,
+    "name": "Mitchell Evans",
+    "position": "TE",
+    "team": "CAR",
     "is_rookie": false
   },
   {
@@ -5054,13 +5110,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 15149,
-    "name": "Shy Tuttle",
-    "position": "IL",
-    "team": "WAS",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 20203,
     "name": "Hezekiah Masses",
     "position": "CB",
@@ -5075,10 +5124,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16939,
-    "name": "Coby Bryant",
-    "position": "DB",
-    "team": "CHI",
+    "fleaflicker_id": 18426,
+    "name": "Jer'Zhan Newton",
+    "position": "IL",
+    "team": "WAS",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16265,
+    "name": "Elijah Moore",
+    "position": "WR",
+    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -5089,24 +5145,17 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 15575,
+    "name": "Adam Trautman",
+    "position": "TE",
+    "team": "DEN",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 19273,
     "name": "Kyle Williams",
     "position": "WR",
     "team": "NE",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 19431,
-    "name": "Mitchell Evans",
-    "position": "TE",
-    "team": "CAR",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 17495,
-    "name": "Jashaun Corbin",
-    "position": "RB",
-    "team": "DAL",
     "is_rookie": false
   },
   {
@@ -5117,31 +5166,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 15575,
-    "name": "Adam Trautman",
-    "position": "TE",
-    "team": "DEN",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 16424,
-    "name": "Jonathon Cooper",
-    "position": "EDR",
-    "team": "DEN",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16273,
     "name": "Dayo Odeyingbo",
     "position": "EDR",
     "team": "CHI",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 16898,
-    "name": "Velus Jones",
-    "position": "WR",
-    "team": "SEA",
     "is_rookie": false
   },
   {
@@ -5166,13 +5194,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 15564,
-    "name": "Van Jefferson",
-    "position": "WR",
-    "team": "WAS",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 17824,
     "name": "DJ Ivey",
     "position": "CB",
@@ -5180,10 +5201,24 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20130,
-    "name": "Sam Roush",
-    "position": "TE",
-    "team": "CHI",
+    "fleaflicker_id": 13939,
+    "name": "Tim Settle",
+    "position": "IL",
+    "team": "WAS",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19403,
+    "name": "KeAndre Lambert-Smith",
+    "position": "WR",
+    "team": "LAC",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20572,
+    "name": "Jaden Bradley",
+    "position": "WR",
+    "team": "WAS",
     "is_rookie": true
   },
   {
@@ -5194,18 +5229,18 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19352,
-    "name": "Que Robinson",
-    "position": "EDR",
-    "team": "DEN",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 20174,
     "name": "Dani Dennis-Sutton",
     "position": "EDR",
     "team": "GB",
     "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 13018,
+    "name": "Deatrich Wise",
+    "position": "IL",
+    "team": "WAS",
+    "is_rookie": false
   },
   {
     "fleaflicker_id": 19407,
@@ -5243,24 +5278,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16803,
-    "name": "Treylon Burks",
-    "position": "WR",
-    "team": "WAS",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 9410,
     "name": "Kyle Juszczyk",
     "position": "RB",
     "team": "SF",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 15615,
-    "name": "Kyle Dugger",
-    "position": "S",
-    "team": "CIN",
     "is_rookie": false
   },
   {
@@ -5290,13 +5311,6 @@
     "position": "EDR",
     "team": "BUF",
     "is_rookie": true
-  },
-  {
-    "fleaflicker_id": 14798,
-    "name": "Charles Omenihu",
-    "position": "IL",
-    "team": "WAS",
-    "is_rookie": false
   },
   {
     "fleaflicker_id": 18579,
@@ -5376,6 +5390,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 16266,
+    "name": "Christian Barmore",
+    "position": "IL",
+    "team": "HOU",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 20106,
     "name": "Jaishawn Barham",
     "position": "LB",
@@ -5387,13 +5408,6 @@
     "name": "Lathan Ransom",
     "position": "S",
     "team": "CAR",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 16265,
-    "name": "Elijah Moore",
-    "position": "WR",
-    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -5432,6 +5446,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 20107,
+    "name": "Eli Stowers",
+    "position": "TE",
+    "team": "PHI",
+    "is_rookie": true
+  },
+  {
     "fleaflicker_id": 20111,
     "name": "Lee Hunter",
     "position": "IL",
@@ -5446,13 +5467,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17057,
-    "name": "Jonathan Ford",
-    "position": "IL",
-    "team": "GB",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 19299,
     "name": "Jamaree Caldwell",
     "position": "IL",
@@ -5464,13 +5478,6 @@
     "name": "Solomon Thomas",
     "position": "IL",
     "team": "TEN",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 17175,
-    "name": "Tyler Goodson",
-    "position": "RB",
-    "team": "DAL",
     "is_rookie": false
   },
   {
@@ -5495,13 +5502,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16883,
-    "name": "Logan Hall",
-    "position": "IL",
-    "team": "HOU",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 17263,
     "name": "Jack Cochrane",
     "position": "LB",
@@ -5509,10 +5509,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20107,
-    "name": "Eli Stowers",
+    "fleaflicker_id": 20130,
+    "name": "Sam Roush",
     "position": "TE",
-    "team": "PHI",
+    "team": "CHI",
     "is_rookie": true
   },
   {
@@ -5535,13 +5535,6 @@
     "position": "CB",
     "team": "ATL",
     "is_rookie": true
-  },
-  {
-    "fleaflicker_id": 18556,
-    "name": "Nehemiah Pritchett",
-    "position": "CB",
-    "team": "SEA",
-    "is_rookie": false
   },
   {
     "fleaflicker_id": 16954,
@@ -5621,6 +5614,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 15569,
+    "name": "Trevon Diggs",
+    "position": "CB",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 15698,
     "name": "James Lynch",
     "position": "IL",
@@ -5635,10 +5635,24 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 20086,
+    "name": "Kayden McDonald",
+    "position": "IL",
+    "team": "HOU",
+    "is_rookie": true
+  },
+  {
     "fleaflicker_id": 18222,
     "name": "Christian Izien",
     "position": "S",
     "team": "DET",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16803,
+    "name": "Treylon Burks",
+    "position": "WR",
+    "team": "WAS",
     "is_rookie": false
   },
   {
@@ -5698,13 +5712,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 14681,
-    "name": "Jerry Tillery",
-    "position": "IL",
-    "team": "IND",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 13821,
     "name": "Oren Burks",
     "position": "LB",
@@ -5719,25 +5726,25 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 17697,
-    "name": "Derius Davis",
-    "position": "WR",
-    "team": "LAC",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 19339,
-    "name": "Tai Felton",
-    "position": "WR",
-    "team": "MIN",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 17865,
     "name": "Caleb Murphy",
     "position": "EDR",
     "team": "LAC",
     "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18394,
+    "name": "DeWayne Carter",
+    "position": "IL",
+    "team": "BUF",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20158,
+    "name": "Elijah Sarratt",
+    "position": "WR",
+    "team": "BAL",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 17986,
@@ -5768,32 +5775,11 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20158,
-    "name": "Elijah Sarratt",
+    "fleaflicker_id": 19339,
+    "name": "Tai Felton",
     "position": "WR",
-    "team": "BAL",
-    "is_rookie": true
-  },
-  {
-    "fleaflicker_id": 19837,
-    "name": "Mark Redman",
-    "position": "TE",
-    "team": "GB",
+    "team": "MIN",
     "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 13939,
-    "name": "Tim Settle",
-    "position": "IL",
-    "team": "WAS",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 20572,
-    "name": "Jaden Bradley",
-    "position": "WR",
-    "team": "WAS",
-    "is_rookie": true
   },
   {
     "fleaflicker_id": 13076,
@@ -5807,20 +5793,6 @@
     "name": "Broderick Washington",
     "position": "IL",
     "team": "BAL",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 16266,
-    "name": "Christian Barmore",
-    "position": "IL",
-    "team": "HOU",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 17409,
-    "name": "Markquese Bell",
-    "position": "S",
-    "team": "DAL",
     "is_rookie": false
   },
   {
@@ -5838,17 +5810,10 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 16431,
-    "name": "Nate Hobbs",
-    "position": "CB",
-    "team": "SF",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 14789,
-    "name": "Greg Gaines",
-    "position": "IL",
-    "team": "BUF",
+    "fleaflicker_id": 17409,
+    "name": "Markquese Bell",
+    "position": "S",
+    "team": "DAL",
     "is_rookie": false
   },
   {
@@ -5856,6 +5821,20 @@
     "name": "Max Hurleman",
     "position": "WR",
     "team": "PIT",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20189,
+    "name": "Nicholas Singleton",
+    "position": "RB",
+    "team": "TEN",
+    "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 16431,
+    "name": "Nate Hobbs",
+    "position": "CB",
+    "team": "SF",
     "is_rookie": false
   },
   {
@@ -5873,39 +5852,11 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20280,
-    "name": "Cole Wisniewski",
-    "position": "S",
-    "team": "PHI",
-    "is_rookie": true
-  },
-  {
-    "fleaflicker_id": 10235,
-    "name": "Jadeveon Clowney",
-    "position": "EDR",
-    "team": "HOU",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16305,
     "name": "Nahshon Wright",
     "position": "CB",
     "team": "NYJ",
     "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 19966,
-    "name": "Jordan Turner",
-    "position": "LB",
-    "team": "DEN",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 20189,
-    "name": "Nicholas Singleton",
-    "position": "RB",
-    "team": "TEN",
-    "is_rookie": true
   },
   {
     "fleaflicker_id": 12098,
@@ -5922,6 +5873,20 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 20280,
+    "name": "Cole Wisniewski",
+    "position": "S",
+    "team": "PHI",
+    "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 19279,
+    "name": "Justin Walley",
+    "position": "CB",
+    "team": "IND",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 16971,
     "name": "Connor Heyward",
     "position": "TE",
@@ -5929,17 +5894,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18163,
-    "name": "Tyrell Shavers",
-    "position": "WR",
-    "team": "BUF",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18426,
-    "name": "Jer'Zhan Newton",
-    "position": "IL",
-    "team": "WAS",
+    "fleaflicker_id": 10235,
+    "name": "Jadeveon Clowney",
+    "position": "EDR",
+    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -5947,6 +5905,13 @@
     "name": "Sydney Brown",
     "position": "S",
     "team": "ATL",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18163,
+    "name": "Tyrell Shavers",
+    "position": "WR",
+    "team": "BUF",
     "is_rookie": false
   },
   {
@@ -5968,6 +5933,13 @@
     "name": "Nate Adkins",
     "position": "TE",
     "team": "DEN",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19837,
+    "name": "Mark Redman",
+    "position": "TE",
+    "team": "GB",
     "is_rookie": false
   },
   {
@@ -6006,10 +5978,24 @@
     "is_rookie": true
   },
   {
+    "fleaflicker_id": 18523,
+    "name": "Kimani Vidal",
+    "position": "RB",
+    "team": "LAC",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 16368,
     "name": "Bobby Brown",
     "position": "IL",
     "team": "CAR",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 17026,
+    "name": "Rodney Thomas",
+    "position": "S",
+    "team": "SEA",
     "is_rookie": false
   },
   {
@@ -6034,6 +6020,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 14781,
+    "name": "Foster Moreau",
+    "position": "TE",
+    "team": "HOU",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 19309,
     "name": "Darius Alexander",
     "position": "IL",
@@ -6046,6 +6039,13 @@
     "position": "IL",
     "team": "GB",
     "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20160,
+    "name": "Colbie Young",
+    "position": "WR",
+    "team": "CIN",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 13752,
@@ -6069,18 +6069,18 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20160,
-    "name": "Colbie Young",
-    "position": "WR",
-    "team": "CIN",
-    "is_rookie": true
+    "fleaflicker_id": 19277,
+    "name": "T.J. Sanders",
+    "position": "IL",
+    "team": "BUF",
+    "is_rookie": false
   },
   {
-    "fleaflicker_id": 20086,
-    "name": "Kayden McDonald",
-    "position": "IL",
-    "team": "HOU",
-    "is_rookie": true
+    "fleaflicker_id": 17704,
+    "name": "Kelee Ringo",
+    "position": "CB",
+    "team": "PHI",
+    "is_rookie": false
   },
   {
     "fleaflicker_id": 16545,
@@ -6167,24 +6167,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18523,
-    "name": "Kimani Vidal",
-    "position": "RB",
-    "team": "LAC",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 15671,
     "name": "Charlie Woerner",
     "position": "TE",
     "team": "ATL",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18476,
-    "name": "Will Shipley",
-    "position": "RB",
-    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -6258,10 +6244,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17026,
-    "name": "Rodney Thomas",
-    "position": "S",
-    "team": "SEA",
+    "fleaflicker_id": 18910,
+    "name": "Isaiah Williams",
+    "position": "WR",
+    "team": "NYJ",
     "is_rookie": false
   },
   {
@@ -6269,13 +6255,6 @@
     "name": "Felix Anudike-Uzomah",
     "position": "EDR",
     "team": "KC",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18910,
-    "name": "Isaiah Williams",
-    "position": "WR",
-    "team": "NYJ",
     "is_rookie": false
   },
   {
@@ -6356,10 +6335,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19403,
-    "name": "KeAndre Lambert-Smith",
-    "position": "WR",
-    "team": "LAC",
+    "fleaflicker_id": 17649,
+    "name": "Luke Schoonmaker",
+    "position": "TE",
+    "team": "DAL",
     "is_rookie": false
   },
   {
@@ -6377,24 +6356,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 13018,
-    "name": "Deatrich Wise",
-    "position": "IL",
-    "team": "WAS",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 11183,
     "name": "Jameis Winston",
     "position": "QB",
     "team": "NYG",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 17649,
-    "name": "Luke Schoonmaker",
-    "position": "TE",
-    "team": "DAL",
     "is_rookie": false
   },
   {
@@ -6468,38 +6433,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20294,
-    "name": "Mason Reiger",
-    "position": "EDR",
-    "team": "PHI",
-    "is_rookie": true
-  },
-  {
     "fleaflicker_id": 17981,
     "name": "Blake Whiteheart",
     "position": "TE",
     "team": "CLE",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 20073,
-    "name": "Will Kacmarek",
-    "position": "TE",
-    "team": "MIA",
-    "is_rookie": true
-  },
-  {
-    "fleaflicker_id": 14781,
-    "name": "Foster Moreau",
-    "position": "TE",
-    "team": "HOU",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18394,
-    "name": "DeWayne Carter",
-    "position": "IL",
-    "team": "BUF",
     "is_rookie": false
   },
   {
@@ -6517,10 +6454,24 @@
     "is_rookie": true
   },
   {
+    "fleaflicker_id": 20294,
+    "name": "Mason Reiger",
+    "position": "EDR",
+    "team": "PHI",
+    "is_rookie": true
+  },
+  {
     "fleaflicker_id": 15057,
     "name": "Kevin Givens",
     "position": "EDR/IL",
     "team": "IND",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16412,
+    "name": "Naquan Jones",
+    "position": "IL",
+    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -6594,13 +6545,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 13797,
-    "name": "Isaac Yiadom",
-    "position": "CB",
-    "team": "CHI",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 13110,
     "name": "Eric Saubert",
     "position": "TE",
@@ -6622,10 +6566,24 @@
     "is_rookie": true
   },
   {
+    "fleaflicker_id": 20128,
+    "name": "Brandon Cisse",
+    "position": "CB",
+    "team": "GB",
+    "is_rookie": true
+  },
+  {
     "fleaflicker_id": 15547,
     "name": "A.J. Epenesa",
     "position": "EDR",
     "team": "PHI",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 17495,
+    "name": "Jashaun Corbin",
+    "position": "RB",
+    "team": "DAL",
     "is_rookie": false
   },
   {
@@ -6636,11 +6594,11 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17725,
-    "name": "Kayshon Boutte",
-    "position": "WR",
-    "team": "HOU",
-    "is_rookie": false
+    "fleaflicker_id": 20073,
+    "name": "Will Kacmarek",
+    "position": "TE",
+    "team": "MIA",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 14784,
@@ -6654,6 +6612,13 @@
     "name": "Jacoby Windmon",
     "position": "LB",
     "team": "PIT",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19442,
+    "name": "Ty Hamilton",
+    "position": "IL",
+    "team": "LAR",
     "is_rookie": false
   },
   {
@@ -6671,13 +6636,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19442,
-    "name": "Ty Hamilton",
-    "position": "IL",
-    "team": "LAR",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 20562,
     "name": "Kevin Jobity",
     "position": "IL",
@@ -6689,13 +6647,6 @@
     "name": "John Jenkins",
     "position": "IL",
     "team": "BAL",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 19276,
-    "name": "Landon Jackson",
-    "position": "EDR/IL",
-    "team": "BUF",
     "is_rookie": false
   },
   {
@@ -6769,13 +6720,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19300,
-    "name": "Kaleb Johnson",
-    "position": "RB",
-    "team": "GB",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 13397,
     "name": "Kenny Moore",
     "position": "CB",
@@ -6811,17 +6755,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16922,
-    "name": "Damarion Williams",
-    "position": "CB",
-    "team": "LAR",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16959,
     "name": "Teagan Quitoriano",
     "position": "TE",
     "team": "ARI",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18427,
+    "name": "Ben Sinnott",
+    "position": "TE",
+    "team": "WAS",
     "is_rookie": false
   },
   {
@@ -6843,6 +6787,13 @@
     "name": "Luke Farrell",
     "position": "TE",
     "team": "SF",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16922,
+    "name": "Damarion Williams",
+    "position": "CB",
+    "team": "LAR",
     "is_rookie": false
   },
   {
@@ -6881,13 +6832,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18427,
-    "name": "Ben Sinnott",
-    "position": "TE",
-    "team": "WAS",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 19389,
     "name": "Tim Smith",
     "position": "IL",
@@ -6909,13 +6853,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19471,
-    "name": "LeQuint Allen",
-    "position": "RB",
-    "team": "JAC",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 17227,
     "name": "Julius Chestnut",
     "position": "RB",
@@ -6923,17 +6860,17 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 19471,
+    "name": "LeQuint Allen",
+    "position": "RB",
+    "team": "JAC",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 18475,
     "name": "Theo Johnson",
     "position": "TE",
     "team": "NYG",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 9376,
-    "name": "Zach Ertz",
-    "position": "TE",
-    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -6958,6 +6895,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 11168,
+    "name": "Dante Fowler",
+    "position": "EDR",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 16142,
     "name": "Cody White",
     "position": "WR",
@@ -6979,11 +6923,11 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 11168,
-    "name": "Dante Fowler",
-    "position": "EDR",
-    "team": "SEA",
-    "is_rookie": false
+    "fleaflicker_id": 20117,
+    "name": "Oscar Delp",
+    "position": "TE",
+    "team": "NO",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 15657,
@@ -7007,20 +6951,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19658,
-    "name": "Patrick Herbert",
-    "position": "TE",
-    "team": "LAC",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 20117,
-    "name": "Oscar Delp",
-    "position": "TE",
-    "team": "NO",
-    "is_rookie": true
-  },
-  {
     "fleaflicker_id": 16421,
     "name": "Garret Wallow",
     "position": "LB",
@@ -7035,10 +6965,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17661,
-    "name": "Kendre Miller",
-    "position": "RB",
-    "team": "DAL",
+    "fleaflicker_id": 19658,
+    "name": "Patrick Herbert",
+    "position": "TE",
+    "team": "LAC",
     "is_rookie": false
   },
   {
@@ -7049,6 +6979,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 19416,
+    "name": "Tahj Brooks",
+    "position": "RB",
+    "team": "CIN",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 20136,
     "name": "Domonique Orange",
     "position": "IL",
@@ -7056,11 +6993,11 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 20570,
-    "name": "Kapena Gushiken",
-    "position": "CB",
-    "team": "IND",
-    "is_rookie": true
+    "fleaflicker_id": 17661,
+    "name": "Kendre Miller",
+    "position": "RB",
+    "team": "DAL",
+    "is_rookie": false
   },
   {
     "fleaflicker_id": 19343,
@@ -7112,13 +7049,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19277,
-    "name": "T.J. Sanders",
-    "position": "IL",
-    "team": "BUF",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 20205,
     "name": "Nick Barrett",
     "position": "IL",
@@ -7126,18 +7056,18 @@
     "is_rookie": true
   },
   {
+    "fleaflicker_id": 18580,
+    "name": "James Williams",
+    "position": "LB",
+    "team": "TEN",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 20365,
     "name": "Jacob Thomas",
     "position": "S",
     "team": "MIN",
     "is_rookie": true
-  },
-  {
-    "fleaflicker_id": 12951,
-    "name": "James Conner",
-    "position": "RB",
-    "team": "ARI",
-    "is_rookie": false
   },
   {
     "fleaflicker_id": 18085,
@@ -7182,6 +7112,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 19300,
+    "name": "Kaleb Johnson",
+    "position": "RB",
+    "team": "GB",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 19657,
     "name": "Danny Striggow",
     "position": "EDR",
@@ -7196,17 +7133,17 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 9376,
+    "name": "Zach Ertz",
+    "position": "TE",
+    "team": "PHI",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 15148,
     "name": "Lil'Jordan Humphrey",
     "position": "WR",
     "team": "DEN",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 16348,
-    "name": "Buddy Johnson",
-    "position": "LB",
-    "team": "CHI",
     "is_rookie": false
   },
   {
@@ -7235,6 +7172,13 @@
     "name": "Salvon Ahmed",
     "position": "RB",
     "team": "CHI",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19717,
+    "name": "Lan Larison",
+    "position": "RB",
+    "team": "NE",
     "is_rookie": false
   },
   {
@@ -7280,13 +7224,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19416,
-    "name": "Tahj Brooks",
-    "position": "RB",
-    "team": "CIN",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 15680,
     "name": "DeeJay Dallas",
     "position": "RB",
@@ -7311,13 +7248,6 @@
     "fleaflicker_id": 13784,
     "name": "M.J. Stewart",
     "position": "S",
-    "team": "HOU",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 16412,
-    "name": "Naquan Jones",
-    "position": "IL",
     "team": "HOU",
     "is_rookie": false
   },
@@ -7357,13 +7287,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20230,
-    "name": "Bauer Sharp",
-    "position": "TE",
-    "team": "TB",
-    "is_rookie": true
-  },
-  {
     "fleaflicker_id": 19820,
     "name": "Connor O'Toole",
     "position": "EDR",
@@ -7371,17 +7294,24 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 15279,
-    "name": "Alec Ingold",
-    "position": "RB",
-    "team": "LAC",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 19507,
     "name": "Phil Mafah",
     "position": "RB",
     "team": "NYG",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20230,
+    "name": "Bauer Sharp",
+    "position": "TE",
+    "team": "TB",
+    "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 16420,
+    "name": "Brevin Jordan",
+    "position": "TE",
+    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -7399,11 +7329,11 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 17293,
-    "name": "Britain Covey",
-    "position": "WR",
+    "fleaflicker_id": 20281,
+    "name": "Keyshawn James-Newby",
+    "position": "EDR",
     "team": "PHI",
-    "is_rookie": false
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 19738,
@@ -7483,6 +7413,13 @@
     "is_rookie": true
   },
   {
+    "fleaflicker_id": 18445,
+    "name": "Elijah Jones",
+    "position": "CB",
+    "team": "CHI",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 19619,
     "name": "Justin Barron",
     "position": "LB",
@@ -7511,24 +7448,24 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 17667,
+    "name": "Zach Charbonnet",
+    "position": "RB",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 17293,
+    "name": "Britain Covey",
+    "position": "WR",
+    "team": "PHI",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 19429,
     "name": "Kain Medrano",
     "position": "LB",
     "team": "WAS",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 20484,
-    "name": "J. Michael Sturdivant",
-    "position": "WR",
-    "team": "GB",
-    "is_rookie": true
-  },
-  {
-    "fleaflicker_id": 16338,
-    "name": "Michael Carter",
-    "position": "CB",
-    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -7553,17 +7490,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19866,
-    "name": "Jahdae Walker",
-    "position": "WR",
-    "team": "CHI",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 15107,
-    "name": "Olamide Zaccheaus",
-    "position": "WR",
-    "team": "ATL",
+    "fleaflicker_id": 16338,
+    "name": "Michael Carter",
+    "position": "CB",
+    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -7571,13 +7501,6 @@
     "name": "Kristian Welch",
     "position": "LB",
     "team": "GB",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 16992,
-    "name": "John FitzPatrick",
-    "position": "TE",
-    "team": "KC",
     "is_rookie": false
   },
   {
@@ -7614,6 +7537,13 @@
     "position": "TE",
     "team": "DEN",
     "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 15107,
+    "name": "Olamide Zaccheaus",
+    "position": "WR",
+    "team": "ATL",
+    "is_rookie": false
   },
   {
     "fleaflicker_id": 17716,
@@ -7665,10 +7595,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17978,
-    "name": "Emari Demercado",
-    "position": "RB",
-    "team": "HOU",
+    "fleaflicker_id": 16992,
+    "name": "John FitzPatrick",
+    "position": "TE",
+    "team": "KC",
     "is_rookie": false
   },
   {
@@ -7784,13 +7714,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 16517,
-    "name": "Grant Stuard",
-    "position": "LB",
-    "team": "LAR",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 17695,
     "name": "Aidan O'Connell",
     "position": "QB",
@@ -7802,6 +7725,13 @@
     "name": "Payne Durham",
     "position": "TE",
     "team": "TB",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18477,
+    "name": "Ja'Tavion Sanders",
+    "position": "TE",
+    "team": "CAR",
     "is_rookie": false
   },
   {
@@ -7837,6 +7767,13 @@
     "name": "MarShawn Lloyd",
     "position": "RB",
     "team": "GB",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16517,
+    "name": "Grant Stuard",
+    "position": "LB",
+    "team": "LAR",
     "is_rookie": false
   },
   {
@@ -7910,13 +7847,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 12385,
-    "name": "Jonathan Jones",
-    "position": "CB",
-    "team": "PHI",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 18646,
     "name": "Devin Culp",
     "position": "TE",
@@ -7987,10 +7917,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20201,
-    "name": "Malik Benson",
+    "fleaflicker_id": 20484,
+    "name": "J. Michael Sturdivant",
     "position": "WR",
-    "team": "LV",
+    "team": "GB",
     "is_rookie": true
   },
   {
@@ -7999,6 +7929,20 @@
     "position": "RB",
     "team": "NYJ",
     "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19866,
+    "name": "Jahdae Walker",
+    "position": "WR",
+    "team": "CHI",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20201,
+    "name": "Malik Benson",
+    "position": "WR",
+    "team": "LV",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 20219,
@@ -8064,24 +8008,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 20214,
-    "name": "Joe Royer",
-    "position": "TE",
-    "team": "CLE",
-    "is_rookie": true
-  },
-  {
     "fleaflicker_id": 12120,
     "name": "Miles Killebrew",
     "position": "S",
     "team": "TB",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 16420,
-    "name": "Brevin Jordan",
-    "position": "TE",
-    "team": "HOU",
     "is_rookie": false
   },
   {
@@ -8127,38 +8057,24 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 15569,
-    "name": "Trevon Diggs",
-    "position": "CB",
-    "team": "SEA",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 19717,
-    "name": "Lan Larison",
+    "fleaflicker_id": 20673,
+    "name": "Joshua Pitsenberger",
     "position": "RB",
-    "team": "NE",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18186,
-    "name": "Brandon Pili",
-    "position": "IL",
-    "team": "SEA",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18443,
-    "name": "Tip Reiman",
-    "position": "TE",
-    "team": "ARI",
-    "is_rookie": false
+    "team": "HOU",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 20084,
     "name": "Albert Regis",
     "position": "IL",
     "team": "JAC",
+    "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 20810,
+    "name": "Zion Wilson",
+    "position": "IL",
+    "team": "PHI",
     "is_rookie": true
   },
   {
@@ -8211,6 +8127,20 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 17598,
+    "name": "Mazi Smith",
+    "position": "IL",
+    "team": "GB",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18186,
+    "name": "Brandon Pili",
+    "position": "IL",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 18415,
     "name": "McKinnley Jackson",
     "position": "IL",
@@ -8229,6 +8159,13 @@
     "name": "Nick Kallerup",
     "position": "TE",
     "team": "SEA",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 13239,
+    "name": "Johnny Mundt",
+    "position": "TE",
+    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -8267,13 +8204,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 13239,
-    "name": "Johnny Mundt",
-    "position": "TE",
-    "team": "PHI",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 16262,
     "name": "Justin Fields",
     "position": "QB",
@@ -8281,10 +8211,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 17704,
-    "name": "Kelee Ringo",
-    "position": "CB",
-    "team": "PHI",
+    "fleaflicker_id": 17843,
+    "name": "Lew Nichols",
+    "position": "RB",
+    "team": "PIT",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19480,
+    "name": "Johnny Walker",
+    "position": "EDR",
+    "team": "DEN",
     "is_rookie": false
   },
   {
@@ -8309,13 +8246,6 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18477,
-    "name": "Ja'Tavion Sanders",
-    "position": "TE",
-    "team": "CAR",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 19536,
     "name": "Kitan Crawford",
     "position": "S",
@@ -8328,6 +8258,13 @@
     "position": "WR",
     "team": "KC",
     "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20398,
+    "name": "Robert Henry",
+    "position": "RB",
+    "team": "WAS",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 15644,
@@ -8348,6 +8285,13 @@
     "name": "Jeshaun Jones",
     "position": "WR",
     "team": "MIN",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18932,
+    "name": "Carson Steele",
+    "position": "RB",
+    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -8435,20 +8379,6 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 18012,
-    "name": "Patrick O'Connell",
-    "position": "LB",
-    "team": "SEA",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18483,
-    "name": "Tyrice Knight",
-    "position": "LB",
-    "team": "SEA",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 20178,
     "name": "Namdi Obiazor",
     "position": "LB",
@@ -8456,11 +8386,11 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 16986,
-    "name": "Grant Calcaterra",
+    "fleaflicker_id": 20198,
+    "name": "Justin Joly",
     "position": "TE",
-    "team": "PHI",
-    "is_rookie": false
+    "team": "MIA",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 20615,
@@ -8498,10 +8428,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19464,
-    "name": "Keleki Latu",
-    "position": "TE",
-    "team": "BUF",
+    "fleaflicker_id": 18012,
+    "name": "Patrick O'Connell",
+    "position": "LB",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18483,
+    "name": "Tyrice Knight",
+    "position": "LB",
+    "team": "SEA",
     "is_rookie": false
   },
   {
@@ -8510,6 +8447,13 @@
     "position": "LB",
     "team": "MIA",
     "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20268,
+    "name": "Red Murdock",
+    "position": "LB",
+    "team": "DEN",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 20512,
@@ -8523,6 +8467,13 @@
     "name": "Marcus Mariota",
     "position": "QB",
     "team": "WAS",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16876,
+    "name": "Phidarian Mathis",
+    "position": "IL",
+    "team": "BUF",
     "is_rookie": false
   },
   {
@@ -8638,18 +8589,18 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 20287,
-    "name": "Deven Eastern",
-    "position": "IL",
-    "team": "SEA",
-    "is_rookie": true
-  },
-  {
     "fleaflicker_id": 20302,
     "name": "Jaydn Ott",
     "position": "RB",
     "team": "KC",
     "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 15528,
+    "name": "Jalen Reagor",
+    "position": "WR",
+    "team": "MIA",
+    "is_rookie": false
   },
   {
     "fleaflicker_id": 16841,
@@ -8680,11 +8631,11 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 15528,
-    "name": "Jalen Reagor",
-    "position": "WR",
-    "team": "MIA",
-    "is_rookie": false
+    "fleaflicker_id": 20287,
+    "name": "Deven Eastern",
+    "position": "IL",
+    "team": "SEA",
+    "is_rookie": true
   },
   {
     "fleaflicker_id": 18311,
@@ -8719,6 +8670,13 @@
     "name": "Elijah Campbell",
     "position": "S",
     "team": "NYG",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16385,
+    "name": "Jason Pinnock",
+    "position": "S",
+    "team": "GB",
     "is_rookie": false
   },
   {
@@ -8771,13 +8729,6 @@
     "is_rookie": true
   },
   {
-    "fleaflicker_id": 16334,
-    "name": "Chazz Surratt",
-    "position": "LB",
-    "team": "SEA",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 17846,
     "name": "Kendall Williamson",
     "position": "S",
@@ -8799,10 +8750,24 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19484,
-    "name": "Karene Reid",
+    "fleaflicker_id": 18888,
+    "name": "Jack Westover",
+    "position": "TE",
+    "team": "NE",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16334,
+    "name": "Chazz Surratt",
     "position": "LB",
-    "team": "DEN",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19719,
+    "name": "Ke'Shawn Williams",
+    "position": "WR",
+    "team": "ARI",
     "is_rookie": false
   },
   {
@@ -8811,20 +8776,6 @@
     "position": "IL",
     "team": "NO",
     "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 18545,
-    "name": "Jaden Crumedy",
-    "position": "IL",
-    "team": "HOU",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 20198,
-    "name": "Justin Joly",
-    "position": "TE",
-    "team": "MIA",
-    "is_rookie": true
   },
   {
     "fleaflicker_id": 20540,
@@ -8925,24 +8876,10 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 18518,
-    "name": "Kamal Hadden",
-    "position": "CB",
-    "team": "GB",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 18569,
     "name": "Kitan Oladapo",
     "position": "S",
     "team": "GB",
-    "is_rookie": false
-  },
-  {
-    "fleaflicker_id": 19428,
-    "name": "Mac McWilliams",
-    "position": "CB",
-    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -8971,6 +8908,13 @@
     "name": "Winston Reid",
     "position": "LB",
     "team": "CLE",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16911,
+    "name": "Erik Ezukanma",
+    "position": "WR",
+    "team": "PHI",
     "is_rookie": false
   },
   {
@@ -9100,6 +9044,13 @@
     "is_rookie": false
   },
   {
+    "fleaflicker_id": 19446,
+    "name": "Warren Brinson",
+    "position": "IL",
+    "team": "GB",
+    "is_rookie": false
+  },
+  {
     "fleaflicker_id": 20196,
     "name": "Kamari Ramsey",
     "position": "S",
@@ -9205,17 +9156,17 @@
     "is_rookie": false
   },
   {
-    "fleaflicker_id": 19719,
-    "name": "Ke'Shawn Williams",
-    "position": "WR",
-    "team": "ARI",
-    "is_rookie": false
-  },
-  {
     "fleaflicker_id": 20513,
     "name": "Channing Canada",
     "position": "CB",
     "team": "NE",
+    "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 20598,
+    "name": "Sabastian Harsh",
+    "position": "EDR",
+    "team": "HOU",
     "is_rookie": true
   },
   {
@@ -9237,6 +9188,55 @@
     "name": "Anthony Tyus",
     "position": "RB",
     "team": "CAR",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 17489,
+    "name": "Irvin Charles",
+    "position": "WR",
+    "team": "SEA",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 17648,
+    "name": "Jalin Hyatt",
+    "position": "WR",
+    "team": "NYG",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 18113,
+    "name": "Nikko Remigio",
+    "position": "WR",
+    "team": "HOU",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 19432,
+    "name": "Jimmy Horn",
+    "position": "WR",
+    "team": "CLE",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 20194,
+    "name": "CJ Williams",
+    "position": "WR",
+    "team": "JAC",
+    "is_rookie": true
+  },
+  {
+    "fleaflicker_id": 13209,
+    "name": "Tim Patrick",
+    "position": "WR",
+    "team": "NYJ",
+    "is_rookie": false
+  },
+  {
+    "fleaflicker_id": 16375,
+    "name": "Kene Nwangwu",
+    "position": "RB",
+    "team": "NYJ",
     "is_rookie": false
   }
 ]
