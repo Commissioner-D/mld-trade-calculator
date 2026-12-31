@@ -517,12 +517,6 @@
   },
   {
     "team": "Pumpkin Seed Oilers",
-    "player_name": "Michael Taaffe",
-    "position": "S",
-    "roster_group": null
-  },
-  {
-    "team": "Pumpkin Seed Oilers",
     "player_name": "Jeffery Simmons",
     "position": "IL",
     "roster_group": null
@@ -543,6 +537,12 @@
     "team": "Pumpkin Seed Oilers",
     "player_name": "Nick Herbig",
     "position": "EDR",
+    "roster_group": null
+  },
+  {
+    "team": "Pumpkin Seed Oilers",
+    "player_name": "Ivan Pace",
+    "position": "LB",
     "roster_group": null
   },
   {
@@ -595,6 +595,18 @@
   },
   {
     "team": "Pumpkin Seed Oilers",
+    "player_name": "Charlie Kolar",
+    "position": "TE",
+    "roster_group": null
+  },
+  {
+    "team": "Pumpkin Seed Oilers",
+    "player_name": "Michael Taaffe",
+    "position": "S",
+    "roster_group": null
+  },
+  {
+    "team": "Pumpkin Seed Oilers",
     "player_name": "Kayvon Thibodeaux",
     "position": "EDR",
     "roster_group": null
@@ -607,19 +619,7 @@
   },
   {
     "team": "Pumpkin Seed Oilers",
-    "player_name": "Ivan Pace",
-    "position": "LB",
-    "roster_group": null
-  },
-  {
-    "team": "Pumpkin Seed Oilers",
     "player_name": "Branson Combs",
-    "position": "LB",
-    "roster_group": null
-  },
-  {
-    "team": "Pumpkin Seed Oilers",
-    "player_name": "Trey Moore",
     "position": "LB",
     "roster_group": null
   },
@@ -661,12 +661,6 @@
   },
   {
     "team": "Pumpkin Seed Oilers",
-    "player_name": "Bauer Sharp",
-    "position": "TE",
-    "roster_group": null
-  },
-  {
-    "team": "Pumpkin Seed Oilers",
     "player_name": "Max Klare",
     "position": "TE",
     "roster_group": null
@@ -681,6 +675,12 @@
     "team": "Pumpkin Seed Oilers",
     "player_name": "Zion Young",
     "position": "EDR",
+    "roster_group": null
+  },
+  {
+    "team": "Pumpkin Seed Oilers",
+    "player_name": "Trey Moore",
+    "position": "LB",
     "roster_group": null
   },
   {
@@ -1189,8 +1189,14 @@
   },
   {
     "team": "Mühlviertl Raiders",
-    "player_name": "Jeremiah Trotter",
+    "player_name": "Jordyn Brooks",
     "position": "LB",
+    "roster_group": null
+  },
+  {
+    "team": "Mühlviertl Raiders",
+    "player_name": "Tyler Shough",
+    "position": "QB",
     "roster_group": null
   },
   {
@@ -1249,20 +1255,8 @@
   },
   {
     "team": "Mühlviertl Raiders",
-    "player_name": "Jordyn Brooks",
-    "position": "LB",
-    "roster_group": null
-  },
-  {
-    "team": "Mühlviertl Raiders",
     "player_name": "Pete Werner",
     "position": "LB",
-    "roster_group": null
-  },
-  {
-    "team": "Mühlviertl Raiders",
-    "player_name": "Tyler Shough",
-    "position": "QB",
     "roster_group": null
   },
   {
@@ -1287,6 +1281,12 @@
     "team": "Mühlviertl Raiders",
     "player_name": "Andrew Van Ginkel",
     "position": "EDR",
+    "roster_group": null
+  },
+  {
+    "team": "Mühlviertl Raiders",
+    "player_name": "Jeremiah Trotter",
+    "position": "LB",
     "roster_group": null
   },
   {
@@ -1339,6 +1339,12 @@
   },
   {
     "team": "Gries Goats",
+    "player_name": "Ollie Gordon",
+    "position": "RB",
+    "roster_group": null
+  },
+  {
+    "team": "Gries Goats",
     "player_name": "DJ Moore",
     "position": "WR",
     "roster_group": null
@@ -1346,12 +1352,6 @@
   {
     "team": "Gries Goats",
     "player_name": "Stefon Diggs",
-    "position": "WR",
-    "roster_group": null
-  },
-  {
-    "team": "Gries Goats",
-    "player_name": "Jaylen Waddle",
     "position": "WR",
     "roster_group": null
   },
@@ -1417,8 +1417,8 @@
   },
   {
     "team": "Gries Goats",
-    "player_name": "Ollie Gordon",
-    "position": "RB",
+    "player_name": "Jaylen Waddle",
+    "position": "WR",
     "roster_group": null
   },
   {
@@ -2101,12 +2101,6 @@
   },
   {
     "team": "Purple Cobras",
-    "player_name": "Khalil Mack",
-    "position": "EDR",
-    "roster_group": null
-  },
-  {
-    "team": "Purple Cobras",
     "player_name": "Abdul Carter",
     "position": "EDR",
     "roster_group": null
@@ -2119,20 +2113,8 @@
   },
   {
     "team": "Purple Cobras",
-    "player_name": "Jack Gibbens",
-    "position": "LB",
-    "roster_group": null
-  },
-  {
-    "team": "Purple Cobras",
     "player_name": "Malik Willis",
     "position": "QB",
-    "roster_group": null
-  },
-  {
-    "team": "Purple Cobras",
-    "player_name": "Darren Waller",
-    "position": "TE",
     "roster_group": null
   },
   {
@@ -3061,20 +3043,26 @@
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Bo Nix",
+    "player_name": "Cam Ward",
     "position": "QB",
-    "roster_group": null
-  },
-  {
-    "team": "Graz Moeflers",
-    "player_name": "Keaton Mitchell",
-    "position": "RB",
     "roster_group": null
   },
   {
     "team": "Graz Moeflers",
     "player_name": "Jeremiyah Love",
     "position": "RB",
+    "roster_group": null
+  },
+  {
+    "team": "Graz Moeflers",
+    "player_name": "TreVeyon Henderson",
+    "position": "RB",
+    "roster_group": null
+  },
+  {
+    "team": "Graz Moeflers",
+    "player_name": "Pat Bryant",
+    "position": "WR",
     "roster_group": null
   },
   {
@@ -3091,25 +3079,19 @@
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Pat Bryant",
-    "position": "WR",
-    "roster_group": null
-  },
-  {
-    "team": "Graz Moeflers",
     "player_name": "Tyler Warren",
     "position": "TE",
     "roster_group": null
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Trey Smack",
+    "player_name": "Ryan Fitzgerald",
     "position": "K",
     "roster_group": null
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Ronnie Hickman",
+    "player_name": "Caleb Downs",
     "position": "S",
     "roster_group": null
   },
@@ -3139,20 +3121,26 @@
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Donovan Ezeiruaku",
+    "player_name": "Nolan Smith",
     "position": "EDR",
     "roster_group": null
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Jihaad Campbell",
+    "player_name": "Jamien Sherwood",
     "position": "LB",
     "roster_group": null
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Cam Ward",
+    "player_name": "Bo Nix",
     "position": "QB",
+    "roster_group": null
+  },
+  {
+    "team": "Graz Moeflers",
+    "player_name": "Keaton Mitchell",
+    "position": "RB",
     "roster_group": null
   },
   {
@@ -3199,13 +3187,19 @@
   },
   {
     "team": "Graz Moeflers",
+    "player_name": "Donovan Ezeiruaku",
+    "position": "EDR",
+    "roster_group": null
+  },
+  {
+    "team": "Graz Moeflers",
     "player_name": "James Pearce",
     "position": "EDR",
     "roster_group": null
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Jamien Sherwood",
+    "player_name": "Jihaad Campbell",
     "position": "LB",
     "roster_group": null
   },
@@ -3213,12 +3207,6 @@
     "team": "Graz Moeflers",
     "player_name": "Ty'Ron Hopper",
     "position": "LB",
-    "roster_group": null
-  },
-  {
-    "team": "Graz Moeflers",
-    "player_name": "TreVeyon Henderson",
-    "position": "RB",
     "roster_group": null
   },
   {
@@ -3265,8 +3253,8 @@
   },
   {
     "team": "Graz Moeflers",
-    "player_name": "Caleb Downs",
-    "position": "S",
+    "player_name": "Trey Smack",
+    "position": "K",
     "roster_group": null
   },
   {
