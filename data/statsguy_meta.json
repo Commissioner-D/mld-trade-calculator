@@ -1,16 +1,16 @@
 {
  "meta": {
-  "asOf": "2026-12-30T13:01:07.804Z",
-  "idpAsOf": "2026-12-30T13:01:07.804Z",
+  "asOf": "2027-01-01T13:01:33.449Z",
+  "idpAsOf": "2027-01-01T13:01:33.449Z",
   "format": "non_sf_dynasty",
   "idp": "std",
   "idpScoring": "tackle"
  },
  "counts": {
-  "QB": 57,
+  "QB": 58,
   "RB": 111,
   "WR": 150,
-  "TE": 61,
+  "TE": 60,
   "LB": 100,
   "DB": 67,
   "DL": 58
@@ -21,21 +21,21 @@
   "passTd": "blend",
   "idp": "std",
   "idpScoring": "tackle",
-  "asOf": "2026-12-30T13:01:07.804Z",
-  "idpAsOf": "2026-12-30T13:01:07.804Z",
-  "total": 57,
+  "asOf": "2027-01-01T13:01:33.449Z",
+  "idpAsOf": "2027-01-01T13:01:33.449Z",
+  "total": 58,
   "limit": 1000,
   "offset": 0,
   "rankings": [
    {
-    "rank": 10,
+    "rank": 9,
     "id": "4984",
     "name": "Josh Allen",
     "url": "https://statsguyfantasy.com/player/josh-allen-ntn4px",
     "team": "BUF",
     "position": "QB",
     "positionRank": 1,
-    "value": 5006,
+    "value": 5197,
     "age": 30.6,
     "yearsExperience": 8
    },
@@ -47,19 +47,19 @@
     "team": "CIN",
     "position": "QB",
     "positionRank": 2,
-    "value": 3273,
+    "value": 3304,
     "age": 30.1,
     "yearsExperience": 6
    },
    {
-    "rank": 33,
+    "rank": 32,
     "id": "11560",
     "name": "Caleb Williams",
     "url": "https://statsguyfantasy.com/player/caleb-williams-flfdak",
     "team": "CHI",
     "position": "QB",
     "positionRank": 3,
-    "value": 2620,
+    "value": 2710,
     "age": 25.1,
     "yearsExperience": 2
    }
