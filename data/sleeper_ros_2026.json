@@ -964,14 +964,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.02,
+  "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 0.14,
+  "receptions": 0.32,
   "rush_2pt": 0.01,
-  "rec_td": 0.01,
-  "rec_yards": 1.29,
+  "rec_td": 0.02,
+  "rec_yards": 2.82,
   "rush_td": 0.16,
-  "rush_yards": 8.83
+  "rush_yards": 9.33
  },
  {
   "name": "Kimani Vidal",
@@ -984,10 +984,10 @@
   "fumbles_lost": 0.01,
   "receptions": 0.91,
   "rush_2pt": 0.0,
-  "rec_td": 0.07,
-  "rec_yards": 5.4,
+  "rec_td": 0.08,
+  "rec_yards": 5.41,
   "rush_td": 0.04,
-  "rush_yards": 10.5
+  "rush_yards": 10.52
  },
  {
   "name": "Mike Sainristil",
@@ -1028,9 +1028,9 @@
   "pass_defended": 0.61,
   "sack": 0.08,
   "sack_yards": 0.33,
-  "assisted_tackle": 1.95,
-  "tackle_for_loss": 0.45,
-  "solo_tackle": 2.23
+  "assisted_tackle": 1.94,
+  "tackle_for_loss": 0.44,
+  "solo_tackle": 2.22
  },
  {
   "name": "Andrew Armstrong",
@@ -1039,12 +1039,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.0,
+  "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.11,
+  "receptions": 0.66,
   "rush_2pt": 0.0,
-  "rec_td": 0.01,
-  "rec_yards": 1.45
+  "rec_td": 0.05,
+  "rec_yards": 8.72
  },
  {
   "name": "Branson Combs",
@@ -1083,9 +1083,9 @@
   "receptions": 1.85,
   "rush_2pt": 0.02,
   "rec_td": 0.12,
-  "rec_yards": 20.65,
-  "rush_td": 0.15,
-  "rush_yards": 18.25
+  "rec_yards": 20.67,
+  "rush_td": 0.14,
+  "rush_yards": 18.78
  },
  {
   "name": "Sonny Styles",
@@ -1116,7 +1116,7 @@
   "receptions": 0.56,
   "rush_2pt": 0.0,
   "rec_td": 0.03,
-  "rec_yards": 5.16
+  "rec_yards": 5.22
  },
  {
   "name": "Wesley Williams",
@@ -1168,13 +1168,13 @@
   "season": "2026",
   "games": 1,
   "fumbles": 0.01,
-  "fumbles_lost": 0.01,
-  "receptions": 0.36,
+  "fumbles_lost": 0.0,
+  "receptions": 0.28,
   "rush_2pt": 0.0,
   "rec_td": 0.02,
-  "rec_yards": 2.5,
+  "rec_yards": 1.95,
   "rush_td": 0.01,
-  "rush_yards": 3.48
+  "rush_yards": 3.43
  },
  {
   "name": "Patrick Mahomes",
@@ -1185,13 +1185,13 @@
   "games": 1,
   "fumbles": 0.47,
   "fumbles_lost": 0.21,
-  "pass_2pt": 0.11,
+  "pass_2pt": 0.1,
   "pass_int": 0.63,
-  "pass_td": 1.83,
-  "pass_yards": 275.43,
+  "pass_td": 1.74,
+  "pass_yards": 275.79,
   "rush_2pt": 0.01,
-  "rush_td": 0.15,
-  "rush_yards": 17.58
+  "rush_td": 0.14,
+  "rush_yards": 17.55
  },
  {
   "name": "Dorance Armstrong",
@@ -1214,9 +1214,9 @@
   "games": 1,
   "interception": 0.05,
   "sack": 0.05,
-  "assisted_tackle": 2.33,
+  "assisted_tackle": 2.34,
   "tackle_for_loss": 0.16,
-  "solo_tackle": 1.81
+  "solo_tackle": 1.82
  },
  {
   "name": "Shy Tuttle",
@@ -1243,7 +1243,7 @@
   "sack_yards": 1.09,
   "assisted_tackle": 1.35,
   "tackle_for_loss": 0.31,
-  "solo_tackle": 0.98
+  "solo_tackle": 0.99
  },
  {
   "name": "Trey Amos",
@@ -1278,7 +1278,7 @@
   "games": 1,
   "pass_defended": 0.05,
   "assisted_tackle": 0.88,
-  "solo_tackle": 1.29
+  "solo_tackle": 1.3
  },
  {
   "name": "Rayuan Lane III",
@@ -1302,10 +1302,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 1.09,
+  "receptions": 1.1,
   "rush_2pt": 0.0,
-  "rec_td": 0.09,
-  "rec_yards": 11.67
+  "rec_td": 0.08,
+  "rec_yards": 11.82
  },
  {
   "name": "Akheem Mesidor",
@@ -1318,10 +1318,10 @@
   "fumble_recovered": 0.05,
   "pass_defended": 0.1,
   "sack": 0.34,
-  "sack_yards": 1.71,
-  "assisted_tackle": 1.5,
+  "sack_yards": 1.72,
+  "assisted_tackle": 1.51,
   "tackle_for_loss": 0.31,
-  "solo_tackle": 1.19
+  "solo_tackle": 1.2
  },
  {
   "name": "R Mason Thomas",
@@ -1336,7 +1336,7 @@
   "sack": 0.18,
   "sack_yards": 1.95,
   "assisted_tackle": 0.47,
-  "tackle_for_loss": 0.36,
+  "tackle_for_loss": 0.35,
   "solo_tackle": 0.71
  },
  {
@@ -1346,12 +1346,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.01,
-  "fumbles_lost": 0.0,
-  "receptions": 1.12,
+  "fumbles": 0.02,
+  "fumbles_lost": 0.01,
+  "receptions": 1.66,
   "rush_2pt": 0.01,
-  "rec_td": 0.12,
-  "rec_yards": 18.14,
+  "rec_td": 0.17,
+  "rec_yards": 26.81,
   "rush_td": 0.0,
   "rush_yards": 0.06
  },
@@ -1379,7 +1379,7 @@
   "sack": 0.05,
   "assisted_tackle": 1.61,
   "tackle_for_loss": 0.21,
-  "solo_tackle": 1.92
+  "solo_tackle": 1.93
  },
  {
   "name": "Khalil Mack",
@@ -1391,7 +1391,7 @@
   "forced_fumble": 0.1,
   "pass_defended": 0.26,
   "sack": 0.31,
-  "sack_yards": 1.14,
+  "sack_yards": 1.15,
   "assisted_tackle": 1.04,
   "tackle_for_loss": 0.52,
   "solo_tackle": 1.04
@@ -1420,8 +1420,8 @@
   "fumbles_lost": 0.01,
   "receptions": 2.48,
   "rush_2pt": 0.01,
-  "rec_td": 0.09,
-  "rec_yards": 24.46
+  "rec_td": 0.1,
+  "rec_yards": 24.48
  },
  {
   "name": "Dalvin Tomlinson",
@@ -1432,9 +1432,9 @@
   "games": 1,
   "sack": 0.18,
   "sack_yards": 0.73,
-  "assisted_tackle": 1.14,
+  "assisted_tackle": 1.15,
   "tackle_for_loss": 0.26,
-  "solo_tackle": 0.67
+  "solo_tackle": 0.68
  },
  {
   "name": "Jourdan Lewis",
@@ -1491,12 +1491,12 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 3.66,
+  "receptions": 3.91,
   "rush_2pt": 0.02,
-  "rec_td": 0.3,
-  "rec_yards": 50.0,
+  "rec_td": 0.31,
+  "rec_yards": 53.34,
   "rush_td": 0.0,
-  "rush_yards": 0.37
+  "rush_yards": 0.36
  },
  {
   "name": "Justin Herbert",
@@ -1509,11 +1509,11 @@
   "fumbles_lost": 0.17,
   "pass_2pt": 0.06,
   "pass_int": 0.99,
-  "pass_td": 0.84,
-  "pass_yards": 210.69,
+  "pass_td": 0.85,
+  "pass_yards": 210.83,
   "rush_2pt": 0.01,
-  "rush_td": 0.29,
-  "rush_yards": 21.34
+  "rush_td": 0.3,
+  "rush_yards": 21.38
  },
  {
   "name": "Jauan Jennings",
@@ -1524,10 +1524,12 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.92,
+  "receptions": 0.93,
   "rush_2pt": 0.0,
   "rec_td": 0.05,
-  "rec_yards": 9.65
+  "rec_yards": 9.77,
+  "rush_td": 0.0,
+  "rush_yards": 0.1
  },
  {
   "name": "Alohi Gilman",
@@ -1540,9 +1542,9 @@
   "fumble_recovered": 0.12,
   "interception": 0.12,
   "pass_defended": 0.53,
-  "assisted_tackle": 2.37,
+  "assisted_tackle": 2.36,
   "tackle_for_loss": 0.12,
-  "solo_tackle": 1.48
+  "solo_tackle": 1.47
  },
  {
   "name": "Nick Bolton",
@@ -1553,12 +1555,12 @@
   "games": 1,
   "forced_fumble": 0.12,
   "interception": 0.06,
-  "pass_defended": 0.36,
+  "pass_defended": 0.35,
   "sack": 0.12,
   "sack_yards": 0.83,
-  "assisted_tackle": 4.26,
+  "assisted_tackle": 4.25,
   "tackle_for_loss": 0.65,
-  "solo_tackle": 4.32
+  "solo_tackle": 4.3
  },
  {
   "name": "Rachaad White",
@@ -1569,12 +1571,12 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 1.62,
+  "receptions": 1.64,
   "rush_2pt": 0.01,
   "rec_td": 0.1,
-  "rec_yards": 11.1,
+  "rec_yards": 11.23,
   "rush_td": 0.03,
-  "rush_yards": 9.78
+  "rush_yards": 9.65
  },
  {
   "name": "Travon Walker",
@@ -1638,9 +1640,9 @@
   "pass_defended": 0.22,
   "sack": 0.03,
   "sack_yards": 0.11,
-  "assisted_tackle": 0.84,
+  "assisted_tackle": 0.83,
   "tackle_for_loss": 0.11,
-  "solo_tackle": 1.95
+  "solo_tackle": 1.94
  },
  {
   "name": "Tyler Owens",
@@ -1662,7 +1664,7 @@
   "games": 1,
   "receptions": 0.3,
   "rec_td": 0.02,
-  "rec_yards": 2.92
+  "rec_yards": 2.96
  },
  {
   "name": "Bhayshul Tuten",
@@ -1673,12 +1675,12 @@
   "games": 1,
   "fumbles": 0.15,
   "fumbles_lost": 0.07,
-  "receptions": 2.05,
+  "receptions": 2.21,
   "rush_2pt": 0.04,
-  "rec_td": 0.21,
-  "rec_yards": 18.88,
-  "rush_td": 0.4,
-  "rush_yards": 50.6
+  "rec_td": 0.22,
+  "rec_yards": 20.39,
+  "rush_td": 0.38,
+  "rush_yards": 49.95
  },
  {
   "name": "Omarion Hampton",
@@ -1693,8 +1695,8 @@
   "rush_2pt": 0.03,
   "rec_td": 0.07,
   "rec_yards": 10.46,
-  "rush_td": 0.53,
-  "rush_yards": 55.57
+  "rush_td": 0.54,
+  "rush_yards": 55.67
  },
  {
   "name": "Jacory Croskey-Merritt",
@@ -1705,12 +1707,12 @@
   "games": 1,
   "fumbles": 0.1,
   "fumbles_lost": 0.05,
-  "receptions": 1.14,
+  "receptions": 1.15,
   "rush_2pt": 0.03,
   "rec_td": 0.03,
-  "rec_yards": 8.15,
-  "rush_td": 0.44,
-  "rush_yards": 39.79
+  "rec_yards": 8.25,
+  "rush_td": 0.43,
+  "rush_yards": 39.61
  },
  {
   "name": "Danny Striggow",
@@ -1744,14 +1746,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.02,
+  "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 1.19,
+  "receptions": 2.01,
   "rush_2pt": 0.01,
-  "rec_td": 0.15,
-  "rec_yards": 16.42,
+  "rec_td": 0.24,
+  "rec_yards": 27.71,
   "rush_td": 0.0,
-  "rush_yards": 0.52
+  "rush_yards": 0.51
  },
  {
   "name": "Genesis Smith",
@@ -1763,9 +1765,9 @@
   "forced_fumble": 0.05,
   "interception": 0.16,
   "pass_defended": 0.05,
-  "assisted_tackle": 1.14,
+  "assisted_tackle": 1.15,
   "tackle_for_loss": 0.05,
-  "solo_tackle": 0.93
+  "solo_tackle": 0.94
  },
  {
   "name": "Jaydn Ott",
@@ -1781,7 +1783,7 @@
   "rec_td": 0.0,
   "rec_yards": 0.49,
   "rush_td": 0.03,
-  "rush_yards": 3.38
+  "rush_yards": 3.37
  },
  {
   "name": "Lander Barton",
@@ -1790,9 +1792,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "assisted_tackle": 0.67,
+  "assisted_tackle": 0.68,
   "tackle_for_loss": 0.05,
-  "solo_tackle": 0.98
+  "solo_tackle": 0.99
  },
  {
   "name": "Stefon Diggs",
@@ -1803,12 +1805,12 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 4.13,
+  "receptions": 4.18,
   "rush_2pt": 0.02,
   "rec_td": 0.41,
-  "rec_yards": 48.19,
+  "rec_yards": 48.75,
   "rush_td": 0.0,
-  "rush_yards": 0.32
+  "rush_yards": 0.31
  },
  {
   "name": "Chris Jones",
@@ -1820,10 +1822,10 @@
   "forced_fumble": 0.06,
   "fumble_recovered": 0.06,
   "pass_defended": 0.18,
-  "sack": 0.36,
-  "sack_yards": 2.72,
-  "assisted_tackle": 1.01,
-  "tackle_for_loss": 0.36,
+  "sack": 0.35,
+  "sack_yards": 2.71,
+  "assisted_tackle": 1.0,
+  "tackle_for_loss": 0.35,
   "solo_tackle": 0.77
  },
  {
@@ -1851,12 +1853,12 @@
   "games": 1,
   "fumbles": 0.07,
   "fumbles_lost": 0.03,
-  "receptions": 0.83,
+  "receptions": 1.04,
   "rush_2pt": 0.02,
-  "rec_td": 0.04,
-  "rec_yards": 4.71,
-  "rush_td": 0.19,
-  "rush_yards": 24.14
+  "rec_td": 0.05,
+  "rec_yards": 5.88,
+  "rush_td": 0.18,
+  "rush_yards": 23.83
  },
  {
   "name": "Troy Dye",
@@ -1870,9 +1872,9 @@
   "pass_defended": 0.21,
   "sack": 0.13,
   "sack_yards": 0.62,
-  "assisted_tackle": 1.19,
+  "assisted_tackle": 1.2,
   "tackle_for_loss": 0.26,
-  "solo_tackle": 1.4
+  "solo_tackle": 1.41
  },
  {
   "name": "L'Jarius Sneed",
@@ -1886,7 +1888,7 @@
   "interception": 0.12,
   "pass_defended": 0.71,
   "assisted_tackle": 0.83,
-  "solo_tackle": 3.02
+  "solo_tackle": 3.01
  },
  {
   "name": "Odafe Oweh",
@@ -1949,7 +1951,7 @@
   "rec_td": 0.06,
   "rec_yards": 5.47,
   "rush_td": 0.01,
-  "rush_yards": 9.63
+  "rush_yards": 9.64
  },
  {
   "name": "Antonio Johnson",
@@ -1997,7 +1999,7 @@
   "pass_defended": 0.1,
   "sack": 0.05,
   "sack_yards": 0.24,
-  "assisted_tackle": 0.68,
+  "assisted_tackle": 0.69,
   "tackle_for_loss": 0.24,
   "solo_tackle": 0.59
  },
@@ -2048,7 +2050,7 @@
   "pass_defended": 0.56,
   "assisted_tackle": 1.11,
   "tackle_for_loss": 0.06,
-  "solo_tackle": 2.79
+  "solo_tackle": 2.78
  },
  {
   "name": "Jalen Huskey",
@@ -2109,12 +2111,12 @@
   "games": 1,
   "fumbles": 0.05,
   "fumbles_lost": 0.02,
-  "receptions": 1.47,
+  "receptions": 1.49,
   "rush_2pt": 0.0,
-  "rec_td": 0.05,
-  "rec_yards": 10.74,
+  "rec_td": 0.06,
+  "rec_yards": 10.86,
   "rush_td": 0.05,
-  "rush_yards": 16.57
+  "rush_yards": 16.34
  },
  {
   "name": "Derwin James Jr.",
@@ -2129,9 +2131,9 @@
   "pass_defended": 0.36,
   "sack": 0.08,
   "sack_yards": 1.04,
-  "assisted_tackle": 1.14,
+  "assisted_tackle": 1.15,
   "tackle_for_loss": 0.16,
-  "solo_tackle": 1.55
+  "solo_tackle": 1.56
  },
  {
   "name": "Jeremy Reaves",
@@ -2196,10 +2198,10 @@
   "games": 1,
   "fumbles": 0.0,
   "fumbles_lost": 0.0,
-  "receptions": 0.46,
+  "receptions": 0.47,
   "rush_2pt": 0.0,
   "rec_td": 0.02,
-  "rec_yards": 3.79
+  "rec_yards": 3.84
  },
  {
   "name": "Khyiris Tonga",
@@ -2210,8 +2212,8 @@
   "games": 1,
   "pass_defended": 0.12,
   "sack": 0.06,
-  "sack_yards": 0.3,
-  "assisted_tackle": 1.07,
+  "sack_yards": 0.29,
+  "assisted_tackle": 1.06,
   "tackle_for_loss": 0.12,
   "solo_tackle": 0.71
  },
@@ -2222,12 +2224,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.01,
+  "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 1.61,
-  "rush_2pt": 0.0,
-  "rec_td": 0.09,
-  "rec_yards": 17.76
+  "receptions": 2.21,
+  "rush_2pt": 0.01,
+  "rec_td": 0.11,
+  "rec_yards": 24.27
  },
  {
   "name": "Charlie Kolar",
@@ -2241,7 +2243,7 @@
   "receptions": 1.49,
   "rush_2pt": 0.0,
   "rec_td": 0.08,
-  "rec_yards": 14.86
+  "rec_yards": 14.87
  },
  {
   "name": "Jordan Davis",
@@ -2279,10 +2281,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.61,
+  "receptions": 3.65,
   "rush_2pt": 0.01,
-  "rec_td": 0.24,
-  "rec_yards": 39.34,
+  "rec_td": 0.23,
+  "rec_yards": 39.83,
   "rush_td": 0.0,
   "rush_yards": 0.57
  },
@@ -2295,10 +2297,10 @@
   "games": 1,
   "fumbles": 0.05,
   "fumbles_lost": 0.02,
-  "receptions": 4.49,
+  "receptions": 4.99,
   "rush_2pt": 0.02,
-  "rec_td": 0.28,
-  "rec_yards": 57.39,
+  "rec_td": 0.3,
+  "rec_yards": 63.85,
   "rush_td": 0.02,
   "rush_yards": 1.35
  },
@@ -2342,12 +2344,12 @@
   "games": 1,
   "forced_fumble": 0.12,
   "interception": 0.06,
-  "pass_defended": 0.36,
+  "pass_defended": 0.35,
   "sack": 0.12,
   "sack_yards": 0.65,
-  "assisted_tackle": 2.19,
+  "assisted_tackle": 2.18,
   "tackle_for_loss": 0.24,
-  "solo_tackle": 2.07
+  "solo_tackle": 2.06
  },
  {
   "name": "Caleb Murphy",
@@ -2371,8 +2373,8 @@
   "fumbles_lost": 0.02,
   "receptions": 4.07,
   "rush_2pt": 0.02,
-  "rec_td": 0.42,
-  "rec_yards": 60.91,
+  "rec_td": 0.43,
+  "rec_yards": 60.95,
   "rush_td": 0.0,
   "rush_yards": 0.39
  },
@@ -2385,9 +2387,9 @@
   "games": 1,
   "interception": 0.16,
   "pass_defended": 0.47,
-  "assisted_tackle": 1.29,
+  "assisted_tackle": 1.3,
   "tackle_for_loss": 0.1,
-  "solo_tackle": 2.07
+  "solo_tackle": 2.08
  },
  {
   "name": "Oronde Gadsden",
@@ -2401,7 +2403,7 @@
   "receptions": 1.03,
   "rush_2pt": 0.0,
   "rec_td": 0.07,
-  "rec_yards": 10.47
+  "rec_yards": 10.48
  },
  {
   "name": "Tre' Harris",
@@ -2410,12 +2412,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.02,
+  "fumbles": 0.03,
   "fumbles_lost": 0.01,
   "receptions": 2.59,
   "rush_2pt": 0.0,
   "rec_td": 0.01,
-  "rec_yards": 32.88,
+  "rec_yards": 32.9,
   "rush_td": 0.0,
   "rush_yards": 0.49
  },
@@ -2442,10 +2444,10 @@
   "games": 1,
   "fumbles": 0.0,
   "fumbles_lost": 0.0,
-  "receptions": 0.32,
+  "receptions": 0.49,
   "rush_2pt": 0.0,
-  "rec_td": 0.02,
-  "rec_yards": 3.62
+  "rec_td": 0.03,
+  "rec_yards": 5.57
  },
  {
   "name": "Marlowe Wax",
@@ -2455,9 +2457,9 @@
   "season": "2026",
   "games": 1,
   "forced_fumble": 0.05,
-  "assisted_tackle": 0.67,
+  "assisted_tackle": 0.68,
   "tackle_for_loss": 0.05,
-  "solo_tackle": 0.98
+  "solo_tackle": 0.99
  },
  {
   "name": "Antonio Williams",
@@ -2468,12 +2470,12 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 4.22,
+  "receptions": 4.36,
   "rush_2pt": 0.01,
-  "rec_td": 0.22,
-  "rec_yards": 51.88,
-  "rush_td": 0.0,
-  "rush_yards": 0.53
+  "rec_td": 0.23,
+  "rec_yards": 53.58,
+  "rush_td": 0.01,
+  "rush_yards": 1.16
  },
  {
   "name": "Robert Henry Jr.",
@@ -2525,10 +2527,10 @@
   "fumble_recovered": 0.06,
   "pass_defended": 0.12,
   "sack": 0.18,
-  "sack_yards": 1.07,
-  "assisted_tackle": 3.26,
+  "sack_yards": 1.06,
+  "assisted_tackle": 3.24,
   "tackle_for_loss": 0.71,
-  "solo_tackle": 4.15
+  "solo_tackle": 4.13
  },
  {
   "name": "Kristian Fulton",
@@ -2555,7 +2557,7 @@
   "receptions": 0.11,
   "rush_2pt": 0.0,
   "rec_td": 0.01,
-  "rec_yards": 1.04
+  "rec_yards": 1.06
  },
  {
   "name": "Riley Patterson",
@@ -2574,10 +2576,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.21,
+  "receptions": 3.25,
   "rush_2pt": 0.01,
   "rec_td": 0.17,
-  "rec_yards": 30.78
+  "rec_yards": 31.14
  },
  {
   "name": "George Karlaftis",
@@ -2590,9 +2592,9 @@
   "interception": 0.06,
   "pass_defended": 0.18,
   "sack": 0.5,
-  "sack_yards": 2.13,
-  "assisted_tackle": 1.66,
-  "tackle_for_loss": 0.89,
+  "sack_yards": 2.12,
+  "assisted_tackle": 1.65,
+  "tackle_for_loss": 0.88,
   "solo_tackle": 1.89
  },
  {
@@ -2624,7 +2626,7 @@
   "receptions": 2.42,
   "rush_2pt": 0.01,
   "rec_td": 0.21,
-  "rec_yards": 41.74,
+  "rec_yards": 41.77,
   "rush_td": 0.01,
   "rush_yards": 0.54
  },
@@ -2640,10 +2642,10 @@
   "interception": 0.05,
   "pass_defended": 0.15,
   "sack": 0.37,
-  "sack_yards": 3.41,
+  "sack_yards": 3.43,
   "assisted_tackle": 1.22,
   "tackle_for_loss": 0.34,
-  "solo_tackle": 1.46
+  "solo_tackle": 1.47
  },
  {
   "name": "Jayden Daniels",
@@ -2655,12 +2657,12 @@
   "fumbles": 0.36,
   "fumbles_lost": 0.16,
   "pass_2pt": 0.07,
-  "pass_int": 0.52,
-  "pass_td": 1.18,
-  "pass_yards": 210.0,
+  "pass_int": 0.53,
+  "pass_td": 1.19,
+  "pass_yards": 212.46,
   "rush_2pt": 0.01,
   "rush_td": 0.19,
-  "rush_yards": 39.09
+  "rush_yards": 38.56
  },
  {
   "name": "Ben Sinnott",
@@ -2674,7 +2676,7 @@
   "receptions": 0.5,
   "rush_2pt": 0.0,
   "rec_td": 0.03,
-  "rec_yards": 4.78
+  "rec_yards": 4.84
  },
  {
   "name": "Jer'Zhan Newton",
@@ -2701,9 +2703,9 @@
   "pass_defended": 0.31,
   "sack": 0.05,
   "sack_yards": 0.31,
-  "assisted_tackle": 1.19,
+  "assisted_tackle": 1.2,
   "tackle_for_loss": 0.1,
-  "solo_tackle": 1.92
+  "solo_tackle": 1.93
  },
  {
   "name": "Marcus Harris",
@@ -2731,13 +2733,13 @@
   "tackle_for_loss": 0.06,
   "solo_tackle": 2.62,
   "interception": 0.31,
-  "receptions": 1.18,
+  "receptions": 1.2,
   "fumbles_lost": 0.01,
   "pass_defended": 0.37,
   "fumble_recovered": 0.06,
-  "rush_yards": 0.67,
+  "rush_yards": 0.66,
   "fumbles": 0.01,
-  "rec_yards": 13.33,
+  "rec_yards": 13.49,
   "forced_fumble": 0.06,
   "assisted_tackle": 1.37
  },
@@ -2750,12 +2752,12 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.56,
+  "receptions": 0.33,
   "rush_2pt": 0.0,
-  "rec_td": 0.03,
-  "rec_yards": 3.87,
+  "rec_td": 0.02,
+  "rec_yards": 2.26,
   "rush_td": 0.01,
-  "rush_yards": 2.25
+  "rush_yards": 1.23
  },
  {
   "name": "Ashton Gillotte",
@@ -2764,11 +2766,11 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "sack": 0.3,
-  "sack_yards": 1.07,
+  "sack": 0.29,
+  "sack_yards": 1.06,
   "assisted_tackle": 0.41,
   "tackle_for_loss": 0.71,
-  "solo_tackle": 1.48
+  "solo_tackle": 1.47
  },
  {
   "name": "Caleb Ransaw",
@@ -2811,8 +2813,8 @@
   "pass_defended": 0.12,
   "sack": 0.12,
   "sack_yards": 0.53,
-  "assisted_tackle": 1.07,
-  "tackle_for_loss": 0.3,
+  "assisted_tackle": 1.06,
+  "tackle_for_loss": 0.29,
   "solo_tackle": 0.59
  },
  {
@@ -2824,7 +2826,7 @@
   "games": 1,
   "receptions": 0.04,
   "rec_td": 0.0,
-  "rec_yards": 0.49
+  "rec_yards": 0.5
  },
  {
   "name": "Avery Smith",
@@ -2839,18 +2841,6 @@
   "solo_tackle": 0.31
  },
  {
-  "name": "Bryson Eason",
-  "position": "DL",
-  "team": "KC",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "sack_yards": 0.06,
-  "assisted_tackle": 0.18,
-  "tackle_for_loss": 0.06,
-  "solo_tackle": 0.18
- },
- {
   "name": "Jaden Bradley",
   "position": "WR",
   "team": "WAS",
@@ -2859,7 +2849,9 @@
   "games": 1,
   "receptions": 0.83,
   "rec_td": 0.05,
-  "rec_yards": 9.62
+  "rec_yards": 9.73,
+  "rush_td": 0.0,
+  "rush_yards": 0.21
  },
  {
   "name": "Travis Kelce",
@@ -2870,10 +2862,10 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 4.4,
+  "receptions": 4.77,
   "rush_2pt": 0.02,
-  "rec_td": 0.34,
-  "rec_yards": 60.46
+  "rec_td": 0.35,
+  "rec_yards": 65.59
  },
  {
   "name": "Fabian Moreau",
@@ -2941,10 +2933,12 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.76,
+  "receptions": 0.77,
   "rush_2pt": 0.0,
   "rec_td": 0.07,
-  "rec_yards": 10.16
+  "rec_yards": 10.28,
+  "rush_td": 0.0,
+  "rush_yards": 0.24
  },
  {
   "name": "Trevor Lawrence",
@@ -2956,12 +2950,12 @@
   "fumbles": 0.41,
   "fumbles_lost": 0.18,
   "pass_2pt": 0.11,
-  "pass_int": 0.83,
-  "pass_td": 1.87,
-  "pass_yards": 242.68,
+  "pass_int": 0.84,
+  "pass_td": 1.83,
+  "pass_yards": 245.68,
   "rush_2pt": 0.01,
   "rush_td": 0.14,
-  "rush_yards": 13.57
+  "rush_yards": 13.4
  },
  {
   "name": "Elijah Molden",
@@ -2972,10 +2966,10 @@
   "games": 1,
   "fumble_recovered": 0.05,
   "interception": 0.05,
-  "pass_defended": 1.4,
-  "assisted_tackle": 1.45,
+  "pass_defended": 1.41,
+  "assisted_tackle": 1.46,
   "tackle_for_loss": 0.16,
-  "solo_tackle": 2.18
+  "solo_tackle": 2.19
  },
  {
   "name": "Kenneth Walker III",
@@ -2988,10 +2982,10 @@
   "fumbles_lost": 0.09,
   "receptions": 2.88,
   "rush_2pt": 0.07,
-  "rec_td": 0.25,
-  "rec_yards": 20.08,
-  "rush_td": 0.85,
-  "rush_yards": 84.6
+  "rec_td": 0.24,
+  "rec_yards": 20.1,
+  "rush_td": 0.81,
+  "rush_yards": 84.44
  },
  {
   "name": "Parker Washington",
@@ -3002,12 +2996,12 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 4.01,
+  "receptions": 4.06,
   "rush_2pt": 0.03,
-  "rec_td": 0.55,
-  "rec_yards": 66.52,
+  "rec_td": 0.54,
+  "rec_yards": 67.35,
   "rush_td": 0.01,
-  "rush_yards": 1.02
+  "rush_yards": 1.01
  },
  {
   "name": "Josh Downs",
@@ -3016,12 +3010,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.03,
-  "fumbles_lost": 0.01,
-  "receptions": 3.21,
+  "fumbles": 0.04,
+  "fumbles_lost": 0.02,
+  "receptions": 3.64,
   "rush_2pt": 0.01,
-  "rec_td": 0.22,
-  "rec_yards": 44.76
+  "rec_td": 0.23,
+  "rec_yards": 50.79
  },
  {
   "name": "Brayden Willis",
@@ -3044,10 +3038,10 @@
   "fumble_recovered": 0.05,
   "pass_defended": 0.1,
   "sack": 0.15,
-  "sack_yards": 0.25,
-  "assisted_tackle": 3.3,
-  "tackle_for_loss": 0.25,
-  "solo_tackle": 3.3
+  "sack_yards": 0.26,
+  "assisted_tackle": 3.32,
+  "tackle_for_loss": 0.26,
+  "solo_tackle": 3.32
  },
  {
   "name": "Tyree Wilson",
@@ -3072,7 +3066,7 @@
   "pass_defended": 0.05,
   "assisted_tackle": 0.71,
   "tackle_for_loss": 0.05,
-  "solo_tackle": 1.1
+  "solo_tackle": 1.09
  },
  {
   "name": "Nick Herbig",
@@ -3111,9 +3105,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "interception": 0.05,
-  "pass_defended": 0.05,
-  "assisted_tackle": 0.32,
+  "interception": 0.04,
+  "pass_defended": 0.04,
+  "assisted_tackle": 0.31,
   "solo_tackle": 0.36
  },
  {
@@ -3135,7 +3129,7 @@
   "season": "2026",
   "games": 1,
   "assisted_tackle": 0.56,
-  "solo_tackle": 0.45
+  "solo_tackle": 0.44
  },
  {
   "name": "Tommy DeVito",
@@ -3145,13 +3139,13 @@
   "season": "2026",
   "games": 1,
   "fumbles": 0.42,
-  "fumbles_lost": 0.19,
+  "fumbles_lost": 0.18,
   "pass_2pt": 0.06,
-  "pass_int": 0.85,
-  "pass_td": 1.18,
-  "pass_yards": 189.69,
+  "pass_int": 0.84,
+  "pass_td": 1.17,
+  "pass_yards": 188.39,
   "rush_td": 0.13,
-  "rush_yards": 15.8
+  "rush_yards": 15.92
  },
  {
   "name": "Ronnie Hickman",
@@ -3191,8 +3185,8 @@
   "fumbles_lost": 0.01,
   "receptions": 2.21,
   "rush_2pt": 0.01,
-  "rec_td": 0.18,
-  "rec_yards": 40.96,
+  "rec_td": 0.19,
+  "rec_yards": 41.09,
   "rush_td": 0.0,
   "rush_yards": 0.17
  },
@@ -3208,9 +3202,9 @@
   "receptions": 0.19,
   "rush_2pt": 0.0,
   "rec_td": 0.01,
-  "rec_yards": 1.25,
+  "rec_yards": 1.27,
   "rush_td": 0.03,
-  "rush_yards": 5.29
+  "rush_yards": 5.38
  },
  {
   "name": "Isaac Guerendo",
@@ -3231,7 +3225,7 @@
   "pass_defended": 0.1,
   "sack": 0.1,
   "sack_yards": 0.56,
-  "assisted_tackle": 1.22,
+  "assisted_tackle": 1.23,
   "tackle_for_loss": 0.2,
   "solo_tackle": 0.51
  },
@@ -3243,9 +3237,9 @@
   "season": "2026",
   "games": 1,
   "interception": 0.3,
-  "pass_defended": 0.37,
-  "assisted_tackle": 1.22,
-  "solo_tackle": 2.74
+  "pass_defended": 0.36,
+  "assisted_tackle": 1.21,
+  "solo_tackle": 2.73
  },
  {
   "name": "Maason Smith",
@@ -3297,17 +3291,6 @@
   "assisted_tackle": 0.86,
   "tackle_for_loss": 0.4,
   "solo_tackle": 1.32
- },
- {
-  "name": "Darius Muasau",
-  "position": "LB",
-  "team": "NE",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "assisted_tackle": 0.52,
-  "tackle_for_loss": 0.05,
-  "solo_tackle": 0.72
  },
  {
   "name": "Marcellas Dial Jr.",
@@ -3370,7 +3353,7 @@
   "sack": 0.05,
   "assisted_tackle": 0.82,
   "tackle_for_loss": 0.11,
-  "solo_tackle": 1.1
+  "solo_tackle": 1.09
  },
  {
   "name": "Josh Wallace",
@@ -3382,7 +3365,7 @@
   "interception": 0.06,
   "assisted_tackle": 0.39,
   "tackle_for_loss": 0.17,
-  "solo_tackle": 2.4
+  "solo_tackle": 2.39
  },
  {
   "name": "Jaylen McCollough",
@@ -3419,7 +3402,7 @@
   "receptions": 0.54,
   "rush_2pt": 0.0,
   "rec_td": 0.04,
-  "rec_yards": 5.9
+  "rec_yards": 5.91
  },
  {
   "name": "Harold Fannin Jr.",
@@ -3448,7 +3431,7 @@
   "fumbles_lost": 0.02,
   "receptions": 4.51,
   "rush_2pt": 0.01,
-  "rec_td": 0.2,
+  "rec_td": 0.19,
   "rec_yards": 40.12,
   "rush_td": 0.01,
   "rush_yards": 1.14
@@ -3468,20 +3451,6 @@
   "rec_yards": 64.73,
   "rush_td": 0.02,
   "rush_yards": 3.16
- },
- {
-  "name": "Dont'e Thornton Jr.",
-  "position": "WR",
-  "team": "LV",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumbles": 0.0,
-  "fumbles_lost": 0.0,
-  "receptions": 0.22,
-  "rush_2pt": 0.0,
-  "rec_td": 0.04,
-  "rec_yards": 3.63
  },
  {
   "name": "Xavier Watts",
@@ -3597,20 +3566,6 @@
   "rec_yards": 0.68
  },
  {
-  "name": "Sam Roush",
-  "position": "TE",
-  "team": "CHI",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumbles": 0.02,
-  "fumbles_lost": 0.01,
-  "receptions": 1.79,
-  "rush_2pt": 0.0,
-  "rec_td": 0.09,
-  "rec_yards": 17.92
- },
- {
   "name": "Lee Hunter",
   "position": "DL",
   "team": "CAR",
@@ -3693,10 +3648,10 @@
   "games": 1,
   "fumbles": 0.0,
   "fumbles_lost": 0.0,
-  "receptions": 0.01,
+  "receptions": 0.34,
   "rush_2pt": 0.0,
-  "rec_td": 0.0,
-  "rec_yards": 0.21
+  "rec_td": 0.05,
+  "rec_yards": 6.13
  },
  {
   "name": "Kaelon Black",
@@ -3705,14 +3660,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.21,
+  "fumbles": 0.2,
   "fumbles_lost": 0.09,
-  "receptions": 1.82,
+  "receptions": 1.84,
   "rush_2pt": 0.05,
   "rec_td": 0.12,
-  "rec_yards": 13.49,
-  "rush_td": 0.57,
-  "rush_yards": 81.69
+  "rec_yards": 13.7,
+  "rush_td": 0.54,
+  "rush_yards": 80.66
  },
  {
   "name": "Jakobe Thomas",
@@ -3808,9 +3763,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 0.05,
-  "rec_td": 0.0,
-  "rec_yards": 0.48
+  "receptions": 0.13,
+  "rec_td": 0.01,
+  "rec_yards": 1.23
  },
  {
   "name": "Erick Hunter",
@@ -3842,9 +3797,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "pass_defended": 0.05,
+  "pass_defended": 0.04,
   "assisted_tackle": 0.18,
-  "solo_tackle": 0.23
+  "solo_tackle": 0.22
  },
  {
   "name": "Yasir Holmes",
@@ -3864,10 +3819,10 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "sack": 0.05,
-  "sack_yards": 0.05,
+  "sack": 0.04,
+  "sack_yards": 0.04,
   "assisted_tackle": 0.09,
-  "tackle_for_loss": 0.05,
+  "tackle_for_loss": 0.04,
   "solo_tackle": 0.18
  },
  {
@@ -3911,9 +3866,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 2.17,
-  "rec_td": 0.11,
-  "rec_yards": 31.94
+  "receptions": 2.45,
+  "rec_td": 0.13,
+  "rec_yards": 36.2
  },
  {
   "name": "DJ Reader",
@@ -3938,10 +3893,10 @@
   "games": 1,
   "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 2.24,
+  "receptions": 2.21,
   "rush_2pt": 0.01,
   "rec_td": 0.09,
-  "rec_yards": 24.28
+  "rec_yards": 23.9
  },
  {
   "name": "Aaron Jones Sr.",
@@ -3952,12 +3907,12 @@
   "games": 1,
   "fumbles": 0.12,
   "fumbles_lost": 0.05,
-  "receptions": 2.22,
+  "receptions": 2.23,
   "rush_2pt": 0.03,
   "rec_td": 0.12,
-  "rec_yards": 14.01,
+  "rec_yards": 14.03,
   "rush_td": 0.19,
-  "rush_yards": 52.79
+  "rush_yards": 52.69
  },
  {
   "name": "Tim Patrick",
@@ -3982,10 +3937,10 @@
   "games": 1,
   "forced_fumble": 0.05,
   "sack": 0.41,
-  "sack_yards": 0.57,
-  "assisted_tackle": 2.32,
+  "sack_yards": 0.56,
+  "assisted_tackle": 2.31,
   "tackle_for_loss": 0.62,
-  "solo_tackle": 3.35
+  "solo_tackle": 3.34
  },
  {
   "name": "Denzel Ward",
@@ -4012,10 +3967,10 @@
   "fumble_recovered": 0.06,
   "pass_defended": 0.06,
   "sack": 0.19,
-  "sack_yards": 3.07,
-  "assisted_tackle": 1.79,
+  "sack_yards": 3.06,
+  "assisted_tackle": 1.78,
   "tackle_for_loss": 0.38,
-  "solo_tackle": 0.77
+  "solo_tackle": 0.76
  },
  {
   "name": "Josh Sweat",
@@ -4052,14 +4007,6 @@
   "assisted_tackle": 1.11,
   "tackle_for_loss": 0.28,
   "solo_tackle": 3.61
- },
- {
-  "name": "Deebo Samuel Sr.",
-  "position": "WR",
-  "team": "SF",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1
  },
  {
   "name": "Carl Granderson",
@@ -4108,22 +4055,6 @@
   "rec_yards": 1.63,
   "rush_td": 0.01,
   "rush_yards": 1.08
- },
- {
-  "name": "CeeDee Lamb",
-  "position": "WR",
-  "team": "DAL",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumbles": 0.07,
-  "fumbles_lost": 0.03,
-  "receptions": 6.01,
-  "rush_2pt": 0.04,
-  "rec_td": 0.63,
-  "rec_yards": 87.62,
-  "rush_td": 0.0,
-  "rush_yards": 0.88
  },
  {
   "name": "C.J. Henderson",
@@ -4235,7 +4166,7 @@
   "pass_defended": 0.21,
   "sack": 0.05,
   "sack_yards": 0.31,
-  "assisted_tackle": 1.29,
+  "assisted_tackle": 1.3,
   "tackle_for_loss": 0.1,
   "solo_tackle": 0.52
  },
@@ -4251,7 +4182,7 @@
   "pass_defended": 0.33,
   "assisted_tackle": 0.6,
   "tackle_for_loss": 0.11,
-  "solo_tackle": 2.19
+  "solo_tackle": 2.18
  },
  {
   "name": "Chris Blair",
@@ -4273,12 +4204,12 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.65,
+  "receptions": 3.59,
   "rush_2pt": 0.01,
   "rec_td": 0.18,
-  "rec_yards": 48.41,
+  "rec_yards": 47.65,
   "rush_td": 0.01,
-  "rush_yards": 1.28
+  "rush_yards": 1.3
  },
  {
   "name": "Travis Etienne Jr.",
@@ -4289,12 +4220,12 @@
   "games": 1,
   "fumbles": 0.12,
   "fumbles_lost": 0.05,
-  "receptions": 2.38,
+  "receptions": 2.31,
   "rush_2pt": 0.01,
   "rec_td": 0.07,
-  "rec_yards": 13.18,
-  "rush_td": 0.31,
-  "rush_yards": 42.24
+  "rec_yards": 12.82,
+  "rush_td": 0.32,
+  "rush_yards": 43.85
  },
  {
   "name": "Kenny Gainwell",
@@ -4311,9 +4242,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 0.49,
-  "rec_td": 0.02,
-  "rec_yards": 4.03,
+  "receptions": 2.49,
+  "rec_td": 0.08,
+  "rec_yards": 19.97,
   "rush_td": 0.0,
   "rush_yards": 0.24
  },
@@ -4329,7 +4260,7 @@
   "receptions": 3.5,
   "rush_2pt": 0.02,
   "rec_td": 0.39,
-  "rec_yards": 33.84
+  "rec_yards": 33.9
  },
  {
   "name": "Kwity Paye",
@@ -4416,8 +4347,8 @@
   "games": 1,
   "forced_fumble": 0.06,
   "sack": 0.29,
-  "sack_yards": 1.38,
-  "assisted_tackle": 1.32,
+  "sack_yards": 1.37,
+  "assisted_tackle": 1.31,
   "tackle_for_loss": 0.46,
   "solo_tackle": 0.86
  },
@@ -4452,18 +4383,6 @@
   "solo_tackle": 2.5
  },
  {
-  "name": "Buddy Johnson",
-  "position": "LB",
-  "team": "CHI",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumble_recovered": 0.06,
-  "assisted_tackle": 0.49,
-  "tackle_for_loss": 0.06,
-  "solo_tackle": 0.67
- },
- {
   "name": "Deommodore Lenoir",
   "position": "DB",
   "team": "SF",
@@ -4474,7 +4393,7 @@
   "pass_defended": 0.49,
   "assisted_tackle": 1.46,
   "tackle_for_loss": 0.18,
-  "solo_tackle": 2.62
+  "solo_tackle": 2.61
  },
  {
   "name": "Michael Carter II",
@@ -4483,9 +4402,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "interception": 0.05,
+  "interception": 0.04,
   "assisted_tackle": 0.81,
-  "tackle_for_loss": 0.05,
+  "tackle_for_loss": 0.04,
   "solo_tackle": 0.9
  },
  {
@@ -4506,14 +4425,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.05,
-  "fumbles_lost": 0.02,
-  "receptions": 4.9,
+  "fumbles": 0.06,
+  "fumbles_lost": 0.03,
+  "receptions": 5.33,
   "rush_2pt": 0.03,
-  "rec_td": 0.52,
-  "rec_yards": 75.74,
+  "rec_td": 0.58,
+  "rec_yards": 83.51,
   "rush_td": 0.0,
-  "rush_yards": 0.25
+  "rush_yards": 0.27
  },
  {
   "name": "Chris Olave",
@@ -4524,12 +4443,12 @@
   "games": 1,
   "fumbles": 0.05,
   "fumbles_lost": 0.02,
-  "receptions": 5.54,
+  "receptions": 5.39,
   "rush_2pt": 0.02,
-  "rec_td": 0.27,
-  "rec_yards": 84.08,
+  "rec_td": 0.26,
+  "rec_yards": 81.77,
   "rush_td": 0.0,
-  "rush_yards": 0.2
+  "rush_yards": 0.21
  },
  {
   "name": "Breece Hall",
@@ -4538,14 +4457,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.11,
-  "fumbles_lost": 0.05,
-  "receptions": 2.2,
+  "fumbles": 0.1,
+  "fumbles_lost": 0.04,
+  "receptions": 1.93,
   "rush_2pt": 0.02,
-  "rec_td": 0.09,
-  "rec_yards": 17.89,
-  "rush_td": 0.2,
-  "rush_yards": 38.07
+  "rec_td": 0.08,
+  "rec_yards": 15.75,
+  "rush_td": 0.19,
+  "rush_yards": 35.49
  },
  {
   "name": "Connor Heyward",
@@ -4572,12 +4491,12 @@
   "games": 1,
   "fumbles": 0.12,
   "fumbles_lost": 0.05,
-  "receptions": 2.22,
+  "receptions": 2.23,
   "rush_2pt": 0.01,
   "rec_td": 0.02,
-  "rec_yards": 17.47,
+  "rec_yards": 17.51,
   "rush_td": 0.39,
-  "rush_yards": 61.3
+  "rush_yards": 61.04
  },
  {
   "name": "Nakobe Dean",
@@ -4609,20 +4528,6 @@
   "assisted_tackle": 0.36,
   "tackle_for_loss": 0.51,
   "solo_tackle": 1.42
- },
- {
-  "name": "Cor'Dale Flott",
-  "position": "DB",
-  "team": "TEN",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "forced_fumble": 0.05,
-  "interception": 0.1,
-  "pass_defended": 0.41,
-  "assisted_tackle": 1.03,
-  "tackle_for_loss": 0.26,
-  "solo_tackle": 2.06
  },
  {
   "name": "Malcolm Rodriguez",
@@ -4692,9 +4597,9 @@
   "pass_defended": 0.11,
   "sack": 0.05,
   "sack_yards": 0.27,
-  "assisted_tackle": 0.99,
+  "assisted_tackle": 0.98,
   "tackle_for_loss": 0.11,
-  "solo_tackle": 1.48
+  "solo_tackle": 1.47
  },
  {
   "name": "Marcelino McCrary-Ball",
@@ -4703,9 +4608,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "assisted_tackle": 0.25,
+  "assisted_tackle": 0.26,
   "tackle_for_loss": 0.05,
-  "solo_tackle": 0.25
+  "solo_tackle": 0.26
  },
  {
   "name": "Elijah Garcia",
@@ -4749,7 +4654,7 @@
   "rush_2pt": 0.08,
   "rec_td": 0.12,
   "rec_yards": 36.83,
-  "rush_td": 0.9,
+  "rush_td": 0.91,
   "rush_yards": 98.66
  },
  {
@@ -4792,9 +4697,9 @@
   "fumble_recovered": 0.1,
   "pass_defended": 0.05,
   "sack": 0.33,
-  "sack_yards": 2.49,
+  "sack_yards": 2.5,
   "assisted_tackle": 0.71,
-  "tackle_for_loss": 0.3,
+  "tackle_for_loss": 0.31,
   "solo_tackle": 0.56
  },
  {
@@ -4809,7 +4714,7 @@
   "pass_defended": 0.29,
   "assisted_tackle": 1.05,
   "tackle_for_loss": 0.1,
-  "solo_tackle": 1.57
+  "solo_tackle": 1.58
  },
  {
   "name": "Byron Young",
@@ -4820,25 +4725,10 @@
   "games": 1,
   "forced_fumble": 0.1,
   "sack": 0.47,
-  "sack_yards": 3.73,
-  "assisted_tackle": 1.84,
-  "tackle_for_loss": 0.58,
+  "sack_yards": 3.71,
+  "assisted_tackle": 1.83,
+  "tackle_for_loss": 0.57,
   "solo_tackle": 1.57
- },
- {
-  "name": "Zach Harrison",
-  "position": "DL",
-  "team": "ATL",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "forced_fumble": 0.06,
-  "pass_defended": 0.11,
-  "sack": 0.17,
-  "sack_yards": 1.49,
-  "assisted_tackle": 1.11,
-  "tackle_for_loss": 0.22,
-  "solo_tackle": 0.88
  },
  {
   "name": "Jake Moody",
@@ -4907,9 +4797,9 @@
   "games": 1,
   "receptions": 0.24,
   "rec_td": 0.01,
-  "rec_yards": 2.29,
+  "rec_yards": 2.23,
   "rush_td": 0.0,
-  "rush_yards": 0.13
+  "rush_yards": 0.14
  },
  {
   "name": "Brady Russell",
@@ -4920,7 +4810,7 @@
   "games": 1,
   "receptions": 0.06,
   "rec_td": 0.0,
-  "rec_yards": 0.63
+  "rec_yards": 0.62
  },
  {
   "name": "Jalen Redmond",
@@ -4934,7 +4824,7 @@
   "pass_defended": 0.27,
   "sack": 0.22,
   "sack_yards": 1.42,
-  "assisted_tackle": 1.1,
+  "assisted_tackle": 1.09,
   "tackle_for_loss": 0.27,
   "solo_tackle": 1.64
  },
@@ -4949,8 +4839,8 @@
   "fumbles_lost": 0.0,
   "receptions": 0.49,
   "rush_2pt": 0.0,
-  "rec_td": 0.06,
-  "rec_yards": 4.29
+  "rec_td": 0.05,
+  "rec_yards": 4.23
  },
  {
   "name": "Drake Thomas",
@@ -4976,15 +4866,15 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.5,
+  "fumbles": 0.49,
   "fumbles_lost": 0.22,
-  "pass_2pt": 0.08,
-  "pass_int": 0.89,
-  "pass_td": 1.29,
-  "pass_yards": 239.0,
+  "pass_2pt": 0.07,
+  "pass_int": 0.87,
+  "pass_td": 1.26,
+  "pass_yards": 232.43,
   "rush_2pt": 0.01,
-  "rush_td": 0.22,
-  "rush_yards": 18.74
+  "rush_td": 0.23,
+  "rush_yards": 19.45
  },
  {
   "name": "Braelon Allen",
@@ -4993,14 +4883,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.11,
+  "fumbles": 0.12,
   "fumbles_lost": 0.05,
-  "receptions": 1.63,
-  "rush_2pt": 0.01,
+  "receptions": 1.66,
+  "rush_2pt": 0.02,
   "rec_td": 0.03,
-  "rec_yards": 9.56,
-  "rush_td": 0.3,
-  "rush_yards": 49.87
+  "rec_yards": 9.73,
+  "rush_td": 0.34,
+  "rush_yards": 54.77
  },
  {
   "name": "Jonathon Brooks",
@@ -5011,12 +4901,12 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 0.74,
+  "receptions": 0.72,
   "rush_2pt": 0.01,
   "rec_td": 0.03,
-  "rec_yards": 5.4,
-  "rush_td": 0.08,
-  "rush_yards": 13.92
+  "rec_yards": 5.25,
+  "rush_td": 0.09,
+  "rush_yards": 14.46
  },
  {
   "name": "Ja'Tavion Sanders",
@@ -5025,12 +4915,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.0,
+  "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.12,
+  "receptions": 0.68,
   "rush_2pt": 0.0,
-  "rec_td": 0.01,
-  "rec_yards": 0.99
+  "rec_td": 0.04,
+  "rec_yards": 5.79
  },
  {
   "name": "Isaiah Williams",
@@ -5044,9 +4934,9 @@
   "receptions": 0.2,
   "rush_2pt": 0.0,
   "rec_td": 0.02,
-  "rec_yards": 2.32,
+  "rec_yards": 2.33,
   "rush_td": 0.0,
-  "rush_yards": 0.38
+  "rush_yards": 0.39
  },
  {
   "name": "Malachi Corley",
@@ -5073,12 +4963,12 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 4.07,
+  "receptions": 3.96,
   "rush_2pt": 0.02,
   "rec_td": 0.29,
-  "rec_yards": 52.04,
+  "rec_yards": 50.59,
   "rush_td": 0.0,
-  "rush_yards": 0.21
+  "rush_yards": 0.22
  },
  {
   "name": "Kirk Cousins",
@@ -5091,11 +4981,11 @@
   "fumbles_lost": 0.18,
   "pass_2pt": 0.09,
   "pass_int": 0.79,
-  "pass_td": 1.77,
-  "pass_yards": 231.33,
+  "pass_td": 1.75,
+  "pass_yards": 231.64,
   "rush_2pt": 0.01,
   "rush_td": 0.09,
-  "rush_yards": 6.65
+  "rush_yards": 6.64
  },
  {
   "name": "Byron Murphy II",
@@ -5176,10 +5066,10 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "forced_fumble": 0.05,
-  "assisted_tackle": 0.59,
-  "tackle_for_loss": 0.05,
-  "solo_tackle": 0.86
+  "forced_fumble": 0.04,
+  "assisted_tackle": 0.58,
+  "tackle_for_loss": 0.04,
+  "solo_tackle": 0.85
  },
  {
   "name": "DeWayne Carter",
@@ -5245,12 +5135,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.03,
-  "fumbles_lost": 0.01,
-  "receptions": 1.59,
+  "fumbles": 0.04,
+  "fumbles_lost": 0.02,
+  "receptions": 2.21,
   "rush_2pt": 0.01,
-  "rec_td": 0.12,
-  "rec_yards": 27.25
+  "rec_td": 0.16,
+  "rec_yards": 37.74
  },
  {
   "name": "Will Reichard",
@@ -5294,10 +5184,10 @@
   "season": "2026",
   "games": 1,
   "sack": 0.25,
-  "sack_yards": 7.83,
+  "sack_yards": 7.8,
   "assisted_tackle": 0.82,
   "tackle_for_loss": 0.44,
-  "solo_tackle": 0.99
+  "solo_tackle": 0.98
  },
  {
   "name": "George Holani",
@@ -5311,9 +5201,9 @@
   "receptions": 0.18,
   "rush_2pt": 0.0,
   "rec_td": 0.01,
-  "rec_yards": 1.35,
+  "rec_yards": 1.33,
   "rush_td": 0.02,
-  "rush_yards": 2.53
+  "rush_yards": 2.56
  },
  {
   "name": "Jack Bech",
@@ -5322,12 +5212,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.02,
+  "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 2.09,
-  "rush_2pt": 0.01,
-  "rec_td": 0.29,
-  "rec_yards": 28.31,
+  "receptions": 2.93,
+  "rush_2pt": 0.02,
+  "rec_td": 0.38,
+  "rec_yards": 39.64,
   "rush_td": 0.0,
   "rush_yards": 0.26
  },
@@ -5340,12 +5230,12 @@
   "games": 1,
   "fumbles": 0.08,
   "fumbles_lost": 0.03,
-  "receptions": 3.12,
+  "receptions": 3.07,
   "rush_2pt": 0.02,
-  "rec_td": 0.12,
-  "rec_yards": 24.56,
+  "rec_td": 0.11,
+  "rec_yards": 24.18,
   "rush_td": 0.18,
-  "rush_yards": 23.17
+  "rush_yards": 23.61
  },
  {
   "name": "Kyle McCord",
@@ -5355,10 +5245,10 @@
   "season": "2026",
   "games": 1,
   "pass_int": 0.79,
-  "pass_td": 0.72,
-  "pass_yards": 173.78,
-  "rush_td": 0.12,
-  "rush_yards": 13.72
+  "pass_td": 0.74,
+  "pass_yards": 176.57,
+  "rush_td": 0.13,
+  "rush_yards": 13.95
  },
  {
   "name": "Xavier Restrepo",
@@ -5367,12 +5257,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.03,
-  "fumbles_lost": 0.01,
-  "receptions": 2.99,
+  "fumbles": 0.04,
+  "fumbles_lost": 0.02,
+  "receptions": 3.93,
   "rush_2pt": 0.01,
-  "rec_td": 0.12,
-  "rec_yards": 26.31
+  "rec_td": 0.16,
+  "rec_yards": 34.59
  },
  {
   "name": "Cam Ward",
@@ -5381,15 +5271,15 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.4,
-  "fumbles_lost": 0.18,
+  "fumbles": 0.38,
+  "fumbles_lost": 0.17,
   "pass_2pt": 0.06,
-  "pass_int": 0.55,
-  "pass_td": 1.0,
-  "pass_yards": 208.03,
+  "pass_int": 0.52,
+  "pass_td": 0.93,
+  "pass_yards": 197.51,
   "rush_2pt": 0.02,
-  "rush_td": 0.34,
-  "rush_yards": 15.09
+  "rush_td": 0.35,
+  "rush_yards": 16.12
  },
  {
   "name": "Efton Chism III",
@@ -5403,7 +5293,7 @@
   "receptions": 0.4,
   "rush_2pt": 0.0,
   "rec_td": 0.03,
-  "rec_yards": 4.38,
+  "rec_yards": 4.35,
   "rush_td": 0.0,
   "rush_yards": 0.12
  },
@@ -5417,10 +5307,10 @@
   "forced_fumble": 0.05,
   "pass_defended": 0.1,
   "sack": 0.17,
-  "sack_yards": 1.19,
-  "assisted_tackle": 0.95,
+  "sack_yards": 1.2,
+  "assisted_tackle": 0.96,
   "tackle_for_loss": 0.19,
-  "solo_tackle": 0.71
+  "solo_tackle": 0.72
  },
  {
   "name": "Mason Graham",
@@ -5474,25 +5364,11 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "sack": 0.05,
-  "sack_yards": 0.05,
+  "sack": 0.04,
+  "sack_yards": 0.04,
   "assisted_tackle": 0.09,
-  "tackle_for_loss": 0.05,
+  "tackle_for_loss": 0.04,
   "solo_tackle": 0.18
- },
- {
-  "name": "Denzel Burke",
-  "position": "DB",
-  "team": "ARI",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumble_recovered": 0.05,
-  "interception": 0.1,
-  "pass_defended": 0.51,
-  "assisted_tackle": 1.03,
-  "tackle_for_loss": 0.1,
-  "solo_tackle": 1.95
  },
  {
   "name": "Yahya Black",
@@ -5515,9 +5391,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumble_recovered": 0.05,
-  "assisted_tackle": 0.5,
-  "tackle_for_loss": 0.05,
+  "fumble_recovered": 0.04,
+  "assisted_tackle": 0.49,
+  "tackle_for_loss": 0.04,
   "solo_tackle": 0.63
  },
  {
@@ -5534,7 +5410,7 @@
   "sack": 0.12,
   "assisted_tackle": 2.19,
   "tackle_for_loss": 0.24,
-  "solo_tackle": 2.56
+  "solo_tackle": 2.55
  },
  {
   "name": "Mac McWilliams",
@@ -5543,9 +5419,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "pass_defended": 0.05,
+  "pass_defended": 0.04,
   "assisted_tackle": 0.18,
-  "solo_tackle": 0.23
+  "solo_tackle": 0.22
  },
  {
   "name": "Konata Mumpfield",
@@ -5559,21 +5435,7 @@
   "receptions": 3.92,
   "rush_2pt": 0.02,
   "rec_td": 0.29,
-  "rec_yards": 59.78
- },
- {
-  "name": "Eric Gregory",
-  "position": "DL",
-  "team": "NE",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "sack": 0.05,
-  "sack_yards": 0.05,
-  "safety": 0.05,
-  "assisted_tackle": 0.1,
-  "tackle_for_loss": 0.05,
-  "solo_tackle": 0.1
+  "rec_yards": 59.86
  },
  {
   "name": "Karene Reid",
@@ -5630,7 +5492,7 @@
   "games": 1,
   "receptions": 1.41,
   "rec_td": 0.13,
-  "rec_yards": 16.19,
+  "rec_yards": 16.21,
   "rush_td": 0.0,
   "rush_yards": 0.93
  },
@@ -5642,24 +5504,8 @@
   "season": "2026",
   "games": 1,
   "receptions": 1.06,
-  "rec_td": 0.11,
+  "rec_td": 0.1,
   "rec_yards": 12.19
- },
- {
-  "name": "Carnell Tate",
-  "position": "WR",
-  "team": "TEN",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumbles": 0.05,
-  "fumbles_lost": 0.02,
-  "receptions": 5.15,
-  "rush_2pt": 0.02,
-  "rec_td": 0.28,
-  "rec_yards": 80.75,
-  "rush_td": 0.0,
-  "rush_yards": 0.09
  },
  {
   "name": "Drew Allar",
@@ -5671,12 +5517,12 @@
   "fumbles": 0.4,
   "fumbles_lost": 0.18,
   "pass_2pt": 0.05,
-  "pass_int": 0.94,
+  "pass_int": 0.95,
   "pass_td": 0.88,
-  "pass_yards": 222.62,
+  "pass_yards": 223.04,
   "rush_2pt": 0.01,
-  "rush_td": 0.35,
-  "rush_yards": 16.01
+  "rush_td": 0.36,
+  "rush_yards": 15.98
  },
  {
   "name": "Makai Lemon",
@@ -5685,14 +5531,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.02,
+  "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.05,
+  "receptions": 3.83,
   "rush_2pt": 0.01,
-  "rec_td": 0.07,
-  "rec_yards": 24.7,
+  "rec_td": 0.09,
+  "rec_yards": 30.32,
   "rush_td": 0.0,
-  "rush_yards": 0.28
+  "rush_yards": 0.27
  },
  {
   "name": "A.J. Haulcy",
@@ -5753,22 +5599,6 @@
   "rush_yards": 4.29
  },
  {
-  "name": "Eli Heidenreich",
-  "position": "RB",
-  "team": "PIT",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumbles": 0.0,
-  "fumbles_lost": 0.0,
-  "receptions": 0.04,
-  "rush_2pt": 0.0,
-  "rec_td": 0.0,
-  "rec_yards": 0.4,
-  "rush_td": 0.0,
-  "rush_yards": 0.33
- },
- {
   "name": "Seth McGowan",
   "position": "RB",
   "team": "IND",
@@ -5781,7 +5611,7 @@
   "rush_2pt": 0.01,
   "rec_td": 0.05,
   "rec_yards": 6.8,
-  "rush_td": 0.17,
+  "rush_td": 0.16,
   "rush_yards": 26.37
  },
  {
@@ -5861,7 +5691,7 @@
   "sack": 0.09,
   "assisted_tackle": 0.91,
   "tackle_for_loss": 0.12,
-  "solo_tackle": 2.74
+  "solo_tackle": 2.73
  },
  {
   "name": "Namdi Obiazor",
@@ -5884,8 +5714,8 @@
   "season": "2026",
   "games": 1,
   "pass_defended": 0.05,
-  "assisted_tackle": 0.25,
-  "solo_tackle": 0.25
+  "assisted_tackle": 0.26,
+  "solo_tackle": 0.26
  },
  {
   "name": "Brandon Cleveland",
@@ -5956,7 +5786,7 @@
   "season": "2026",
   "games": 1,
   "assisted_tackle": 0.56,
-  "solo_tackle": 0.45
+  "solo_tackle": 0.44
  },
  {
   "name": "Shawn Williams",
@@ -6008,22 +5838,6 @@
   "solo_tackle": 0.82
  },
  {
-  "name": "DeMarcus Lawrence",
-  "position": "DL",
-  "team": "SEA",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "forced_fumble": 0.06,
-  "fumble_recovered": 0.12,
-  "pass_defended": 0.12,
-  "sack": 0.29,
-  "sack_yards": 1.81,
-  "assisted_tackle": 0.99,
-  "tackle_for_loss": 0.47,
-  "solo_tackle": 1.22
- },
- {
   "name": "Brandin Cooks",
   "position": "WR",
   "team": "SF",
@@ -6035,7 +5849,7 @@
   "receptions": 0.31,
   "rush_2pt": 0.0,
   "rec_td": 0.04,
-  "rec_yards": 4.56
+  "rec_yards": 4.63
  },
  {
   "name": "Aaron Donald",
@@ -6047,7 +5861,7 @@
   "pass_defended": 0.11,
   "sack": 0.22,
   "sack_yards": 0.33,
-  "assisted_tackle": 0.84,
+  "assisted_tackle": 0.83,
   "tackle_for_loss": 0.39,
   "solo_tackle": 0.72
  },
@@ -6091,10 +5905,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.3,
+  "receptions": 3.28,
   "rush_2pt": 0.01,
   "rec_td": 0.2,
-  "rec_yards": 33.52
+  "rec_yards": 33.29
  },
  {
   "name": "A'Shawn Robinson",
@@ -6105,8 +5919,8 @@
   "games": 1,
   "pass_defended": 0.1,
   "sack": 0.15,
-  "sack_yards": 0.63,
-  "assisted_tackle": 1.46,
+  "sack_yards": 0.64,
+  "assisted_tackle": 1.47,
   "tackle_for_loss": 0.2,
   "solo_tackle": 0.73
  },
@@ -6147,7 +5961,7 @@
   "receptions": 2.67,
   "rush_2pt": 0.01,
   "rec_td": 0.17,
-  "rec_yards": 28.33
+  "rec_yards": 28.37
  },
  {
   "name": "Dean Lowry",
@@ -6171,12 +5985,12 @@
   "games": 1,
   "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 0.88,
+  "receptions": 0.86,
   "rush_2pt": 0.0,
-  "rec_td": 0.06,
-  "rec_yards": 4.84,
+  "rec_td": 0.05,
+  "rec_yards": 4.71,
   "rush_td": 0.07,
-  "rush_yards": 4.68
+  "rush_yards": 4.86
  },
  {
   "name": "T.J. Watt",
@@ -6204,10 +6018,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 2.81,
+  "receptions": 2.8,
   "rush_2pt": 0.01,
   "rec_td": 0.17,
-  "rec_yards": 34.43,
+  "rec_yards": 34.19,
   "rush_td": 0.0,
   "rush_yards": 0.22
  },
@@ -6226,15 +6040,15 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.37,
-  "fumbles_lost": 0.16,
+  "fumbles": 0.38,
+  "fumbles_lost": 0.17,
   "pass_2pt": 0.07,
   "pass_int": 0.76,
-  "pass_td": 0.83,
-  "pass_yards": 180.78,
+  "pass_td": 0.85,
+  "pass_yards": 180.89,
   "rush_2pt": 0.01,
   "rush_td": 0.16,
-  "rush_yards": 22.55
+  "rush_yards": 22.59
  },
  {
   "name": "Sam Darnold",
@@ -6244,44 +6058,14 @@
   "season": "2026",
   "games": 1,
   "fumbles": 0.44,
-  "fumbles_lost": 0.2,
+  "fumbles_lost": 0.19,
   "pass_2pt": 0.11,
-  "pass_int": 1.16,
-  "pass_td": 1.48,
-  "pass_yards": 240.47,
+  "pass_int": 1.15,
+  "pass_td": 1.46,
+  "pass_yards": 237.68,
   "rush_2pt": 0.01,
   "rush_td": 0.15,
-  "rush_yards": 19.22
- },
- {
-  "name": "DJ Moore",
-  "position": "WR",
-  "team": "BUF",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumbles": 0.05,
-  "fumbles_lost": 0.02,
-  "receptions": 4.19,
-  "rush_2pt": 0.03,
-  "rec_td": 0.54,
-  "rec_yards": 71.89,
-  "rush_td": 0.01,
-  "rush_yards": 1.61
- },
- {
-  "name": "Ian Thomas",
-  "position": "TE",
-  "team": "LV",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumbles": 0.02,
-  "fumbles_lost": 0.01,
-  "receptions": 1.75,
-  "rush_2pt": 0.01,
-  "rec_td": 0.24,
-  "rec_yards": 19.13
+  "rush_yards": 19.48
  },
  {
   "name": "Courtland Sutton",
@@ -6292,10 +6076,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.01,
-  "receptions": 1.44,
+  "receptions": 1.42,
   "rush_2pt": 0.01,
   "rec_td": 0.1,
-  "rec_yards": 19.6
+  "rec_yards": 19.3
  },
  {
   "name": "Arden Key",
@@ -6311,21 +6095,6 @@
   "assisted_tackle": 0.71,
   "tackle_for_loss": 0.2,
   "solo_tackle": 0.82
- },
- {
-  "name": "Taron Johnson",
-  "position": "DB",
-  "team": "LV",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "forced_fumble": 0.12,
-  "interception": 0.06,
-  "pass_defended": 0.24,
-  "sack": 0.06,
-  "assisted_tackle": 1.18,
-  "tackle_for_loss": 0.18,
-  "solo_tackle": 1.89
  },
  {
   "name": "John Franklin-Myers",
@@ -6389,10 +6158,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.01,
-  "receptions": 1.51,
+  "receptions": 1.47,
   "rush_2pt": 0.01,
-  "rec_td": 0.21,
-  "rec_yards": 13.73
+  "rec_td": 0.2,
+  "rec_yards": 13.35
  },
  {
   "name": "Byron Murphy Jr.",
@@ -6404,9 +6173,9 @@
   "forced_fumble": 0.05,
   "interception": 0.33,
   "pass_defended": 0.55,
-  "assisted_tackle": 1.1,
+  "assisted_tackle": 1.09,
   "tackle_for_loss": 0.16,
-  "solo_tackle": 2.74
+  "solo_tackle": 2.73
  },
  {
   "name": "Julian Love",
@@ -6435,9 +6204,9 @@
   "fumble_recovered": 0.06,
   "interception": 0.38,
   "pass_defended": 0.51,
-  "assisted_tackle": 2.43,
+  "assisted_tackle": 2.42,
   "tackle_for_loss": 0.19,
-  "solo_tackle": 4.15
+  "solo_tackle": 4.14
  },
  {
   "name": "Anthony Nelson",
@@ -6475,9 +6244,9 @@
   "pass_defended": 0.12,
   "sack": 0.09,
   "sack_yards": 0.3,
-  "assisted_tackle": 3.66,
+  "assisted_tackle": 3.64,
   "tackle_for_loss": 0.3,
-  "solo_tackle": 3.53
+  "solo_tackle": 3.52
  },
  {
   "name": "Cody Barton",
@@ -6517,9 +6286,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "assisted_tackle": 0.91,
+  "assisted_tackle": 0.92,
   "tackle_for_loss": 0.05,
-  "solo_tackle": 1.22
+  "solo_tackle": 1.23
  },
  {
   "name": "Luke Gifford",
@@ -6547,7 +6316,7 @@
   "rec_td": 0.0,
   "rec_yards": 0.37,
   "rush_td": 0.02,
-  "rush_yards": 4.44
+  "rush_yards": 4.45
  },
  {
   "name": "Jalen Reagor",
@@ -6558,7 +6327,7 @@
   "games": 1,
   "receptions": 0.07,
   "rec_td": 0.0,
-  "rec_yards": 0.78,
+  "rec_yards": 0.79,
   "rush_td": 0.0,
   "rush_yards": 0.05
  },
@@ -6622,7 +6391,7 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.58,
+  "receptions": 0.59,
   "rush_2pt": 0.0,
   "rec_td": 0.03,
   "rec_yards": 3.92,
@@ -6641,9 +6410,9 @@
   "receptions": 1.8,
   "rush_2pt": 0.01,
   "rec_td": 0.04,
-  "rec_yards": 10.57,
+  "rec_yards": 10.59,
   "rush_td": 0.39,
-  "rush_yards": 47.2
+  "rush_yards": 46.93
  },
  {
   "name": "Kam Curl",
@@ -6658,9 +6427,9 @@
   "pass_defended": 0.28,
   "sack": 0.06,
   "sack_yards": 0.33,
-  "assisted_tackle": 2.12,
+  "assisted_tackle": 2.11,
   "tackle_for_loss": 0.28,
-  "solo_tackle": 2.34
+  "solo_tackle": 2.33
  },
  {
   "name": "Sam Franklin Jr.",
@@ -6670,24 +6439,8 @@
   "season": "2026",
   "games": 1,
   "pass_defended": 0.06,
-  "assisted_tackle": 0.26,
-  "solo_tackle": 0.26
- },
- {
-  "name": "DeVonta Smith",
-  "position": "WR",
-  "team": "PHI",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumbles": 0.03,
-  "fumbles_lost": 0.02,
-  "receptions": 4.6,
-  "rush_2pt": 0.02,
-  "rec_td": 0.29,
-  "rec_yards": 56.56,
-  "rush_td": 0.0,
-  "rush_yards": 0.17
+  "assisted_tackle": 0.25,
+  "solo_tackle": 0.25
  },
  {
   "name": "Tre'von Moehrig",
@@ -6742,7 +6495,7 @@
   "forced_fumble": 0.06,
   "fumble_recovered": 0.06,
   "assisted_tackle": 0.56,
-  "solo_tackle": 0.45
+  "solo_tackle": 0.44
  },
  {
   "name": "Nate Hobbs",
@@ -6765,10 +6518,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.67,
+  "receptions": 0.88,
   "rush_2pt": 0.0,
-  "rec_td": 0.06,
-  "rec_yards": 6.92
+  "rec_td": 0.08,
+  "rec_yards": 9.15
  },
  {
   "name": "Zach Davidson",
@@ -6777,9 +6530,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 0.04,
-  "rec_td": 0.0,
-  "rec_yards": 0.48
+  "receptions": 0.79,
+  "rec_td": 0.07,
+  "rec_yards": 9.46
  },
  {
   "name": "Jahan Dotson",
@@ -6839,9 +6592,9 @@
   "receptions": 1.41,
   "rush_2pt": 0.07,
   "rec_td": 0.09,
-  "rec_yards": 11.86,
-  "rush_td": 0.71,
-  "rush_yards": 101.44
+  "rec_yards": 11.74,
+  "rush_td": 0.72,
+  "rush_yards": 100.02
  },
  {
   "name": "Jeremy Ruckert",
@@ -6855,7 +6608,7 @@
   "receptions": 0.24,
   "rush_2pt": 0.0,
   "rec_td": 0.02,
-  "rec_yards": 2.04
+  "rec_yards": 2.05
  },
  {
   "name": "James Mitchell",
@@ -6864,9 +6617,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 0.27,
-  "rec_td": 0.02,
-  "rec_yards": 2.55
+  "receptions": 1.28,
+  "rec_td": 0.09,
+  "rec_yards": 12.42
  },
  {
   "name": "Quay Walker",
@@ -6937,22 +6690,9 @@
   "pass_defended": 0.19,
   "sack": 0.06,
   "sack_yards": 0.32,
-  "assisted_tackle": 3.39,
+  "assisted_tackle": 3.37,
   "tackle_for_loss": 0.45,
-  "solo_tackle": 3.32
- },
- {
-  "name": "Kerby Joseph",
-  "position": "DB",
-  "team": "DET",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "interception": 0.06,
-  "pass_defended": 0.5,
-  "assisted_tackle": 0.56,
-  "tackle_for_loss": 0.06,
-  "solo_tackle": 0.28
+  "solo_tackle": 3.31
  },
  {
   "name": "Micah McFadden",
@@ -6979,9 +6719,9 @@
   "receptions": 1.08,
   "rush_2pt": 0.02,
   "rec_td": 0.07,
-  "rec_yards": 6.16,
+  "rec_yards": 6.17,
   "rush_td": 0.26,
-  "rush_yards": 55.2
+  "rush_yards": 55.1
  },
  {
   "name": "Britain Covey",
@@ -6992,10 +6732,12 @@
   "games": 1,
   "fumbles": 0.0,
   "fumbles_lost": 0.0,
-  "receptions": 0.06,
+  "receptions": 0.41,
   "rush_2pt": 0.0,
-  "rec_td": 0.0,
-  "rec_yards": 0.41
+  "rec_td": 0.01,
+  "rec_yards": 2.74,
+  "rush_td": 0.0,
+  "rush_yards": 0.42
  },
  {
   "name": "Christian Benford",
@@ -7012,7 +6754,7 @@
   "sack_yards": 0.32,
   "assisted_tackle": 1.15,
   "tackle_for_loss": 0.19,
-  "solo_tackle": 2.56
+  "solo_tackle": 2.55
  },
  {
   "name": "Daniel Hardy",
@@ -7062,12 +6804,12 @@
   "games": 1,
   "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 1.53,
+  "receptions": 1.5,
   "rush_2pt": 0.0,
   "rec_td": 0.05,
-  "rec_yards": 18.51,
+  "rec_yards": 18.22,
   "rush_td": 0.01,
-  "rush_yards": 1.75
+  "rush_yards": 1.78
  },
  {
   "name": "Cameron Jordan",
@@ -7093,10 +6835,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.27,
+  "receptions": 3.28,
   "rush_2pt": 0.01,
   "rec_td": 0.25,
-  "rec_yards": 47.93,
+  "rec_yards": 47.99,
   "rush_td": 0.01,
   "rush_yards": 1.95
  },
@@ -7109,10 +6851,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 2.31,
+  "receptions": 2.64,
   "rush_2pt": 0.02,
-  "rec_td": 0.37,
-  "rec_yards": 44.73,
+  "rec_td": 0.41,
+  "rec_yards": 51.12,
   "rush_td": 0.01,
   "rush_yards": 1.15
  },
@@ -7142,7 +6884,7 @@
   "forced_fumble": 0.05,
   "pass_defended": 0.05,
   "sack": 0.13,
-  "sack_yards": 1.29,
+  "sack_yards": 1.3,
   "assisted_tackle": 0.36,
   "tackle_for_loss": 0.36,
   "solo_tackle": 0.83
@@ -7158,9 +6900,9 @@
   "fumble_recovered": 0.05,
   "interception": 0.1,
   "pass_defended": 0.57,
-  "assisted_tackle": 0.71,
+  "assisted_tackle": 0.72,
   "tackle_for_loss": 0.14,
-  "solo_tackle": 1.9
+  "solo_tackle": 1.91
  },
  {
   "name": "Yaya Diaby",
@@ -7174,7 +6916,7 @@
   "interception": 0.05,
   "pass_defended": 0.05,
   "sack": 0.34,
-  "sack_yards": 2.38,
+  "sack_yards": 2.39,
   "assisted_tackle": 0.78,
   "tackle_for_loss": 0.52,
   "solo_tackle": 1.04
@@ -7259,7 +7001,7 @@
   "forced_fumble": 0.04,
   "pass_defended": 0.04,
   "sack": 0.15,
-  "sack_yards": 1.15,
+  "sack_yards": 1.14,
   "assisted_tackle": 0.93,
   "tackle_for_loss": 0.3,
   "solo_tackle": 0.76
@@ -7347,7 +7089,7 @@
   "games": 1,
   "fumbles": 0.0,
   "fumbles_lost": 0.0,
-  "receptions": 0.07,
+  "receptions": 0.08,
   "rush_2pt": 0.0,
   "rec_td": 0.0,
   "rec_yards": 0.66,
@@ -7361,14 +7103,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.0,
-  "fumbles_lost": 0.0,
-  "receptions": 0.1,
-  "rush_2pt": 0.0,
-  "rec_td": 0.01,
-  "rec_yards": 0.79,
-  "rush_td": 0.02,
-  "rush_yards": 1.15
+  "fumbles": 0.06,
+  "fumbles_lost": 0.02,
+  "receptions": 1.09,
+  "rush_2pt": 0.02,
+  "rec_td": 0.08,
+  "rec_yards": 8.32,
+  "rush_td": 0.25,
+  "rush_yards": 14.01
  },
  {
   "name": "Audric Estime",
@@ -7379,12 +7121,12 @@
   "games": 1,
   "fumbles": 0.11,
   "fumbles_lost": 0.05,
-  "receptions": 1.89,
+  "receptions": 1.83,
   "rush_2pt": 0.03,
   "rec_td": 0.07,
-  "rec_yards": 12.43,
-  "rush_td": 0.59,
-  "rush_yards": 42.76
+  "rec_yards": 12.09,
+  "rush_td": 0.61,
+  "rush_yards": 44.4
  },
  {
   "name": "Jacob Cowing",
@@ -7395,10 +7137,10 @@
   "games": 1,
   "fumbles": 0.0,
   "fumbles_lost": 0.0,
-  "receptions": 0.17,
+  "receptions": 0.18,
   "rush_2pt": 0.0,
   "rec_td": 0.02,
-  "rec_yards": 2.38,
+  "rec_yards": 2.41,
   "rush_td": 0.0,
   "rush_yards": 0.14
  },
@@ -7409,12 +7151,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.02,
+  "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 2.05,
-  "rush_2pt": 0.01,
-  "rec_td": 0.25,
-  "rec_yards": 32.88,
+  "receptions": 2.92,
+  "rush_2pt": 0.02,
+  "rec_td": 0.37,
+  "rec_yards": 46.37,
   "rush_td": 0.0,
   "rush_yards": 0.2
  },
@@ -7446,14 +7188,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "forced_fumble": 0.05,
-  "fumble_recovered": 0.05,
+  "forced_fumble": 0.04,
+  "fumble_recovered": 0.04,
   "interception": 0.09,
   "pass_defended": 0.54,
-  "sack": 0.05,
+  "sack": 0.04,
   "assisted_tackle": 1.8,
-  "tackle_for_loss": 0.41,
-  "solo_tackle": 2.48
+  "tackle_for_loss": 0.4,
+  "solo_tackle": 2.47
  },
  {
   "name": "Mike Hall Jr.",
@@ -7480,9 +7222,9 @@
   "pass_defended": 0.33,
   "sack": 0.06,
   "sack_yards": 0.17,
-  "assisted_tackle": 2.06,
+  "assisted_tackle": 2.05,
   "tackle_for_loss": 0.06,
-  "solo_tackle": 2.12
+  "solo_tackle": 2.11
  },
  {
   "name": "Jordan Jefferson",
@@ -7545,21 +7287,6 @@
   "solo_tackle": 0.92
  },
  {
-  "name": "Omar Speights",
-  "position": "LB",
-  "team": "LAR",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "forced_fumble": 0.06,
-  "fumble_recovered": 0.06,
-  "pass_defended": 0.06,
-  "sack": 0.17,
-  "assisted_tackle": 1.73,
-  "tackle_for_loss": 0.45,
-  "solo_tackle": 2.29
- },
- {
   "name": "Cam Lampkin",
   "position": "DB",
   "team": "LAR",
@@ -7579,8 +7306,8 @@
   "games": 1,
   "interception": 0.06,
   "pass_defended": 0.06,
-  "assisted_tackle": 0.26,
-  "solo_tackle": 0.26
+  "assisted_tackle": 0.25,
+  "solo_tackle": 0.25
  },
  {
   "name": "Jordan James",
@@ -7591,12 +7318,12 @@
   "games": 1,
   "fumbles": 0.09,
   "fumbles_lost": 0.04,
-  "receptions": 1.03,
+  "receptions": 1.05,
   "rush_2pt": 0.02,
   "rec_td": 0.08,
-  "rec_yards": 9.91,
-  "rush_td": 0.23,
-  "rush_yards": 33.38
+  "rec_yards": 10.06,
+  "rush_td": 0.22,
+  "rush_yards": 32.95
  },
  {
   "name": "Dylan Sampson",
@@ -7621,12 +7348,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.02,
+  "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 2.38,
-  "rush_2pt": 0.01,
-  "rec_td": 0.24,
-  "rec_yards": 33.54,
+  "receptions": 3.13,
+  "rush_2pt": 0.02,
+  "rec_td": 0.31,
+  "rec_yards": 44.09,
   "rush_td": 0.0,
   "rush_yards": 0.09
  },
@@ -7639,10 +7366,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.4,
+  "receptions": 3.49,
   "rush_2pt": 0.01,
   "rec_td": 0.07,
-  "rec_yards": 28.68
+  "rec_yards": 29.47
  },
  {
   "name": "Quinshon Judkins",
@@ -7669,10 +7396,10 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 4.48,
+  "receptions": 4.59,
   "rush_2pt": 0.02,
-  "rec_td": 0.35,
-  "rec_yards": 45.79,
+  "rec_td": 0.36,
+  "rec_yards": 46.99,
   "rush_td": 0.0,
   "rush_yards": 0.21
  },
@@ -7728,22 +7455,7 @@
   "pass_defended": 0.7,
   "assisted_tackle": 0.83,
   "tackle_for_loss": 0.13,
-  "solo_tackle": 1.09
- },
- {
-  "name": "Jacob Parrish",
-  "position": "DB",
-  "team": "TB",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "interception": 0.16,
-  "pass_defended": 0.41,
-  "sack": 0.05,
-  "sack_yards": 0.16,
-  "assisted_tackle": 0.52,
-  "tackle_for_loss": 0.41,
-  "solo_tackle": 3.11
+  "solo_tackle": 1.08
  },
  {
   "name": "Shemar Turner",
@@ -7781,12 +7493,12 @@
   "games": 1,
   "forced_fumble": 0.06,
   "interception": 0.06,
-  "pass_defended": 0.37,
+  "pass_defended": 0.36,
   "sack": 0.09,
   "sack_yards": 0.3,
   "assisted_tackle": 1.46,
   "tackle_for_loss": 0.18,
-  "solo_tackle": 1.28
+  "solo_tackle": 1.27
  },
  {
   "name": "Jordan Watkins",
@@ -7795,11 +7507,11 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 1.57,
-  "rec_td": 0.14,
-  "rec_yards": 27.9,
+  "receptions": 2.16,
+  "rec_td": 0.19,
+  "rec_yards": 38.3,
   "rush_td": 0.01,
-  "rush_yards": 1.0
+  "rush_yards": 0.99
  },
  {
   "name": "Craig Woodson",
@@ -7824,8 +7536,8 @@
   "season": "2026",
   "games": 1,
   "pass_defended": 0.06,
-  "assisted_tackle": 0.26,
-  "solo_tackle": 0.26
+  "assisted_tackle": 0.25,
+  "solo_tackle": 0.25
  },
  {
   "name": "JJ Pegues",
@@ -7892,17 +7604,6 @@
   "solo_tackle": 0.71
  },
  {
-  "name": "Keleki Latu",
-  "position": "TE",
-  "team": "BUF",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "receptions": 0.27,
-  "rec_td": 0.02,
-  "rec_yards": 3.13
- },
- {
   "name": "Donovan McMillon",
   "position": "DB",
   "team": "CLE",
@@ -7950,7 +7651,7 @@
   "sack": 0.11,
   "assisted_tackle": 1.17,
   "tackle_for_loss": 0.06,
-  "solo_tackle": 0.95
+  "solo_tackle": 0.94
  },
  {
   "name": "Ben Sauls",
@@ -7983,7 +7684,7 @@
   "receptions": 1.51,
   "rush_2pt": 0.01,
   "rec_td": 0.13,
-  "rec_yards": 22.02
+  "rec_yards": 22.06
  },
  {
   "name": "Jordyn Tyson",
@@ -7994,12 +7695,12 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 3.92,
+  "receptions": 3.81,
   "rush_2pt": 0.01,
-  "rec_td": 0.18,
-  "rec_yards": 39.78,
+  "rec_td": 0.17,
+  "rec_yards": 38.68,
   "rush_td": 0.0,
-  "rush_yards": 0.42
+  "rush_yards": 0.44
  },
  {
   "name": "Caleb Douglas",
@@ -8010,12 +7711,12 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.35,
+  "receptions": 3.36,
   "rush_2pt": 0.01,
-  "rec_td": 0.22,
-  "rec_yards": 57.78,
+  "rec_td": 0.23,
+  "rec_yards": 58.71,
   "rush_td": 0.0,
-  "rush_yards": 0.2
+  "rush_yards": 0.21
  },
  {
   "name": "Ted Hurst III",
@@ -8029,7 +7730,7 @@
   "receptions": 2.17,
   "rush_2pt": 0.02,
   "rec_td": 0.25,
-  "rec_yards": 32.09,
+  "rec_yards": 32.11,
   "rush_td": 0.0,
   "rush_yards": 0.36
  },
@@ -8061,7 +7762,7 @@
   "receptions": 1.51,
   "rush_2pt": 0.01,
   "rec_td": 0.2,
-  "rec_yards": 20.18
+  "rec_yards": 20.5
  },
  {
   "name": "Malachi Lawrence",
@@ -8101,7 +7802,7 @@
   "pass_defended": 0.16,
   "assisted_tackle": 1.04,
   "tackle_for_loss": 0.21,
-  "solo_tackle": 2.85
+  "solo_tackle": 2.86
  },
  {
   "name": "Treydan Stukes",
@@ -8144,7 +7845,7 @@
   "pass_defended": 0.05,
   "sack": 0.11,
   "sack_yards": 1.04,
-  "assisted_tackle": 0.77,
+  "assisted_tackle": 0.76,
   "tackle_for_loss": 0.16,
   "solo_tackle": 0.6
  },
@@ -8156,13 +7857,13 @@
   "season": "2026",
   "games": 1,
   "forced_fumble": 0.09,
-  "fumble_recovered": 0.04,
+  "fumble_recovered": 0.05,
   "interception": 0.09,
-  "pass_defended": 0.04,
-  "sack": 0.04,
-  "assisted_tackle": 3.58,
+  "pass_defended": 0.05,
+  "sack": 0.05,
+  "assisted_tackle": 3.6,
   "tackle_for_loss": 0.36,
-  "solo_tackle": 3.14
+  "solo_tackle": 3.15
  },
  {
   "name": "Domonique Orange",
@@ -8184,7 +7885,7 @@
   "games": 1,
   "assisted_tackle": 0.67,
   "tackle_for_loss": 0.05,
-  "solo_tackle": 0.95
+  "solo_tackle": 0.96
  },
  {
   "name": "Kaden Wetjen",
@@ -8226,16 +7927,27 @@
   "solo_tackle": 1.73
  },
  {
+  "name": "Anthony Smith",
+  "position": "WR",
+  "team": "DAL",
+  "source": "sleeper_rotowire_ros",
+  "season": "2026",
+  "games": 1,
+  "receptions": 1.3,
+  "rec_td": 0.12,
+  "rec_yards": 15.34
+ },
+ {
   "name": "Mason Reiger",
   "position": "DL",
   "team": "PHI",
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "sack_yards": 0.05,
+  "sack_yards": 0.04,
   "assisted_tackle": 0.09,
-  "tackle_for_loss": 0.05,
-  "solo_tackle": 0.14
+  "tackle_for_loss": 0.04,
+  "solo_tackle": 0.13
  },
  {
   "name": "Jacob Thomas",
@@ -8303,7 +8015,7 @@
   "games": 1,
   "receptions": 0.43,
   "rec_td": 0.02,
-  "rec_yards": 3.86,
+  "rec_yards": 3.92,
   "rush_td": 0.0,
   "rush_yards": 0.21
  },
@@ -8331,20 +8043,6 @@
   "rush_2pt": 0.01,
   "rush_td": 0.21,
   "rush_yards": 15.92
- },
- {
-  "name": "Darren Waller",
-  "position": "TE",
-  "team": "CAR",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumbles": 0.02,
-  "fumbles_lost": 0.01,
-  "receptions": 2.29,
-  "rush_2pt": 0.02,
-  "rec_td": 0.21,
-  "rec_yards": 25.49
  },
  {
   "name": "Chris Manhertz",
@@ -8385,10 +8083,10 @@
   "games": 1,
   "pass_defended": 0.12,
   "sack": 0.46,
-  "sack_yards": 1.65,
-  "assisted_tackle": 2.13,
+  "sack_yards": 1.64,
+  "assisted_tackle": 2.12,
   "tackle_for_loss": 0.49,
-  "solo_tackle": 1.83
+  "solo_tackle": 1.82
  },
  {
   "name": "David Onyemata",
@@ -8408,15 +8106,15 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.54,
-  "fumbles_lost": 0.24,
-  "pass_2pt": 0.14,
-  "pass_int": 0.73,
-  "pass_td": 2.31,
-  "pass_yards": 272.0,
+  "fumbles": 0.52,
+  "fumbles_lost": 0.23,
+  "pass_2pt": 0.13,
+  "pass_int": 0.71,
+  "pass_td": 2.26,
+  "pass_yards": 265.32,
   "rush_2pt": 0.02,
-  "rush_td": 0.22,
-  "rush_yards": 13.49
+  "rush_td": 0.23,
+  "rush_yards": 14.29
  },
  {
   "name": "Joe Mixon",
@@ -8425,11 +8123,11 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 0.15,
+  "receptions": 0.14,
   "rec_td": 0.01,
-  "rec_yards": 1.41,
+  "rec_yards": 1.4,
   "rush_td": 0.02,
-  "rush_yards": 1.81
+  "rush_yards": 1.83
  },
  {
   "name": "Solomon Thomas",
@@ -8455,11 +8153,11 @@
   "fumbles_lost": 0.17,
   "pass_2pt": 0.08,
   "pass_int": 0.87,
-  "pass_td": 1.48,
-  "pass_yards": 221.76,
+  "pass_td": 1.46,
+  "pass_yards": 222.08,
   "rush_2pt": 0.0,
   "rush_td": 0.02,
-  "rush_yards": 4.39
+  "rush_yards": 4.38
  },
  {
   "name": "George Kittle",
@@ -8470,10 +8168,10 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 3.93,
+  "receptions": 3.99,
   "rush_2pt": 0.04,
-  "rec_td": 0.63,
-  "rec_yards": 53.62
+  "rec_td": 0.62,
+  "rec_yards": 54.42
  },
  {
   "name": "Al-Quadin Muhammad",
@@ -8495,18 +8193,7 @@
   "games": 1,
   "receptions": 0.19,
   "rec_td": 0.01,
-  "rec_yards": 1.22
- },
- {
-  "name": "Kenny Moore II",
-  "position": "DB",
-  "team": "PHI",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "assisted_tackle": 0.32,
-  "tackle_for_loss": 0.09,
-  "solo_tackle": 1.26
+  "rec_yards": 1.21
  },
  {
   "name": "Robert Tonyan",
@@ -8529,12 +8216,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.02,
+  "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 1.81,
+  "receptions": 2.92,
   "rush_2pt": 0.01,
-  "rec_td": 0.13,
-  "rec_yards": 24.82,
+  "rec_td": 0.21,
+  "rec_yards": 40.07,
   "rush_td": 0.0,
   "rush_yards": 0.02
  },
@@ -8562,7 +8249,7 @@
   "pass_defended": 0.1,
   "sack": 0.05,
   "sack_yards": 0.38,
-  "assisted_tackle": 1.67,
+  "assisted_tackle": 1.68,
   "tackle_for_loss": 0.1,
   "solo_tackle": 0.96
  },
@@ -8594,26 +8281,12 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.57,
+  "receptions": 3.58,
   "rush_2pt": 0.01,
   "rec_td": 0.21,
-  "rec_yards": 51.81,
+  "rec_yards": 51.91,
   "rush_td": 0.01,
-  "rush_yards": 0.84
- },
- {
-  "name": "Dawson Knox",
-  "position": "TE",
-  "team": "BUF",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumbles": 0.01,
-  "fumbles_lost": 0.01,
-  "receptions": 1.27,
-  "rush_2pt": 0.01,
-  "rec_td": 0.1,
-  "rec_yards": 13.87
+  "rush_yards": 0.83
  },
  {
   "name": "Montez Sweat",
@@ -8687,8 +8360,8 @@
   "fumbles_lost": 0.02,
   "receptions": 5.67,
   "rush_2pt": 0.03,
-  "rec_td": 0.55,
-  "rec_yards": 76.3,
+  "rec_td": 0.54,
+  "rec_yards": 76.4,
   "rush_td": 0.0,
   "rush_yards": 0.26
  },
@@ -8715,7 +8388,7 @@
   "rush_2pt": 0.03,
   "rec_td": 0.03,
   "rec_yards": 14.15,
-  "rush_td": 0.57,
+  "rush_td": 0.56,
   "rush_yards": 65.44
  },
  {
@@ -8745,9 +8418,9 @@
   "pass_defended": 0.33,
   "sack": 0.08,
   "sack_yards": 0.33,
-  "assisted_tackle": 2.85,
+  "assisted_tackle": 2.84,
   "tackle_for_loss": 0.11,
-  "solo_tackle": 2.9
+  "solo_tackle": 2.89
  },
  {
   "name": "Josh Uche",
@@ -8759,10 +8432,10 @@
   "forced_fumble": 0.05,
   "pass_defended": 0.1,
   "sack": 0.29,
-  "sack_yards": 1.9,
-  "assisted_tackle": 1.57,
+  "sack_yards": 1.91,
+  "assisted_tackle": 1.58,
   "tackle_for_loss": 0.38,
-  "solo_tackle": 1.52
+  "solo_tackle": 1.53
  },
  {
   "name": "Mike Danna",
@@ -8827,7 +8500,7 @@
   "receptions": 0.95,
   "rush_2pt": 0.0,
   "rec_td": 0.06,
-  "rec_yards": 15.36,
+  "rec_yards": 15.38,
   "rush_td": 0.0,
   "rush_yards": 0.03
  },
@@ -8838,14 +8511,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.17,
+  "fumbles": 0.18,
   "fumbles_lost": 0.08,
-  "receptions": 2.07,
-  "rush_2pt": 0.06,
-  "rec_td": 0.13,
-  "rec_yards": 9.39,
-  "rush_td": 0.71,
-  "rush_yards": 68.0
+  "receptions": 2.14,
+  "rush_2pt": 0.07,
+  "rec_td": 0.14,
+  "rec_yards": 9.86,
+  "rush_td": 0.75,
+  "rush_yards": 72.08
  },
  {
   "name": "Tylan Wallace",
@@ -8942,8 +8615,8 @@
   "season": "2026",
   "games": 1,
   "pass_defended": 0.41,
-  "assisted_tackle": 0.25,
-  "solo_tackle": 0.25
+  "assisted_tackle": 0.26,
+  "solo_tackle": 0.26
  },
  {
   "name": "Jonathon Cooper",
@@ -9026,10 +8699,10 @@
   "fumble_recovered": 0.05,
   "pass_defended": 0.24,
   "sack": 0.05,
-  "sack_yards": 0.57,
-  "assisted_tackle": 3.35,
+  "sack_yards": 0.58,
+  "assisted_tackle": 3.36,
   "tackle_for_loss": 0.38,
-  "solo_tackle": 3.35
+  "solo_tackle": 3.36
  },
  {
   "name": "Sam Kamara",
@@ -9065,10 +8738,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.72,
+  "receptions": 0.59,
   "rush_2pt": 0.0,
   "rec_td": 0.03,
-  "rec_yards": 7.0
+  "rec_yards": 5.77
  },
  {
   "name": "Ar'Darius Washington",
@@ -9093,7 +8766,7 @@
   "receptions": 3.16,
   "rush_2pt": 0.0,
   "rec_td": 0.04,
-  "rec_yards": 30.75
+  "rec_yards": 30.77
  },
  {
   "name": "Romeo Doubs",
@@ -9104,10 +8777,10 @@
   "games": 1,
   "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 2.35,
+  "receptions": 2.33,
   "rush_2pt": 0.02,
   "rec_td": 0.29,
-  "rec_yards": 37.75
+  "rec_yards": 37.49
  },
  {
   "name": "Zonovan Knight",
@@ -9148,12 +8821,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.04,
+  "fumbles": 0.05,
   "fumbles_lost": 0.02,
-  "receptions": 4.19,
+  "receptions": 4.58,
   "rush_2pt": 0.02,
-  "rec_td": 0.31,
-  "rec_yards": 65.28,
+  "rec_td": 0.34,
+  "rec_yards": 70.44,
   "rush_td": 0.0,
   "rush_yards": 0.55
  },
@@ -9168,10 +8841,10 @@
   "fumbles_lost": 0.02,
   "receptions": 4.55,
   "rush_2pt": 0.02,
-  "rec_td": 0.27,
-  "rec_yards": 64.27,
+  "rec_td": 0.28,
+  "rec_yards": 64.48,
   "rush_td": 0.01,
-  "rush_yards": 1.13
+  "rush_yards": 1.14
  },
  {
   "name": "Zach Carter",
@@ -9199,7 +8872,7 @@
   "pass_defended": 0.47,
   "assisted_tackle": 0.78,
   "tackle_for_loss": 0.21,
-  "solo_tackle": 2.59
+  "solo_tackle": 2.6
  },
  {
   "name": "Jermaine Johnson II",
@@ -9271,12 +8944,12 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 2.11,
+  "receptions": 2.08,
   "rush_2pt": 0.0,
-  "rec_td": 0.06,
-  "rec_yards": 26.77,
+  "rec_td": 0.05,
+  "rec_yards": 26.46,
   "rush_td": 0.04,
-  "rush_yards": 4.98
+  "rush_yards": 5.05
  },
  {
   "name": "Tank Bigsby",
@@ -9287,12 +8960,12 @@
   "games": 1,
   "fumbles": 0.09,
   "fumbles_lost": 0.04,
-  "receptions": 1.06,
+  "receptions": 1.25,
   "rush_2pt": 0.02,
-  "rec_td": 0.04,
-  "rec_yards": 5.63,
-  "rush_td": 0.19,
-  "rush_yards": 36.6
+  "rec_td": 0.05,
+  "rec_yards": 6.51,
+  "rush_td": 0.2,
+  "rush_yards": 35.32
  },
  {
   "name": "Sean Tucker",
@@ -9307,8 +8980,8 @@
   "rush_2pt": 0.06,
   "rec_td": 0.09,
   "rec_yards": 11.57,
-  "rush_td": 0.77,
-  "rush_yards": 76.94
+  "rush_td": 0.79,
+  "rush_yards": 77.08
  },
  {
   "name": "Lew Nichols",
@@ -9332,12 +9005,12 @@
   "games": 1,
   "fumbles": 0.15,
   "fumbles_lost": 0.07,
-  "receptions": 2.65,
+  "receptions": 2.62,
   "rush_2pt": 0.03,
   "rec_td": 0.11,
-  "rec_yards": 16.04,
-  "rush_td": 0.52,
-  "rush_yards": 65.12
+  "rec_yards": 15.86,
+  "rush_td": 0.53,
+  "rush_yards": 66.02
  },
  {
   "name": "Payne Durham",
@@ -9364,7 +9037,7 @@
   "fumbles_lost": 0.02,
   "receptions": 3.95,
   "rush_2pt": 0.02,
-  "rec_td": 0.23,
+  "rec_td": 0.24,
   "rec_yards": 45.6,
   "rush_td": 0.0,
   "rush_yards": 0.26
@@ -9376,10 +9049,10 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "forced_fumble": 0.05,
-  "fumble_recovered": 0.05,
-  "pass_defended": 0.05,
-  "sack": 0.32,
+  "forced_fumble": 0.04,
+  "fumble_recovered": 0.04,
+  "pass_defended": 0.04,
+  "sack": 0.31,
   "sack_yards": 1.26,
   "assisted_tackle": 0.45,
   "tackle_for_loss": 0.18,
@@ -9406,7 +9079,7 @@
   "season": "2026",
   "games": 1,
   "forced_fumble": 0.09,
-  "fumble_recovered": 0.05,
+  "fumble_recovered": 0.04,
   "pass_defended": 0.36,
   "sack": 0.36,
   "sack_yards": 1.26,
@@ -9495,9 +9168,9 @@
   "fumble_recovered": 0.06,
   "interception": 0.11,
   "pass_defended": 0.34,
-  "assisted_tackle": 2.41,
+  "assisted_tackle": 2.4,
   "tackle_for_loss": 0.17,
-  "solo_tackle": 3.04
+  "solo_tackle": 3.03
  },
  {
   "name": "Chad Ryland",
@@ -9542,7 +9215,7 @@
   "games": 1,
   "receptions": 0.11,
   "rec_td": 0.01,
-  "rec_yards": 1.23
+  "rec_yards": 1.2
  },
  {
   "name": "Bo Nix",
@@ -9551,15 +9224,15 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.42,
+  "fumbles": 0.41,
   "fumbles_lost": 0.18,
   "pass_2pt": 0.08,
-  "pass_int": 0.66,
-  "pass_td": 1.04,
-  "pass_yards": 225.24,
+  "pass_int": 0.65,
+  "pass_td": 1.03,
+  "pass_yards": 221.71,
   "rush_2pt": 0.01,
   "rush_td": 0.15,
-  "rush_yards": 18.18
+  "rush_yards": 18.53
  },
  {
   "name": "Blake Corum",
@@ -9573,9 +9246,9 @@
   "receptions": 1.56,
   "rush_2pt": 0.06,
   "rec_td": 0.11,
-  "rec_yards": 11.9,
-  "rush_td": 0.68,
-  "rush_yards": 106.09
+  "rec_yards": 11.92,
+  "rush_td": 0.67,
+  "rush_yards": 105.9
  },
  {
   "name": "AJ Barner",
@@ -9584,14 +9257,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.04,
+  "fumbles": 0.03,
   "fumbles_lost": 0.02,
-  "receptions": 3.14,
+  "receptions": 3.1,
   "rush_2pt": 0.01,
   "rec_td": 0.15,
-  "rec_yards": 28.37,
-  "rush_td": 0.1,
-  "rush_yards": 4.2
+  "rec_yards": 28.04,
+  "rush_td": 0.11,
+  "rush_yards": 4.25
  },
  {
   "name": "Jalen McMillan",
@@ -9601,11 +9274,11 @@
   "season": "2026",
   "games": 1,
   "fumbles": 0.01,
-  "fumbles_lost": 0.01,
-  "receptions": 1.28,
+  "fumbles_lost": 0.0,
+  "receptions": 0.99,
   "rush_2pt": 0.01,
-  "rec_td": 0.12,
-  "rec_yards": 15.86
+  "rec_td": 0.1,
+  "rec_yards": 12.34
  },
  {
   "name": "Troy Franklin",
@@ -9619,9 +9292,9 @@
   "receptions": 0.37,
   "rush_2pt": 0.0,
   "rec_td": 0.02,
-  "rec_yards": 4.59,
+  "rec_yards": 4.52,
   "rush_td": 0.0,
-  "rush_yards": 0.43
+  "rush_yards": 0.44
  },
  {
   "name": "Malik Nabers",
@@ -9651,21 +9324,6 @@
   "assisted_tackle": 1.36,
   "tackle_for_loss": 0.49,
   "solo_tackle": 1.09
- },
- {
-  "name": "Quinyon Mitchell",
-  "position": "DB",
-  "team": "PHI",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "forced_fumble": 0.05,
-  "fumble_recovered": 0.05,
-  "interception": 0.09,
-  "pass_defended": 0.59,
-  "assisted_tackle": 0.68,
-  "tackle_for_loss": 0.18,
-  "solo_tackle": 2.48
  },
  {
   "name": "Marist Liufau",
@@ -9736,12 +9394,12 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.28,
+  "receptions": 3.19,
   "rush_2pt": 0.02,
-  "rec_td": 0.29,
-  "rec_yards": 37.51,
+  "rec_td": 0.28,
+  "rec_yards": 36.48,
   "rush_td": 0.0,
-  "rush_yards": 0.23
+  "rush_yards": 0.24
  },
  {
   "name": "Jeshaun Jones",
@@ -9829,10 +9487,10 @@
   "games": 1,
   "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 2.23,
+  "receptions": 2.17,
   "rush_2pt": 0.01,
   "rec_td": 0.1,
-  "rec_yards": 20.0
+  "rec_yards": 19.44
  },
  {
   "name": "Tez Johnson",
@@ -9846,7 +9504,7 @@
   "receptions": 0.94,
   "rush_2pt": 0.0,
   "rec_td": 0.06,
-  "rec_yards": 15.87,
+  "rec_yards": 15.88,
   "rush_td": 0.0,
   "rush_yards": 0.32
  },
@@ -9859,9 +9517,9 @@
   "games": 1,
   "receptions": 0.23,
   "rec_td": 0.01,
-  "rec_yards": 1.71,
+  "rec_yards": 1.7,
   "rush_td": 0.02,
-  "rush_yards": 13.54
+  "rush_yards": 13.64
  },
  {
   "name": "Tory Horton",
@@ -9872,10 +9530,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.9,
+  "receptions": 0.89,
   "rush_2pt": 0.01,
   "rec_td": 0.08,
-  "rec_yards": 10.51,
+  "rec_yards": 10.39,
   "rush_td": 0.0,
   "rush_yards": 0.3
  },
@@ -9906,8 +9564,8 @@
   "fumbles_lost": 0.01,
   "receptions": 3.48,
   "rush_2pt": 0.01,
-  "rec_td": 0.19,
-  "rec_yards": 38.04,
+  "rec_td": 0.2,
+  "rec_yards": 38.07,
   "rush_td": 0.01,
   "rush_yards": 0.97
  },
@@ -9937,12 +9595,12 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.12,
+  "receptions": 0.11,
   "rush_2pt": 0.0,
   "rec_td": 0.0,
-  "rec_yards": 0.68,
+  "rec_yards": 0.66,
   "rush_td": 0.01,
-  "rush_yards": 1.19
+  "rush_yards": 1.24
  },
  {
   "name": "Donovan Ezeiruaku",
@@ -10044,18 +9702,6 @@
   "assisted_tackle": 0.34,
   "tackle_for_loss": 0.15,
   "solo_tackle": 0.44
- },
- {
-  "name": "Korie Black",
-  "position": "DB",
-  "team": "NYG",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "interception": 0.06,
-  "pass_defended": 0.06,
-  "assisted_tackle": 0.23,
-  "solo_tackle": 0.35
  },
  {
   "name": "Micah Robinson",
@@ -10166,7 +9812,7 @@
   "games": 1,
   "receptions": 0.1,
   "rec_td": 0.01,
-  "rec_yards": 1.09
+  "rec_yards": 1.08
  },
  {
   "name": "Carson Beck",
@@ -10197,7 +9843,7 @@
   "receptions": 1.42,
   "rush_2pt": 0.01,
   "rec_td": 0.14,
-  "rec_yards": 16.4
+  "rec_yards": 16.43
  },
  {
   "name": "Jeremiyah Love",
@@ -10254,12 +9900,12 @@
   "games": 1,
   "fumbles": 0.14,
   "fumbles_lost": 0.06,
-  "receptions": 1.8,
+  "receptions": 1.78,
   "rush_2pt": 0.05,
   "rec_td": 0.04,
-  "rec_yards": 12.36,
-  "rush_td": 0.7,
-  "rush_yards": 53.87
+  "rec_yards": 12.17,
+  "rush_td": 0.71,
+  "rush_yards": 54.89
  },
  {
   "name": "Denzel Boston",
@@ -10288,7 +9934,7 @@
   "fumble_recovered": 0.05,
   "pass_defended": 0.05,
   "sack": 0.16,
-  "assisted_tackle": 1.26,
+  "assisted_tackle": 1.25,
   "tackle_for_loss": 0.11,
   "solo_tackle": 1.53
  },
@@ -10301,10 +9947,24 @@
   "games": 1,
   "fumbles": 0.0,
   "fumbles_lost": 0.0,
-  "receptions": 0.07,
+  "receptions": 0.06,
   "rush_2pt": 0.0,
   "rec_td": 0.0,
-  "rec_yards": 0.64
+  "rec_yards": 0.61
+ },
+ {
+  "name": "Michael Trigg",
+  "position": "TE",
+  "team": "DAL",
+  "source": "sleeper_rotowire_ros",
+  "season": "2026",
+  "games": 1,
+  "fumbles": 0.01,
+  "fumbles_lost": 0.0,
+  "receptions": 0.97,
+  "rush_2pt": 0.0,
+  "rec_td": 0.08,
+  "rec_yards": 9.79
  },
  {
   "name": "Will Kacmarek",
@@ -10318,7 +9978,7 @@
   "receptions": 0.48,
   "rush_2pt": 0.0,
   "rec_td": 0.02,
-  "rec_yards": 4.06
+  "rec_yards": 4.13
  },
  {
   "name": "Trey Moore",
@@ -10342,7 +10002,7 @@
   "pass_defended": 0.06,
   "sack": 0.06,
   "sack_yards": 0.32,
-  "assisted_tackle": 1.09,
+  "assisted_tackle": 1.08,
   "tackle_for_loss": 0.19,
   "solo_tackle": 1.15
  },
@@ -10432,10 +10092,10 @@
   "games": 1,
   "fumbles": 0.0,
   "fumbles_lost": 0.0,
-  "receptions": 0.26,
+  "receptions": 0.25,
   "rush_2pt": 0.0,
   "rec_td": 0.01,
-  "rec_yards": 3.82
+  "rec_yards": 3.71
  },
  {
   "name": "Jordan van den Berg",
@@ -10494,7 +10154,7 @@
   "season": "2026",
   "games": 1,
   "assisted_tackle": 0.56,
-  "solo_tackle": 0.45
+  "solo_tackle": 0.44
  },
  {
   "name": "Kevin Jobity Jr.",
@@ -10519,7 +10179,7 @@
   "forced_fumble": 0.05,
   "assisted_tackle": 1.02,
   "tackle_for_loss": 0.05,
-  "solo_tackle": 0.86
+  "solo_tackle": 0.87
  },
  {
   "name": "Skyler Thomas",
@@ -10541,12 +10201,12 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 4.05,
-  "rush_2pt": 0.01,
-  "rec_td": 0.26,
-  "rec_yards": 50.37,
+  "receptions": 4.37,
+  "rush_2pt": 0.02,
+  "rec_td": 0.27,
+  "rec_yards": 54.33,
   "rush_td": 0.01,
-  "rush_yards": 1.65
+  "rush_yards": 1.63
  },
  {
   "name": "Dante Fowler Jr.",
@@ -10580,12 +10240,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.02,
+  "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 2.4,
-  "rush_2pt": 0.01,
-  "rec_td": 0.26,
-  "rec_yards": 34.98,
+  "receptions": 2.61,
+  "rush_2pt": 0.02,
+  "rec_td": 0.28,
+  "rec_yards": 38.04,
   "rush_td": 0.0,
   "rush_yards": 0.16
  },
@@ -10606,10 +10266,10 @@
   "games": 1,
   "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 1.64,
+  "receptions": 2.26,
   "rush_2pt": 0.0,
   "rec_td": 0.01,
-  "rec_yards": 16.75,
+  "rec_yards": 23.04,
   "rush_td": 0.0,
   "rush_yards": 0.45
  },
@@ -10638,9 +10298,9 @@
   "fumble_recovered": 0.05,
   "interception": 0.1,
   "pass_defended": 0.2,
-  "assisted_tackle": 2.24,
+  "assisted_tackle": 2.25,
   "tackle_for_loss": 0.1,
-  "solo_tackle": 2.59
+  "solo_tackle": 2.6
  },
  {
   "name": "Folorunso Fatukasi",
@@ -10707,14 +10367,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.0,
+  "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.05,
+  "receptions": 0.49,
   "rush_2pt": 0.0,
-  "rec_td": 0.01,
-  "rec_yards": 0.75,
+  "rec_td": 0.06,
+  "rec_yards": 7.4,
   "rush_td": 0.0,
-  "rush_yards": 0.64
+  "rush_yards": 0.63
  },
  {
   "name": "Rock Ya-Sin",
@@ -10738,11 +10398,11 @@
   "games": 1,
   "fumble_recovered": 0.05,
   "pass_defended": 0.16,
-  "sack": 0.36,
-  "sack_yards": 0.66,
-  "assisted_tackle": 3.29,
+  "sack": 0.35,
+  "sack_yards": 0.65,
+  "assisted_tackle": 3.27,
   "tackle_for_loss": 0.55,
-  "solo_tackle": 3.83
+  "solo_tackle": 3.82
  },
  {
   "name": "Andrew Beck",
@@ -10789,8 +10449,8 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "assisted_tackle": 0.5,
-  "tackle_for_loss": 0.05,
+  "assisted_tackle": 0.49,
+  "tackle_for_loss": 0.04,
   "solo_tackle": 0.63
  },
  {
@@ -10805,7 +10465,7 @@
   "receptions": 1.4,
   "rush_2pt": 0.0,
   "rec_td": 0.07,
-  "rec_yards": 15.61
+  "rec_yards": 15.64
  },
  {
   "name": "Neville Gallimore",
@@ -10883,14 +10543,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "forced_fumble": 0.04,
-  "fumble_recovered": 0.04,
-  "pass_defended": 0.13,
+  "forced_fumble": 0.05,
+  "fumble_recovered": 0.05,
+  "pass_defended": 0.14,
   "sack": 0.09,
   "sack_yards": 0.63,
-  "assisted_tackle": 3.9,
+  "assisted_tackle": 3.92,
   "tackle_for_loss": 0.36,
-  "solo_tackle": 3.27
+  "solo_tackle": 3.29
  },
  {
   "name": "Charlie Woerner",
@@ -10915,12 +10575,12 @@
   "games": 1,
   "fumbles": 0.16,
   "fumbles_lost": 0.07,
-  "receptions": 3.03,
+  "receptions": 3.01,
   "rush_2pt": 0.04,
   "rec_td": 0.13,
-  "rec_yards": 18.27,
-  "rush_td": 0.36,
-  "rush_yards": 69.49
+  "rec_yards": 18.15,
+  "rush_td": 0.37,
+  "rush_yards": 70.02
  },
  {
   "name": "Greg Rousseau",
@@ -10933,9 +10593,9 @@
   "fumble_recovered": 0.06,
   "sack": 0.89,
   "sack_yards": 2.36,
-  "assisted_tackle": 1.09,
+  "assisted_tackle": 1.08,
   "tackle_for_loss": 0.96,
-  "solo_tackle": 1.79
+  "solo_tackle": 1.78
  },
  {
   "name": "Greg Newsome II",
@@ -11029,10 +10689,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.82,
+  "receptions": 0.8,
   "rush_2pt": 0.0,
   "rec_td": 0.04,
-  "rec_yards": 8.74,
+  "rec_yards": 8.49,
   "rush_td": 0.0,
   "rush_yards": 0.02
  },
@@ -11080,7 +10740,7 @@
   "receptions": 0.21,
   "rush_2pt": 0.0,
   "rec_td": 0.01,
-  "rec_yards": 1.59
+  "rec_yards": 1.57
  },
  {
   "name": "Jalen Nailor",
@@ -11089,12 +10749,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.01,
-  "fumbles_lost": 0.0,
-  "receptions": 0.95,
+  "fumbles": 0.02,
+  "fumbles_lost": 0.01,
+  "receptions": 1.49,
   "rush_2pt": 0.01,
-  "rec_td": 0.15,
-  "rec_yards": 14.55,
+  "rec_td": 0.22,
+  "rec_yards": 22.86,
   "rush_td": 0.01,
   "rush_yards": 1.01
  },
@@ -11123,10 +10783,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.81,
+  "receptions": 0.99,
   "rush_2pt": 0.0,
-  "rec_td": 0.04,
-  "rec_yards": 6.33
+  "rec_td": 0.05,
+  "rec_yards": 7.73
  },
  {
   "name": "Tay Martin",
@@ -11165,9 +10825,9 @@
   "pass_defended": 0.39,
   "sack": 0.06,
   "sack_yards": 0.33,
-  "assisted_tackle": 2.4,
+  "assisted_tackle": 2.39,
   "tackle_for_loss": 0.06,
-  "solo_tackle": 3.46
+  "solo_tackle": 3.44
  },
  {
   "name": "Cam Taylor-Britt",
@@ -11229,13 +10889,13 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "forced_fumble": 0.05,
-  "fumble_recovered": 0.05,
+  "forced_fumble": 0.04,
+  "fumble_recovered": 0.04,
   "interception": 0.09,
-  "pass_defended": 0.59,
-  "assisted_tackle": 0.68,
+  "pass_defended": 0.58,
+  "assisted_tackle": 0.67,
   "tackle_for_loss": 0.09,
-  "solo_tackle": 2.03
+  "solo_tackle": 2.02
  },
  {
   "name": "Tycen Anderson",
@@ -11255,11 +10915,11 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "sack": 0.25,
+  "sack": 0.26,
   "sack_yards": 0.05,
   "assisted_tackle": 1.07,
   "tackle_for_loss": 0.41,
-  "solo_tackle": 1.27
+  "solo_tackle": 1.28
  },
  {
   "name": "Dane Belton",
@@ -11271,12 +10931,12 @@
   "forced_fumble": 0.1,
   "fumble_recovered": 0.05,
   "interception": 0.05,
-  "pass_defended": 0.25,
+  "pass_defended": 0.26,
   "sack": 0.1,
-  "sack_yards": 0.3,
-  "assisted_tackle": 2.95,
+  "sack_yards": 0.31,
+  "assisted_tackle": 2.96,
   "tackle_for_loss": 0.2,
-  "solo_tackle": 3.15
+  "solo_tackle": 3.17
  },
  {
   "name": "Markquese Bell",
@@ -11355,9 +11015,9 @@
   "pass_defended": 0.33,
   "sack": 0.11,
   "sack_yards": 0.61,
-  "assisted_tackle": 2.84,
+  "assisted_tackle": 2.83,
   "tackle_for_loss": 0.39,
-  "solo_tackle": 3.57
+  "solo_tackle": 3.55
  },
  {
   "name": "Brenden Schooler",
@@ -11377,14 +11037,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.01,
-  "fumbles_lost": 0.01,
-  "receptions": 0.59,
-  "rush_2pt": 0.0,
-  "rec_td": 0.07,
-  "rec_yards": 8.18,
-  "rush_td": 0.03,
-  "rush_yards": 3.8
+  "fumbles": 0.04,
+  "fumbles_lost": 0.02,
+  "receptions": 1.67,
+  "rush_2pt": 0.02,
+  "rec_td": 0.2,
+  "rec_yards": 23.48,
+  "rush_td": 0.04,
+  "rush_yards": 4.97
  },
  {
   "name": "Evan Hull",
@@ -11406,15 +11066,15 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.4,
-  "fumbles_lost": 0.18,
-  "pass_2pt": 0.11,
-  "pass_int": 0.56,
-  "pass_td": 1.27,
-  "pass_yards": 214.86,
+  "fumbles": 0.39,
+  "fumbles_lost": 0.17,
+  "pass_2pt": 0.1,
+  "pass_int": 0.55,
+  "pass_td": 1.28,
+  "pass_yards": 208.85,
   "rush_2pt": 0.01,
   "rush_td": 0.11,
-  "rush_yards": 12.92
+  "rush_yards": 13.43
  },
  {
   "name": "Darnell Washington",
@@ -11428,7 +11088,7 @@
   "receptions": 1.54,
   "rush_2pt": 0.01,
   "rec_td": 0.15,
-  "rec_yards": 18.6
+  "rec_yards": 18.63
  },
  {
   "name": "Jaxon Smith-Njigba",
@@ -11439,12 +11099,12 @@
   "games": 1,
   "fumbles": 0.08,
   "fumbles_lost": 0.03,
-  "receptions": 7.38,
+  "receptions": 7.3,
   "rush_2pt": 0.06,
-  "rec_td": 0.85,
-  "rec_yards": 121.63,
+  "rec_td": 0.84,
+  "rec_yards": 120.22,
   "rush_td": 0.02,
-  "rush_yards": 2.74
+  "rush_yards": 2.77
  },
  {
   "name": "DeMario Douglas",
@@ -11455,10 +11115,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 2.57,
+  "receptions": 2.55,
   "rush_2pt": 0.01,
   "rec_td": 0.2,
-  "rec_yards": 35.14,
+  "rec_yards": 34.9,
   "rush_td": 0.0,
   "rush_yards": 0.83
  },
@@ -11474,7 +11134,7 @@
   "receptions": 0.16,
   "rush_2pt": 0.0,
   "rec_td": 0.01,
-  "rec_yards": 1.55
+  "rec_yards": 1.54
  },
  {
   "name": "Elijah Higgins",
@@ -11499,10 +11159,10 @@
   "games": 1,
   "fumbles": 0.0,
   "fumbles_lost": 0.0,
-  "receptions": 0.44,
+  "receptions": 0.43,
   "rush_2pt": 0.0,
   "rec_td": 0.02,
-  "rec_yards": 4.7
+  "rec_yards": 4.57
  },
  {
   "name": "Devon Witherspoon",
@@ -11528,7 +11188,7 @@
   "season": "2026",
   "games": 1,
   "fumble_recovered": 0.06,
-  "sack": 0.4,
+  "sack": 0.39,
   "assisted_tackle": 0.91,
   "tackle_for_loss": 0.49,
   "solo_tackle": 0.91
@@ -11569,8 +11229,8 @@
   "fumble_recovered": 0.06,
   "pass_defended": 0.17,
   "sack": 0.11,
-  "sack_yards": 2.56,
-  "assisted_tackle": 1.51,
+  "sack_yards": 2.55,
+  "assisted_tackle": 1.5,
   "tackle_for_loss": 0.17,
   "solo_tackle": 1.0
  },
@@ -11586,9 +11246,9 @@
   "interception": 0.19,
   "pass_defended": 0.06,
   "sack": 0.1,
-  "assisted_tackle": 3.83,
+  "assisted_tackle": 3.82,
   "tackle_for_loss": 0.51,
-  "solo_tackle": 2.88
+  "solo_tackle": 2.87
  },
  {
   "name": "Jammie Robinson",
@@ -11627,9 +11287,9 @@
   "forced_fumble": 0.05,
   "fumble_recovered": 0.05,
   "sack": 0.14,
-  "assisted_tackle": 1.75,
+  "assisted_tackle": 1.74,
   "tackle_for_loss": 0.27,
-  "solo_tackle": 1.81
+  "solo_tackle": 1.8
  },
  {
   "name": "Xavier Smith",
@@ -11640,10 +11300,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.01,
-  "receptions": 1.13,
+  "receptions": 1.14,
   "rush_2pt": 0.01,
   "rec_td": 0.1,
-  "rec_yards": 13.26
+  "rec_yards": 13.28
  },
  {
   "name": "Blake Whiteheart",
@@ -11691,12 +11351,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.01,
-  "fumbles_lost": 0.0,
-  "receptions": 0.58,
-  "rush_2pt": 0.0,
-  "rec_td": 0.08,
-  "rec_yards": 10.31
+  "fumbles": 0.02,
+  "fumbles_lost": 0.01,
+  "receptions": 1.74,
+  "rush_2pt": 0.01,
+  "rec_td": 0.24,
+  "rec_yards": 30.59
  },
  {
   "name": "Christian Izien",
@@ -11743,25 +11403,9 @@
   "receptions": 0.11,
   "rush_2pt": 0.0,
   "rec_td": 0.01,
-  "rec_yards": 1.18,
+  "rec_yards": 1.17,
   "rush_td": 0.05,
-  "rush_yards": 10.75
- },
- {
-  "name": "Will Shipley",
-  "position": "RB",
-  "team": "PHI",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumbles": 0.01,
-  "fumbles_lost": 0.0,
-  "receptions": 0.17,
-  "rush_2pt": 0.0,
-  "rec_td": 0.01,
-  "rec_yards": 0.91,
-  "rush_td": 0.02,
-  "rush_yards": 3.8
+  "rush_yards": 10.6
  },
  {
   "name": "Brevyn Spann-Ford",
@@ -11770,12 +11414,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.03,
+  "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 3.43,
+  "receptions": 3.55,
   "rush_2pt": 0.01,
-  "rec_td": 0.22,
-  "rec_yards": 34.9
+  "rec_td": 0.24,
+  "rec_yards": 36.66
  },
  {
   "name": "Theo Johnson",
@@ -11802,7 +11446,7 @@
   "fumbles_lost": 0.02,
   "receptions": 5.71,
   "rush_2pt": 0.03,
-  "rec_td": 0.76,
+  "rec_td": 0.72,
   "rec_yards": 83.37,
   "rush_td": 0.01,
   "rush_yards": 0.96
@@ -11850,8 +11494,8 @@
   "fumble_recovered": 0.05,
   "pass_defended": 0.05,
   "sack": 0.21,
-  "sack_yards": 1.73,
-  "assisted_tackle": 0.79,
+  "sack_yards": 1.72,
+  "assisted_tackle": 0.78,
   "tackle_for_loss": 0.42,
   "solo_tackle": 1.15
  },
@@ -11867,9 +11511,9 @@
   "pass_defended": 0.54,
   "sack": 0.06,
   "sack_yards": 0.24,
-  "assisted_tackle": 2.41,
+  "assisted_tackle": 2.4,
   "tackle_for_loss": 0.24,
-  "solo_tackle": 3.01
+  "solo_tackle": 3.0
  },
  {
   "name": "Tykee Smith",
@@ -11883,10 +11527,10 @@
   "interception": 0.16,
   "pass_defended": 0.62,
   "sack": 0.05,
-  "sack_yards": 0.41,
-  "assisted_tackle": 1.81,
-  "tackle_for_loss": 0.41,
-  "solo_tackle": 2.85
+  "sack_yards": 0.42,
+  "assisted_tackle": 1.82,
+  "tackle_for_loss": 0.42,
+  "solo_tackle": 2.86
  },
  {
   "name": "Trevin Wallace",
@@ -11895,11 +11539,11 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "pass_defended": 0.25,
+  "pass_defended": 0.26,
   "sack_yards": 0.66,
-  "assisted_tackle": 0.25,
+  "assisted_tackle": 0.26,
   "tackle_for_loss": 0.05,
-  "solo_tackle": 0.25
+  "solo_tackle": 0.26
  },
  {
   "name": "Tyrice Knight",
@@ -11949,14 +11593,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.03,
+  "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 2.98,
+  "receptions": 3.59,
   "rush_2pt": 0.02,
-  "rec_td": 0.26,
-  "rec_yards": 36.87,
+  "rec_td": 0.32,
+  "rec_yards": 44.95,
   "rush_td": 0.0,
-  "rush_yards": 0.24
+  "rush_yards": 0.51
  },
  {
   "name": "Jack Westover",
@@ -11978,10 +11622,10 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "sack": 0.05,
-  "sack_yards": 0.05,
+  "sack": 0.04,
+  "sack_yards": 0.04,
   "assisted_tackle": 0.09,
-  "tackle_for_loss": 0.05,
+  "tackle_for_loss": 0.04,
   "solo_tackle": 0.18
  },
  {
@@ -12023,9 +11667,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 0.05,
-  "rec_td": 0.0,
-  "rec_yards": 0.48
+  "receptions": 0.71,
+  "rec_td": 0.05,
+  "rec_yards": 7.21
  },
  {
   "name": "Raheim Sanders",
@@ -12066,14 +11710,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.17,
+  "fumbles": 0.19,
   "fumbles_lost": 0.08,
   "receptions": 3.65,
   "rush_2pt": 0.02,
-  "rec_td": 0.35,
+  "rec_td": 0.33,
   "rec_yards": 37.55,
-  "rush_td": 0.18,
-  "rush_yards": 49.94
+  "rush_td": 0.2,
+  "rush_yards": 58.29
  },
  {
   "name": "Darius Alexander",
@@ -12135,24 +11779,9 @@
   "games": 1,
   "interception": 0.1,
   "pass_defended": 1.02,
-  "assisted_tackle": 1.52,
+  "assisted_tackle": 1.53,
   "tackle_for_loss": 0.2,
-  "solo_tackle": 2.03
- },
- {
-  "name": "Mykel Williams",
-  "position": "DL",
-  "team": "SF",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "forced_fumble": 0.06,
-  "fumble_recovered": 0.06,
-  "sack": 0.21,
-  "sack_yards": 1.28,
-  "assisted_tackle": 0.79,
-  "tackle_for_loss": 0.24,
-  "solo_tackle": 0.73
+  "solo_tackle": 2.04
  },
  {
   "name": "T.J. Sanders",
@@ -12191,8 +11820,8 @@
   "season": "2026",
   "games": 1,
   "pass_defended": 0.05,
-  "assisted_tackle": 0.25,
-  "solo_tackle": 0.25
+  "assisted_tackle": 0.26,
+  "solo_tackle": 0.26
  },
  {
   "name": "Cody Simon",
@@ -12231,12 +11860,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.0,
-  "fumbles_lost": 0.0,
-  "receptions": 0.32,
-  "rush_2pt": 0.0,
-  "rec_td": 0.03,
-  "rec_yards": 3.79
+  "fumbles": 0.01,
+  "fumbles_lost": 0.01,
+  "receptions": 1.34,
+  "rush_2pt": 0.01,
+  "rec_td": 0.12,
+  "rec_yards": 15.45
  },
  {
   "name": "Jason Marshall Jr.",
@@ -12247,9 +11876,9 @@
   "games": 1,
   "interception": 0.1,
   "pass_defended": 0.33,
-  "assisted_tackle": 0.95,
+  "assisted_tackle": 0.96,
   "tackle_for_loss": 0.19,
-  "solo_tackle": 1.19
+  "solo_tackle": 1.2
  },
  {
   "name": "Tyrion Ingram-Dawkins",
@@ -12260,7 +11889,7 @@
   "games": 1,
   "sack": 0.11,
   "sack_yards": 0.05,
-  "assisted_tackle": 1.1,
+  "assisted_tackle": 1.09,
   "tackle_for_loss": 0.16,
   "solo_tackle": 0.44
  },
@@ -12272,8 +11901,8 @@
   "season": "2026",
   "games": 1,
   "pass_defended": 0.06,
-  "assisted_tackle": 0.26,
-  "solo_tackle": 0.26
+  "assisted_tackle": 0.25,
+  "solo_tackle": 0.25
  },
  {
   "name": "Andy Borregales",
@@ -12319,9 +11948,9 @@
   "games": 1,
   "receptions": 1.47,
   "rec_td": 0.06,
-  "rec_yards": 11.59,
+  "rec_yards": 11.6,
   "rush_td": 0.11,
-  "rush_yards": 16.55
+  "rush_yards": 16.58
  },
  {
   "name": "Anthony Tyus III",
@@ -12332,9 +11961,9 @@
   "games": 1,
   "receptions": 0.05,
   "rec_td": 0.0,
-  "rec_yards": 0.34,
+  "rec_yards": 0.33,
   "rush_td": 0.0,
-  "rush_yards": 0.53
+  "rush_yards": 0.55
  },
  {
   "name": "Bam Martin-Scott",
@@ -12365,12 +11994,12 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.47,
+  "receptions": 0.46,
   "rush_2pt": 0.0,
   "rec_td": 0.03,
-  "rec_yards": 3.41,
+  "rec_yards": 3.39,
   "rush_td": 0.01,
-  "rush_yards": 2.5
+  "rush_yards": 2.52
  },
  {
   "name": "Ben Yurosek",
@@ -12405,7 +12034,7 @@
   "games": 1,
   "pass_defended": 0.05,
   "assisted_tackle": 0.21,
-  "solo_tackle": 0.41
+  "solo_tackle": 0.42
  },
  {
   "name": "Malachi Fields",
@@ -12424,22 +12053,6 @@
   "rush_yards": 0.17
  },
  {
-  "name": "Mike Washington Jr.",
-  "position": "RB",
-  "team": "LV",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumbles": 0.07,
-  "fumbles_lost": 0.03,
-  "receptions": 0.61,
-  "rush_2pt": 0.01,
-  "rec_td": 0.06,
-  "rec_yards": 5.6,
-  "rush_td": 0.13,
-  "rush_yards": 28.23
- },
- {
   "name": "Oscar Delp",
   "position": "TE",
   "team": "NO",
@@ -12448,10 +12061,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.64,
+  "receptions": 0.62,
   "rush_2pt": 0.0,
   "rec_td": 0.03,
-  "rec_yards": 5.19
+  "rec_yards": 5.04
  },
  {
   "name": "Kenyon Sadiq",
@@ -12465,7 +12078,7 @@
   "receptions": 2.22,
   "rush_2pt": 0.01,
   "rec_td": 0.1,
-  "rec_yards": 22.07,
+  "rec_yards": 22.14,
   "rush_td": 0.01,
   "rush_yards": 0.39
  },
@@ -12479,8 +12092,8 @@
   "forced_fumble": 0.05,
   "pass_defended": 0.16,
   "sack": 0.21,
-  "sack_yards": 1.97,
-  "assisted_tackle": 0.67,
+  "sack_yards": 1.98,
+  "assisted_tackle": 0.68,
   "tackle_for_loss": 0.21,
   "solo_tackle": 0.62
  },
@@ -12491,13 +12104,13 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "forced_fumble": 0.3,
+  "forced_fumble": 0.31,
   "fumble_recovered": 0.05,
   "sack": 0.56,
-  "sack_yards": 2.34,
-  "assisted_tackle": 1.52,
-  "tackle_for_loss": 0.76,
-  "solo_tackle": 2.29
+  "sack_yards": 2.35,
+  "assisted_tackle": 1.53,
+  "tackle_for_loss": 0.77,
+  "solo_tackle": 2.3
  },
  {
   "name": "Jermod McCoy",
@@ -12553,7 +12166,7 @@
   "season": "2026",
   "games": 1,
   "interception": 0.05,
-  "pass_defended": 0.25,
+  "pass_defended": 0.26,
   "assisted_tackle": 0.41,
   "solo_tackle": 0.2
  },
@@ -12574,10 +12187,10 @@
   "games": 1,
   "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 1.85,
+  "receptions": 1.84,
   "rush_2pt": 0.01,
   "rec_td": 0.19,
-  "rec_yards": 26.21
+  "rec_yards": 26.03
  },
  {
   "name": "Davison Igbinosun",
@@ -12588,9 +12201,9 @@
   "games": 1,
   "interception": 0.13,
   "pass_defended": 0.19,
-  "assisted_tackle": 1.6,
+  "assisted_tackle": 1.59,
   "tackle_for_loss": 0.13,
-  "solo_tackle": 1.92
+  "solo_tackle": 1.91
  },
  {
   "name": "TJ Parker",
@@ -12600,7 +12213,7 @@
   "season": "2026",
   "games": 1,
   "forced_fumble": 0.13,
-  "sack": 0.42,
+  "sack": 0.41,
   "assisted_tackle": 1.85,
   "tackle_for_loss": 0.51,
   "solo_tackle": 1.02
@@ -12701,22 +12314,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "pass_defended": 0.05,
+  "pass_defended": 0.04,
   "assisted_tackle": 0.18,
-  "solo_tackle": 0.23
- },
- {
-  "name": "Deven Eastern",
-  "position": "DL",
-  "team": "SEA",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "sack": 0.06,
-  "sack_yards": 0.06,
-  "assisted_tackle": 0.12,
-  "tackle_for_loss": 0.06,
-  "solo_tackle": 0.12
+  "solo_tackle": 0.22
  },
  {
   "name": "Toriano Pride Jr.",
@@ -12764,11 +12364,11 @@
   "fumbles_lost": 0.15,
   "pass_2pt": 0.07,
   "pass_int": 0.47,
-  "pass_td": 1.12,
-  "pass_yards": 214.89,
+  "pass_td": 1.15,
+  "pass_yards": 215.59,
   "rush_2pt": 0.0,
   "rush_td": 0.07,
-  "rush_yards": 9.41
+  "rush_yards": 9.45
  },
  {
   "name": "Channing Canada",
@@ -12838,7 +12438,7 @@
   "games": 1,
   "pass_defended": 0.05,
   "assisted_tackle": 0.21,
-  "solo_tackle": 0.41
+  "solo_tackle": 0.42
  },
  {
   "name": "Cooper Kupp",
@@ -12849,10 +12449,10 @@
   "games": 1,
   "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 2.33,
+  "receptions": 2.3,
   "rush_2pt": 0.02,
-  "rec_td": 0.25,
-  "rec_yards": 28.03,
+  "rec_td": 0.24,
+  "rec_yards": 27.71,
   "rush_td": 0.0,
   "rush_yards": 0.37
  },
@@ -12882,10 +12482,10 @@
   "interception": 0.26,
   "pass_defended": 0.26,
   "sack": 0.13,
-  "sack_yards": 0.67,
-  "assisted_tackle": 2.33,
+  "sack_yards": 0.68,
+  "assisted_tackle": 2.34,
   "tackle_for_loss": 0.26,
-  "solo_tackle": 1.81
+  "solo_tackle": 1.82
  },
  {
   "name": "Eric Saubert",
@@ -12896,10 +12496,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.62,
+  "receptions": 0.61,
   "rush_2pt": 0.0,
   "rec_td": 0.05,
-  "rec_yards": 5.28
+  "rec_yards": 5.22
  },
  {
   "name": "Chuck Clark",
@@ -12969,11 +12569,11 @@
   "fumbles_lost": 0.19,
   "pass_2pt": 0.1,
   "pass_int": 0.83,
-  "pass_td": 1.77,
-  "pass_yards": 263.11,
+  "pass_td": 1.79,
+  "pass_yards": 260.37,
   "rush_2pt": 0.06,
   "rush_td": 0.86,
-  "rush_yards": 36.7
+  "rush_yards": 36.18
  },
  {
   "name": "Dallas Goedert",
@@ -12984,10 +12584,10 @@
   "games": 1,
   "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 2.9,
+  "receptions": 2.94,
   "rush_2pt": 0.01,
   "rec_td": 0.12,
-  "rec_yards": 26.18
+  "rec_yards": 25.96
  },
  {
   "name": "Cedrick Wilson Jr.",
@@ -12996,9 +12596,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 0.48,
+  "receptions": 0.39,
   "rec_td": 0.02,
-  "rec_yards": 6.78
+  "rec_yards": 5.42
  },
  {
   "name": "Tyler Davis",
@@ -13011,9 +12611,9 @@
   "pass_defended": 0.11,
   "sack": 0.11,
   "sack_yards": 0.39,
-  "assisted_tackle": 1.06,
+  "assisted_tackle": 1.05,
   "tackle_for_loss": 0.11,
-  "solo_tackle": 0.95
+  "solo_tackle": 0.94
  },
  {
   "name": "Jacob Martin",
@@ -13037,11 +12637,11 @@
   "games": 1,
   "forced_fumble": 0.13,
   "pass_defended": 0.06,
-  "sack": 0.26,
-  "sack_yards": 1.73,
+  "sack": 0.25,
+  "sack_yards": 1.72,
   "assisted_tackle": 0.96,
   "tackle_for_loss": 0.38,
-  "solo_tackle": 1.28
+  "solo_tackle": 1.27
  },
  {
   "name": "Bobby Okereke",
@@ -13067,14 +12667,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.18,
+  "fumbles": 0.19,
   "fumbles_lost": 0.08,
-  "receptions": 3.27,
+  "receptions": 3.11,
   "rush_2pt": 0.04,
   "rec_td": 0.11,
-  "rec_yards": 15.51,
-  "rush_td": 0.49,
-  "rush_yards": 67.43
+  "rec_yards": 14.73,
+  "rush_td": 0.51,
+  "rush_yards": 72.03
  },
  {
   "name": "Ty Johnson",
@@ -13083,14 +12683,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.04,
+  "fumbles": 0.05,
   "fumbles_lost": 0.02,
-  "receptions": 1.95,
+  "receptions": 1.96,
   "rush_2pt": 0.0,
   "rec_td": 0.09,
-  "rec_yards": 19.08,
+  "rec_yards": 18.88,
   "rush_td": 0.03,
-  "rush_yards": 8.83
+  "rush_yards": 9.86
  },
  {
   "name": "Matt Gay",
@@ -13226,11 +12826,11 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 1.31,
-  "rec_td": 0.04,
-  "rec_yards": 7.32,
+  "receptions": 1.76,
+  "rec_td": 0.05,
+  "rec_yards": 9.68,
   "rush_td": 0.13,
-  "rush_yards": 30.94
+  "rush_yards": 29.85
  },
  {
   "name": "Jaylon Johnson",
@@ -13270,10 +12870,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 1.2,
+  "receptions": 1.18,
   "rush_2pt": 0.0,
   "rec_td": 0.06,
-  "rec_yards": 12.78
+  "rec_yards": 12.58
  },
  {
   "name": "Quez Watkins",
@@ -13295,10 +12895,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.03,
+  "receptions": 2.95,
   "rush_2pt": 0.02,
-  "rec_td": 0.29,
-  "rec_yards": 31.8
+  "rec_td": 0.28,
+  "rec_yards": 30.93
  },
  {
   "name": "Willie Gay Jr.",
@@ -13307,9 +12907,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "assisted_tackle": 1.19,
+  "assisted_tackle": 1.2,
   "tackle_for_loss": 0.14,
-  "solo_tackle": 1.19
+  "solo_tackle": 1.2
  },
  {
   "name": "Terrell Burgess",
@@ -13356,9 +12956,9 @@
   "fumble_recovered": 0.05,
   "interception": 0.11,
   "pass_defended": 0.27,
-  "assisted_tackle": 1.1,
+  "assisted_tackle": 1.09,
   "tackle_for_loss": 0.11,
-  "solo_tackle": 1.37
+  "solo_tackle": 1.36
  },
  {
   "name": "Khalil Dorsey",
@@ -13421,10 +13021,10 @@
   "games": 1,
   "fumbles": 0.0,
   "fumbles_lost": 0.0,
-  "receptions": 0.07,
+  "receptions": 0.06,
   "rush_2pt": 0.0,
   "rec_td": 0.0,
-  "rec_yards": 0.65
+  "rec_yards": 0.62
  },
  {
   "name": "Khalil Herbert",
@@ -13488,7 +13088,7 @@
   "pass_defended": 0.51,
   "assisted_tackle": 0.51,
   "tackle_for_loss": 0.2,
-  "solo_tackle": 1.93
+  "solo_tackle": 1.94
  },
  {
   "name": "Tommy Tremble",
@@ -13499,10 +13099,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.13,
+  "receptions": 3.51,
   "rush_2pt": 0.02,
-  "rec_td": 0.25,
-  "rec_yards": 26.69
+  "rec_td": 0.28,
+  "rec_yards": 29.94
  },
  {
   "name": "Cam Bynum",
@@ -13539,7 +13139,7 @@
   "pass_defended": 0.06,
   "assisted_tackle": 1.53,
   "tackle_for_loss": 0.06,
-  "solo_tackle": 1.41
+  "solo_tackle": 1.4
  },
  {
   "name": "Brandin Echols",
@@ -13572,7 +13172,7 @@
   "games": 1,
   "sack": 0.05,
   "sack_yards": 0.05,
-  "assisted_tackle": 0.76,
+  "assisted_tackle": 0.77,
   "tackle_for_loss": 0.1,
   "solo_tackle": 0.67
  },
@@ -13584,13 +13184,13 @@
   "season": "2026",
   "games": 1,
   "fumbles": 0.1,
-  "fumbles_lost": 0.05,
-  "receptions": 2.85,
+  "fumbles_lost": 0.04,
+  "receptions": 2.86,
   "rush_2pt": 0.03,
   "rec_td": 0.11,
-  "rec_yards": 16.47,
+  "rec_yards": 16.49,
   "rush_td": 0.31,
-  "rush_yards": 34.49
+  "rush_yards": 34.43
  },
  {
   "name": "Greg Dulcich",
@@ -13601,10 +13201,10 @@
   "games": 1,
   "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 2.76,
+  "receptions": 2.77,
   "rush_2pt": 0.01,
   "rec_td": 0.08,
-  "rec_yards": 25.81
+  "rec_yards": 26.22
  },
  {
   "name": "Brock Purdy",
@@ -13613,15 +13213,15 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.4,
+  "fumbles": 0.41,
   "fumbles_lost": 0.18,
   "pass_2pt": 0.12,
-  "pass_int": 0.52,
-  "pass_td": 2.24,
-  "pass_yards": 248.6,
+  "pass_int": 0.53,
+  "pass_td": 2.2,
+  "pass_yards": 252.3,
   "rush_2pt": 0.02,
-  "rush_td": 0.26,
-  "rush_yards": 25.05
+  "rush_td": 0.25,
+  "rush_yards": 24.73
  },
  {
   "name": "Ronnie Rivers",
@@ -13637,7 +13237,7 @@
   "rec_td": 0.0,
   "rec_yards": 0.57,
   "rush_td": 0.01,
-  "rush_yards": 1.91
+  "rush_yards": 1.9
  },
  {
   "name": "Jelani Woods",
@@ -13648,7 +13248,7 @@
   "games": 1,
   "receptions": 0.23,
   "rec_td": 0.01,
-  "rec_yards": 2.12
+  "rec_yards": 2.13
  },
  {
   "name": "Julius Chestnut",
@@ -13662,25 +13262,9 @@
   "receptions": 0.06,
   "rush_2pt": 0.0,
   "rec_td": 0.0,
-  "rec_yards": 0.47,
+  "rec_yards": 0.45,
   "rush_td": 0.01,
-  "rush_yards": 2.58
- },
- {
-  "name": "Josh Jobe",
-  "position": "DB",
-  "team": "SEA",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumble_recovered": 0.06,
-  "interception": 0.06,
-  "pass_defended": 0.76,
-  "sack": 0.06,
-  "sack_yards": 0.35,
-  "assisted_tackle": 0.7,
-  "tackle_for_loss": 0.29,
-  "solo_tackle": 2.79
+  "rush_yards": 2.76
  },
  {
   "name": "Jaquan Brisker",
@@ -13696,19 +13280,6 @@
   "sack_yards": 0.27,
   "assisted_tackle": 3.24,
   "solo_tackle": 2.7
- },
- {
-  "name": "Otito Ogbonnia",
-  "position": "DL",
-  "team": "DAL",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "sack": 0.06,
-  "sack_yards": 0.12,
-  "assisted_tackle": 1.36,
-  "tackle_for_loss": 0.19,
-  "solo_tackle": 1.48
  },
  {
   "name": "Jordan Jackson",
@@ -13771,10 +13342,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 2.93,
+  "receptions": 2.94,
   "rush_2pt": 0.01,
   "rec_td": 0.23,
-  "rec_yards": 41.04
+  "rec_yards": 40.61
  },
  {
   "name": "Emmanuel Forbes Jr.",
@@ -13785,7 +13356,7 @@
   "games": 1,
   "interception": 0.06,
   "pass_defended": 0.06,
-  "assisted_tackle": 2.12,
+  "assisted_tackle": 2.11,
   "tackle_for_loss": 0.06,
   "solo_tackle": 0.11
  },
@@ -13952,12 +13523,12 @@
   "games": 1,
   "fumbles": 0.07,
   "fumbles_lost": 0.03,
-  "receptions": 0.93,
+  "receptions": 0.92,
   "rush_2pt": 0.01,
   "rec_td": 0.06,
-  "rec_yards": 7.34,
+  "rec_yards": 7.26,
   "rush_td": 0.24,
-  "rush_yards": 30.86
+  "rush_yards": 31.28
  },
  {
   "name": "Caleb Williams",
@@ -13988,7 +13559,7 @@
   "receptions": 1.22,
   "rush_2pt": 0.01,
   "rec_td": 0.12,
-  "rec_yards": 19.18,
+  "rec_yards": 19.22,
   "rush_td": 0.0,
   "rush_yards": 0.13
  },
@@ -14018,11 +13589,11 @@
   "forced_fumble": 0.05,
   "fumble_recovered": 0.05,
   "pass_defended": 0.1,
-  "sack": 0.4,
-  "sack_yards": 1.81,
-  "assisted_tackle": 0.95,
+  "sack": 0.41,
+  "sack_yards": 1.82,
+  "assisted_tackle": 0.96,
   "tackle_for_loss": 0.33,
-  "solo_tackle": 0.95
+  "solo_tackle": 0.96
  },
  {
   "name": "Dallas Turner",
@@ -14035,10 +13606,10 @@
   "fumble_recovered": 0.11,
   "pass_defended": 0.22,
   "sack": 0.74,
-  "sack_yards": 2.79,
+  "sack_yards": 2.78,
   "assisted_tackle": 0.82,
   "tackle_for_loss": 0.71,
-  "solo_tackle": 1.92
+  "solo_tackle": 1.91
  },
  {
   "name": "McKinnley Jackson",
@@ -14147,9 +13718,9 @@
   "forced_fumble": 0.05,
   "sack": 0.2,
   "sack_yards": 0.05,
-  "assisted_tackle": 1.37,
+  "assisted_tackle": 1.38,
   "tackle_for_loss": 0.2,
-  "solo_tackle": 0.76
+  "solo_tackle": 0.77
  },
  {
   "name": "Charles Woods",
@@ -14184,12 +13755,12 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 4.59,
+  "receptions": 4.52,
   "rush_2pt": 0.03,
-  "rec_td": 0.4,
-  "rec_yards": 64.76,
+  "rec_td": 0.39,
+  "rec_yards": 63.74,
   "rush_td": 0.0,
-  "rush_yards": 0.49
+  "rush_yards": 0.5
  },
  {
   "name": "Ollie Gordon II",
@@ -14203,9 +13774,9 @@
   "receptions": 1.79,
   "rush_2pt": 0.02,
   "rec_td": 0.05,
-  "rec_yards": 8.22,
-  "rush_td": 0.36,
-  "rush_yards": 56.89
+  "rec_yards": 8.35,
+  "rush_td": 0.37,
+  "rush_yards": 57.84
  },
  {
   "name": "Mason Taylor",
@@ -14219,7 +13790,7 @@
   "receptions": 2.51,
   "rush_2pt": 0.01,
   "rec_td": 0.16,
-  "rec_yards": 23.56
+  "rec_yards": 23.64
  },
  {
   "name": "Jimmy Horn Jr.",
@@ -14244,12 +13815,12 @@
   "games": 1,
   "fumbles": 0.05,
   "fumbles_lost": 0.02,
-  "receptions": 5.3,
+  "receptions": 5.15,
   "rush_2pt": 0.03,
-  "rec_td": 0.32,
-  "rec_yards": 74.74,
+  "rec_td": 0.33,
+  "rec_yards": 72.65,
   "rush_td": 0.0,
-  "rush_yards": 0.27
+  "rush_yards": 0.28
  },
  {
   "name": "TreVeyon Henderson",
@@ -14263,9 +13834,9 @@
   "receptions": 0.71,
   "rush_2pt": 0.0,
   "rec_td": 0.03,
-  "rec_yards": 3.84,
+  "rec_yards": 3.81,
   "rush_td": 0.05,
-  "rush_yards": 15.78
+  "rush_yards": 15.9
  },
  {
   "name": "Isaac TeSlaa",
@@ -14275,11 +13846,11 @@
   "season": "2026",
   "games": 1,
   "fumbles": 0.01,
-  "fumbles_lost": 0.01,
-  "receptions": 1.09,
+  "fumbles_lost": 0.0,
+  "receptions": 0.94,
   "rush_2pt": 0.01,
-  "rec_td": 0.11,
-  "rec_yards": 19.88,
+  "rec_td": 0.09,
+  "rec_yards": 17.15,
   "rush_td": 0.0,
   "rush_yards": 0.24
  },
@@ -14295,7 +13866,7 @@
   "receptions": 0.66,
   "rush_2pt": 0.01,
   "rec_td": 0.11,
-  "rec_yards": 14.13,
+  "rec_yards": 14.04,
   "rush_td": 0.0,
   "rush_yards": 0.13
  },
@@ -14321,14 +13892,14 @@
   "season": "2026",
   "games": 1,
   "forced_fumble": 0.09,
-  "fumble_recovered": 0.05,
-  "interception": 0.05,
+  "fumble_recovered": 0.04,
+  "interception": 0.04,
   "pass_defended": 0.27,
-  "sack": 0.05,
+  "sack": 0.04,
   "sack_yards": 0.27,
   "assisted_tackle": 1.44,
   "tackle_for_loss": 0.09,
-  "solo_tackle": 2.17
+  "solo_tackle": 2.15
  },
  {
   "name": "Abdul Carter",
@@ -14352,14 +13923,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "forced_fumble": 0.05,
+  "forced_fumble": 0.04,
   "interception": 0.09,
-  "pass_defended": 0.23,
-  "sack": 0.05,
+  "pass_defended": 0.22,
+  "sack": 0.04,
   "sack_yards": 0.27,
   "assisted_tackle": 1.8,
-  "tackle_for_loss": 0.14,
-  "solo_tackle": 2.26
+  "tackle_for_loss": 0.13,
+  "solo_tackle": 2.24
  },
  {
   "name": "Josaiah Stewart",
@@ -14369,8 +13940,8 @@
   "season": "2026",
   "games": 1,
   "sack": 0.22,
-  "assisted_tackle": 1.84,
-  "tackle_for_loss": 0.45,
+  "assisted_tackle": 1.83,
+  "tackle_for_loss": 0.44,
   "solo_tackle": 0.67
  },
  {
@@ -14395,7 +13966,7 @@
   "games": 1,
   "forced_fumble": 0.05,
   "sack": 0.34,
-  "assisted_tackle": 0.98,
+  "assisted_tackle": 0.99,
   "tackle_for_loss": 0.52,
   "solo_tackle": 1.09
  },
@@ -14437,9 +14008,9 @@
   "forced_fumble": 0.05,
   "interception": 0.1,
   "pass_defended": 0.19,
-  "assisted_tackle": 2.0,
+  "assisted_tackle": 2.01,
   "tackle_for_loss": 0.05,
-  "solo_tackle": 1.81
+  "solo_tackle": 1.82
  },
  {
   "name": "Ty Hamilton",
@@ -14558,12 +14129,12 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.01,
-  "fumbles_lost": 0.0,
-  "receptions": 1.39,
-  "rush_2pt": 0.01,
-  "rec_td": 0.16,
-  "rec_yards": 16.35
+  "fumbles": 0.02,
+  "fumbles_lost": 0.01,
+  "receptions": 2.09,
+  "rush_2pt": 0.02,
+  "rec_td": 0.24,
+  "rec_yards": 23.93
  },
  {
   "name": "Elijah Williams",
@@ -14587,7 +14158,7 @@
   "games": 1,
   "receptions": 0.98,
   "rec_td": 0.07,
-  "rec_yards": 11.58
+  "rec_yards": 11.6
  },
  {
   "name": "Fernando Mendoza",
@@ -14600,10 +14171,10 @@
   "fumbles_lost": 0.2,
   "pass_2pt": 0.07,
   "pass_int": 0.53,
-  "pass_td": 2.0,
+  "pass_td": 1.9,
   "pass_yards": 254.53,
   "rush_2pt": 0.01,
-  "rush_td": 0.23,
+  "rush_td": 0.22,
   "rush_yards": 19.44
  },
  {
@@ -14618,7 +14189,7 @@
   "receptions": 3.38,
   "rush_2pt": 0.01,
   "rec_td": 0.08,
-  "rec_yards": 36.41,
+  "rec_yards": 36.48,
   "rush_td": 0.0,
   "rush_yards": 0.25
  },
@@ -14631,12 +14202,12 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.14,
+  "receptions": 2.91,
   "rush_2pt": 0.01,
-  "rec_td": 0.26,
-  "rec_yards": 42.58,
+  "rec_td": 0.25,
+  "rec_yards": 39.67,
   "rush_td": 0.01,
-  "rush_yards": 1.27
+  "rush_yards": 1.28
  },
  {
   "name": "Nicholas Singleton",
@@ -14650,9 +14221,9 @@
   "receptions": 0.04,
   "rush_2pt": 0.0,
   "rec_td": 0.0,
-  "rec_yards": 0.35,
+  "rec_yards": 0.33,
   "rush_td": 0.02,
-  "rush_yards": 2.94
+  "rush_yards": 3.14
  },
  {
   "name": "Bauer Sharp",
@@ -14677,7 +14248,7 @@
   "receptions": 2.06,
   "rush_2pt": 0.01,
   "rec_td": 0.1,
-  "rec_yards": 26.3,
+  "rec_yards": 26.72,
   "rush_td": 0.0,
   "rush_yards": 0.18
  },
@@ -14706,7 +14277,7 @@
   "fumbles_lost": 0.01,
   "receptions": 1.38,
   "rush_2pt": 0.01,
-  "rec_td": 0.08,
+  "rec_td": 0.07,
   "rec_yards": 17.53
  },
  {
@@ -14718,12 +14289,12 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.71,
+  "receptions": 0.72,
   "rush_2pt": 0.0,
   "rec_td": 0.03,
-  "rec_yards": 6.17,
+  "rec_yards": 6.12,
   "rush_td": 0.0,
-  "rush_yards": 0.09
+  "rush_yards": 0.08
  },
  {
   "name": "Emmanuel McNeil-Warren",
@@ -14764,10 +14335,10 @@
   "games": 1,
   "fumbles": 0.0,
   "fumbles_lost": 0.0,
-  "receptions": 0.54,
+  "receptions": 0.55,
   "rush_2pt": 0.0,
   "rec_td": 0.02,
-  "rec_yards": 3.65
+  "rec_yards": 3.62
  },
  {
   "name": "Kaytron Allen",
@@ -14780,10 +14351,10 @@
   "fumbles_lost": 0.02,
   "receptions": 0.61,
   "rush_2pt": 0.01,
-  "rec_td": 0.02,
-  "rec_yards": 5.23,
+  "rec_td": 0.03,
+  "rec_yards": 5.32,
   "rush_td": 0.09,
-  "rush_yards": 15.77
+  "rush_yards": 16.03
  },
  {
   "name": "Bryce Lance",
@@ -14797,7 +14368,7 @@
   "receptions": 0.06,
   "rush_2pt": 0.0,
   "rec_td": 0.01,
-  "rec_yards": 0.68
+  "rec_yards": 0.66
  },
  {
   "name": "Gabe Jacas",
@@ -14835,9 +14406,9 @@
   "forced_fumble": 0.1,
   "interception": 0.19,
   "pass_defended": 0.29,
-  "assisted_tackle": 2.24,
+  "assisted_tackle": 2.25,
   "tackle_for_loss": 0.14,
-  "solo_tackle": 2.28
+  "solo_tackle": 2.3
  },
  {
   "name": "Zakee Wheatley",
@@ -14885,8 +14456,8 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "assisted_tackle": 0.5,
-  "tackle_for_loss": 0.05,
+  "assisted_tackle": 0.49,
+  "tackle_for_loss": 0.04,
   "solo_tackle": 0.63
  },
  {
@@ -14910,8 +14481,8 @@
   "season": "2026",
   "games": 1,
   "receptions": 0.09,
-  "rec_td": 0.01,
-  "rec_yards": 0.93
+  "rec_td": 0.0,
+  "rec_yards": 0.91
  },
  {
   "name": "James Thompson Jr.",
@@ -14935,7 +14506,7 @@
   "interception": 0.05,
   "pass_defended": 0.05,
   "assisted_tackle": 0.21,
-  "solo_tackle": 0.41
+  "solo_tackle": 0.42
  },
  {
   "name": "Malcolm DeWalt IV",
@@ -14969,7 +14540,7 @@
   "season": "2026",
   "games": 1,
   "sack": 0.05,
-  "sack_yards": 5.75,
+  "sack_yards": 5.78,
   "assisted_tackle": 0.05,
   "tackle_for_loss": 0.05,
   "solo_tackle": 0.16
@@ -14995,9 +14566,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 0.28,
-  "rec_td": 0.03,
-  "rec_yards": 2.91
+  "receptions": 0.08,
+  "rec_td": 0.01,
+  "rec_yards": 0.83
  },
  {
   "name": "Jonathan Jones",
@@ -15006,8 +14577,8 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "interception": 0.05,
-  "pass_defended": 0.86,
+  "interception": 0.04,
+  "pass_defended": 0.85,
   "assisted_tackle": 0.27,
   "solo_tackle": 0.27
  },
@@ -15026,22 +14597,6 @@
   "rec_yards": 25.73,
   "rush_td": 0.01,
   "rush_yards": 1.2
- },
- {
-  "name": "Myles Garrett",
-  "position": "DL",
-  "team": "LAR",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "forced_fumble": 0.17,
-  "fumble_recovered": 0.06,
-  "pass_defended": 0.06,
-  "sack": 0.45,
-  "sack_yards": 4.68,
-  "assisted_tackle": 0.39,
-  "tackle_for_loss": 0.5,
-  "solo_tackle": 1.0
  },
  {
   "name": "Derek Barnett",
@@ -15097,9 +14652,9 @@
   "pass_defended": 0.23,
   "sack": 0.09,
   "sack_yards": 0.57,
-  "assisted_tackle": 4.88,
+  "assisted_tackle": 4.86,
   "tackle_for_loss": 0.34,
-  "solo_tackle": 4.02
+  "solo_tackle": 4.0
  },
  {
   "name": "Nathan Shepherd",
@@ -15162,7 +14717,7 @@
   "fumble_recovered": 0.06,
   "pass_defended": 0.06,
   "sack": 0.18,
-  "sack_yards": 2.86,
+  "sack_yards": 2.85,
   "assisted_tackle": 0.61,
   "tackle_for_loss": 0.49,
   "solo_tackle": 0.91
@@ -15179,7 +14734,7 @@
   "receptions": 4.45,
   "rush_2pt": 0.02,
   "rec_td": 0.36,
-  "rec_yards": 44.34
+  "rec_yards": 44.4
  },
  {
   "name": "Dre'Mont Jones",
@@ -15394,10 +14949,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 2.88,
+  "receptions": 2.89,
   "rush_2pt": 0.01,
   "rec_td": 0.16,
-  "rec_yards": 22.9
+  "rec_yards": 22.94
  },
  {
   "name": "Brandon Jones",
@@ -15437,9 +14992,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 0.04,
-  "rec_td": 0.0,
-  "rec_yards": 0.43
+  "receptions": 0.92,
+  "rec_td": 0.07,
+  "rec_yards": 10.11
  },
  {
   "name": "LaCale London",
@@ -15479,7 +15034,7 @@
   "pass_defended": 0.13,
   "sack": 0.19,
   "sack_yards": 1.15,
-  "assisted_tackle": 1.09,
+  "assisted_tackle": 1.08,
   "tackle_for_loss": 0.13,
   "solo_tackle": 0.83
  },
@@ -15492,12 +15047,12 @@
   "games": 1,
   "fumbles": 0.18,
   "fumbles_lost": 0.08,
-  "receptions": 3.67,
-  "rush_2pt": 0.06,
+  "receptions": 3.56,
+  "rush_2pt": 0.07,
   "rec_td": 0.14,
-  "rec_yards": 19.8,
-  "rush_td": 0.68,
-  "rush_yards": 67.26
+  "rec_yards": 19.24,
+  "rush_td": 0.73,
+  "rush_yards": 69.89
  },
  {
   "name": "Pat Surtain II",
@@ -15547,7 +15102,7 @@
   "season": "2026",
   "games": 1,
   "pass_defended": 0.05,
-  "assisted_tackle": 0.76,
+  "assisted_tackle": 0.77,
   "solo_tackle": 0.81
  },
  {
@@ -15589,7 +15144,7 @@
   "receptions": 0.7,
   "rush_2pt": 0.0,
   "rec_td": 0.06,
-  "rec_yards": 10.44
+  "rec_yards": 10.6
  },
  {
   "name": "Tyler Goodson",
@@ -15598,14 +15153,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.06,
+  "fumbles": 0.07,
   "fumbles_lost": 0.03,
-  "receptions": 1.08,
-  "rush_2pt": 0.01,
-  "rec_td": 0.07,
-  "rec_yards": 7.2,
-  "rush_td": 0.05,
-  "rush_yards": 22.93
+  "receptions": 1.38,
+  "rush_2pt": 0.02,
+  "rec_td": 0.09,
+  "rec_yards": 9.36,
+  "rush_td": 0.06,
+  "rush_yards": 24.31
  },
  {
   "name": "Tyler Badie",
@@ -15616,12 +15171,12 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.01,
-  "receptions": 0.54,
+  "receptions": 0.53,
   "rush_2pt": 0.0,
   "rec_td": 0.02,
-  "rec_yards": 4.49,
+  "rec_yards": 4.42,
   "rush_td": 0.02,
-  "rush_yards": 4.18
+  "rush_yards": 4.26
  },
  {
   "name": "Velus Jones Jr.",
@@ -15632,12 +15187,12 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.26,
+  "receptions": 0.25,
   "rush_2pt": 0.0,
   "rec_td": 0.01,
-  "rec_yards": 1.97,
+  "rec_yards": 1.95,
   "rush_td": 0.04,
-  "rush_yards": 5.13
+  "rush_yards": 5.2
  },
  {
   "name": "John Ridgeway III",
@@ -15676,7 +15231,7 @@
   "games": 1,
   "sack": 0.09,
   "assisted_tackle": 0.99,
-  "tackle_for_loss": 0.14,
+  "tackle_for_loss": 0.13,
   "solo_tackle": 0.81
  },
  {
@@ -15733,7 +15288,7 @@
   "interception": 0.11,
   "pass_defended": 0.11,
   "assisted_tackle": 0.22,
-  "solo_tackle": 0.45
+  "solo_tackle": 0.44
  },
  {
   "name": "Trent McDuffie",
@@ -15746,10 +15301,10 @@
   "interception": 0.17,
   "pass_defended": 0.5,
   "sack": 0.11,
-  "sack_yards": 0.45,
+  "sack_yards": 0.44,
   "assisted_tackle": 0.72,
   "tackle_for_loss": 0.22,
-  "solo_tackle": 2.34
+  "solo_tackle": 2.33
  },
  {
   "name": "Sam Williams",
@@ -15770,9 +15325,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumble_recovered": 0.05,
-  "assisted_tackle": 0.5,
-  "tackle_for_loss": 0.05,
+  "fumble_recovered": 0.04,
+  "assisted_tackle": 0.49,
+  "tackle_for_loss": 0.04,
   "solo_tackle": 0.63
  },
  {
@@ -15828,7 +15383,7 @@
   "receptions": 0.04,
   "rush_2pt": 0.0,
   "rec_td": 0.0,
-  "rec_yards": 0.47
+  "rec_yards": 0.46
  },
  {
   "name": "Anthony Richardson Sr.",
@@ -15841,10 +15396,10 @@
   "fumbles_lost": 0.14,
   "pass_2pt": 0.05,
   "pass_int": 0.96,
-  "pass_td": 0.67,
+  "pass_td": 0.66,
   "pass_yards": 182.37,
   "rush_2pt": 0.02,
-  "rush_td": 0.34,
+  "rush_td": 0.33,
   "rush_yards": 33.18
  },
  {
@@ -15854,15 +15409,15 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.3,
-  "fumbles_lost": 0.13,
+  "fumbles": 0.32,
+  "fumbles_lost": 0.14,
   "pass_2pt": 0.04,
   "pass_int": 0.61,
-  "pass_td": 0.47,
-  "pass_yards": 136.3,
+  "pass_td": 0.49,
+  "pass_yards": 135.15,
   "rush_2pt": 0.01,
-  "rush_td": 0.07,
-  "rush_yards": 13.28
+  "rush_td": 0.09,
+  "rush_yards": 17.09
  },
  {
   "name": "Will Anderson Jr.",
@@ -15871,14 +15426,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "forced_fumble": 0.11,
+  "forced_fumble": 0.1,
   "fumble_recovered": 0.05,
-  "pass_defended": 0.11,
-  "sack": 0.79,
-  "sack_yards": 3.1,
-  "assisted_tackle": 1.16,
-  "tackle_for_loss": 0.95,
-  "solo_tackle": 2.52
+  "pass_defended": 0.1,
+  "sack": 0.78,
+  "sack_yards": 3.09,
+  "assisted_tackle": 1.15,
+  "tackle_for_loss": 0.94,
+  "solo_tackle": 2.51
  },
  {
   "name": "Cade Stover",
@@ -15892,7 +15447,7 @@
   "receptions": 0.05,
   "rush_2pt": 0.0,
   "rec_td": 0.0,
-  "rec_yards": 0.39,
+  "rec_yards": 0.38,
   "rush_td": 0.0,
   "rush_yards": 0.4
  },
@@ -15907,9 +15462,9 @@
   "fumble_recovered": 0.06,
   "interception": 0.06,
   "pass_defended": 0.11,
-  "assisted_tackle": 1.79,
+  "assisted_tackle": 1.78,
   "tackle_for_loss": 0.5,
-  "solo_tackle": 2.41
+  "solo_tackle": 2.4
  },
  {
   "name": "Trey Smack",
@@ -15928,9 +15483,9 @@
   "games": 1,
   "sack": 0.34,
   "sack_yards": 1.31,
-  "assisted_tackle": 0.79,
+  "assisted_tackle": 0.78,
   "tackle_for_loss": 0.16,
-  "solo_tackle": 0.53
+  "solo_tackle": 0.52
  },
  {
   "name": "Jonnu Smith",
@@ -15941,10 +15496,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 2.97,
+  "receptions": 2.89,
   "rush_2pt": 0.01,
   "rec_td": 0.14,
-  "rec_yards": 34.24
+  "rec_yards": 33.25
  },
  {
   "name": "Tremon Smith",
@@ -15954,7 +15509,7 @@
   "season": "2026",
   "games": 1,
   "interception": 0.05,
-  "pass_defended": 0.79,
+  "pass_defended": 0.78,
   "assisted_tackle": 0.21,
   "solo_tackle": 0.21
  },
@@ -15970,7 +15525,7 @@
   "receptions": 0.09,
   "rush_2pt": 0.0,
   "rec_td": 0.01,
-  "rec_yards": 0.78
+  "rec_yards": 0.77
  },
  {
   "name": "Nick Niemann",
@@ -16003,10 +15558,10 @@
   "games": 1,
   "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 2.2,
-  "rush_2pt": 0.02,
+  "receptions": 2.16,
+  "rush_2pt": 0.01,
   "rec_td": 0.24,
-  "rec_yards": 28.49
+  "rec_yards": 28.02
  },
  {
   "name": "Kitan Oladapo",
@@ -16027,13 +15582,13 @@
   "season": "2026",
   "games": 1,
   "fumbles": 0.06,
-  "fumbles_lost": 0.03,
-  "receptions": 4.59,
+  "fumbles_lost": 0.02,
+  "receptions": 4.46,
   "rush_2pt": 0.03,
-  "rec_td": 0.42,
-  "rec_yards": 84.43,
+  "rec_td": 0.4,
+  "rec_yards": 81.99,
   "rush_td": 0.01,
-  "rush_yards": 0.93
+  "rush_yards": 0.96
  },
  {
   "name": "Anthony Campbell",
@@ -16059,7 +15614,7 @@
   "receptions": 0.41,
   "rush_2pt": 0.0,
   "rec_td": 0.03,
-  "rec_yards": 3.25
+  "rec_yards": 3.19
  },
  {
   "name": "Tanner Arkin",
@@ -16070,7 +15625,7 @@
   "games": 1,
   "receptions": 0.04,
   "rec_td": 0.0,
-  "rec_yards": 0.48
+  "rec_yards": 0.47
  },
  {
   "name": "Ka'imi Fairbairn",
@@ -16089,10 +15644,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.86,
+  "receptions": 0.84,
   "rush_2pt": 0.01,
   "rec_td": 0.09,
-  "rec_yards": 7.13
+  "rec_yards": 7.01
  },
  {
   "name": "Xavier McKinney",
@@ -16106,10 +15661,10 @@
   "interception": 0.39,
   "pass_defended": 0.56,
   "sack": 0.17,
-  "sack_yards": 0.34,
-  "assisted_tackle": 1.68,
+  "sack_yards": 0.33,
+  "assisted_tackle": 1.67,
   "tackle_for_loss": 0.17,
-  "solo_tackle": 2.8
+  "solo_tackle": 2.79
  },
  {
   "name": "Kristian Welch",
@@ -16134,7 +15689,7 @@
   "pass_defended": 0.84,
   "assisted_tackle": 0.37,
   "tackle_for_loss": 0.05,
-  "solo_tackle": 2.0
+  "solo_tackle": 1.99
  },
  {
   "name": "Reed Blankenship",
@@ -16144,11 +15699,11 @@
   "season": "2026",
   "games": 1,
   "fumble_recovered": 0.05,
-  "interception": 0.11,
+  "interception": 0.1,
   "pass_defended": 0.26,
-  "assisted_tackle": 2.26,
+  "assisted_tackle": 2.25,
   "tackle_for_loss": 0.16,
-  "solo_tackle": 2.73
+  "solo_tackle": 2.72
  },
  {
   "name": "Henry To'oTo'o",
@@ -16163,9 +15718,9 @@
   "pass_defended": 0.21,
   "sack": 0.08,
   "sack_yards": 0.47,
-  "assisted_tackle": 1.94,
-  "tackle_for_loss": 0.32,
-  "solo_tackle": 1.47
+  "assisted_tackle": 1.93,
+  "tackle_for_loss": 0.31,
+  "solo_tackle": 1.46
  },
  {
   "name": "Emari Demercado",
@@ -16176,12 +15731,12 @@
   "games": 1,
   "fumbles": 0.08,
   "fumbles_lost": 0.03,
-  "receptions": 0.99,
+  "receptions": 0.98,
   "rush_2pt": 0.01,
   "rec_td": 0.05,
-  "rec_yards": 4.86,
-  "rush_td": 0.21,
-  "rush_yards": 36.62
+  "rec_yards": 4.78,
+  "rush_td": 0.22,
+  "rush_yards": 37.34
  },
  {
   "name": "Woody Marks",
@@ -16192,12 +15747,12 @@
   "games": 1,
   "fumbles": 0.14,
   "fumbles_lost": 0.06,
-  "receptions": 1.89,
+  "receptions": 1.86,
   "rush_2pt": 0.01,
   "rec_td": 0.06,
-  "rec_yards": 10.28,
+  "rec_yards": 10.11,
   "rush_td": 0.23,
-  "rush_yards": 53.29
+  "rush_yards": 54.34
  },
  {
   "name": "Jaylin Smith",
@@ -16221,7 +15776,7 @@
   "fumble_recovered": 0.05,
   "assisted_tackle": 0.58,
   "tackle_for_loss": 0.26,
-  "solo_tackle": 0.74
+  "solo_tackle": 0.73
  },
  {
   "name": "Kamari Ramsey",
@@ -16254,11 +15809,11 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 0.38,
-  "rec_td": 0.03,
-  "rec_yards": 5.06,
+  "receptions": 0.28,
+  "rec_td": 0.02,
+  "rec_yards": 3.69,
   "rush_td": 0.0,
-  "rush_yards": 0.21
+  "rush_yards": 0.22
  },
  {
   "name": "Xavier Hutchinson",
@@ -16269,12 +15824,12 @@
   "games": 1,
   "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 2.18,
+  "receptions": 2.15,
   "rush_2pt": 0.01,
-  "rec_td": 0.17,
-  "rec_yards": 25.19,
+  "rec_td": 0.16,
+  "rec_yards": 24.78,
   "rush_td": 0.0,
-  "rush_yards": 0.32
+  "rush_yards": 0.33
  },
  {
   "name": "Ty'Ron Hopper",
@@ -16285,9 +15840,9 @@
   "games": 1,
   "interception": 0.11,
   "sack": 0.11,
-  "assisted_tackle": 1.4,
+  "assisted_tackle": 1.39,
   "tackle_for_loss": 0.17,
-  "solo_tackle": 1.4
+  "solo_tackle": 1.39
  },
  {
   "name": "Kaleb Johnson",
@@ -16296,14 +15851,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.01,
+  "fumbles": 0.02,
   "fumbles_lost": 0.01,
   "receptions": 0.07,
   "rush_2pt": 0.0,
   "rec_td": 0.0,
-  "rec_yards": 0.77,
+  "rec_yards": 0.75,
   "rush_td": 0.03,
-  "rush_yards": 5.18
+  "rush_yards": 5.37
  },
  {
   "name": "Barryn Sorrell",
@@ -16318,7 +15873,7 @@
   "sack_yards": 1.06,
   "assisted_tackle": 1.23,
   "tackle_for_loss": 0.22,
-  "solo_tackle": 1.46
+  "solo_tackle": 1.45
  },
  {
   "name": "Collin Oliver",
@@ -16354,7 +15909,7 @@
   "fumble_recovered": 0.05,
   "assisted_tackle": 0.58,
   "tackle_for_loss": 0.05,
-  "solo_tackle": 0.53
+  "solo_tackle": 0.52
  },
  {
   "name": "Dani Dennis-Sutton",
@@ -16366,8 +15921,8 @@
   "fumble_recovered": 0.06,
   "sack": 0.25,
   "assisted_tackle": 0.84,
-  "tackle_for_loss": 0.34,
-  "solo_tackle": 1.4
+  "tackle_for_loss": 0.33,
+  "solo_tackle": 1.39
  },
  {
   "name": "Danielle Hunter",
@@ -16376,11 +15931,11 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "forced_fumble": 0.11,
+  "forced_fumble": 0.1,
   "pass_defended": 0.16,
-  "sack": 0.45,
-  "sack_yards": 3.78,
-  "assisted_tackle": 0.79,
+  "sack": 0.44,
+  "sack_yards": 3.77,
+  "assisted_tackle": 0.78,
   "tackle_for_loss": 0.42,
   "solo_tackle": 1.31
  },
@@ -16393,10 +15948,10 @@
   "games": 1,
   "forced_fumble": 0.05,
   "sack": 0.26,
-  "sack_yards": 1.21,
+  "sack_yards": 1.2,
   "assisted_tackle": 0.63,
   "tackle_for_loss": 0.47,
-  "solo_tackle": 1.47
+  "solo_tackle": 1.46
  },
  {
   "name": "Dalton Schultz",
@@ -16407,10 +15962,10 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 3.26,
+  "receptions": 3.21,
   "rush_2pt": 0.01,
   "rec_td": 0.14,
-  "rec_yards": 29.9
+  "rec_yards": 29.41
  },
  {
   "name": "Josh Jacobs",
@@ -16421,12 +15976,12 @@
   "games": 1,
   "fumbles": 0.2,
   "fumbles_lost": 0.09,
-  "receptions": 2.78,
-  "rush_2pt": 0.04,
-  "rec_td": 0.17,
-  "rec_yards": 20.28,
-  "rush_td": 0.6,
-  "rush_yards": 57.05
+  "receptions": 2.7,
+  "rush_2pt": 0.05,
+  "rec_td": 0.16,
+  "rec_yards": 19.69,
+  "rush_td": 0.61,
+  "rush_yards": 59.1
  },
  {
   "name": "Keisean Nixon",
@@ -16437,12 +15992,12 @@
   "games": 1,
   "forced_fumble": 0.05,
   "fumble_recovered": 0.05,
-  "interception": 0.11,
+  "interception": 0.1,
   "pass_defended": 0.47,
   "sack": 0.05,
-  "assisted_tackle": 1.32,
+  "assisted_tackle": 1.31,
   "tackle_for_loss": 0.42,
-  "solo_tackle": 3.16
+  "solo_tackle": 3.15
  },
  {
   "name": "Micah Parsons",
@@ -16454,10 +16009,10 @@
   "forced_fumble": 0.11,
   "pass_defended": 0.06,
   "sack": 0.28,
-  "sack_yards": 2.91,
-  "assisted_tackle": 0.73,
+  "sack_yards": 2.9,
+  "assisted_tackle": 0.72,
   "tackle_for_loss": 0.28,
-  "solo_tackle": 0.9
+  "solo_tackle": 0.89
  },
  {
   "name": "Naquan Jones",
@@ -16468,7 +16023,7 @@
   "games": 1,
   "sack": 0.05,
   "sack_yards": 0.05,
-  "assisted_tackle": 0.11,
+  "assisted_tackle": 0.1,
   "tackle_for_loss": 0.05,
   "solo_tackle": 0.05
  },
@@ -16481,9 +16036,9 @@
   "games": 1,
   "sack": 0.26,
   "sack_yards": 0.05,
-  "assisted_tackle": 0.53,
-  "tackle_for_loss": 0.32,
-  "solo_tackle": 0.79
+  "assisted_tackle": 0.52,
+  "tackle_for_loss": 0.31,
+  "solo_tackle": 0.78
  },
  {
   "name": "Mazi Smith",
@@ -16509,21 +16064,7 @@
   "interception": 0.06,
   "pass_defended": 0.28,
   "assisted_tackle": 0.67,
-  "solo_tackle": 1.01
- },
- {
-  "name": "Nikko Remigio",
-  "position": "WR",
-  "team": "HOU",
-  "source": "sleeper_rotowire_ros",
-  "season": "2026",
-  "games": 1,
-  "fumbles": 0.0,
-  "fumbles_lost": 0.0,
-  "receptions": 0.06,
-  "rush_2pt": 0.0,
-  "rec_td": 0.0,
-  "rec_yards": 0.65
+  "solo_tackle": 1.0
  },
  {
   "name": "Kamari Lassiter",
@@ -16534,11 +16075,11 @@
   "games": 1,
   "fumble_recovered": 0.05,
   "interception": 0.16,
-  "pass_defended": 0.79,
-  "sack": 0.11,
+  "pass_defended": 0.78,
+  "sack": 0.1,
   "assisted_tackle": 1.31,
   "tackle_for_loss": 0.42,
-  "solo_tackle": 3.26
+  "solo_tackle": 3.24
  },
  {
   "name": "Calen Bullock",
@@ -16550,10 +16091,10 @@
   "forced_fumble": 0.05,
   "fumble_recovered": 0.05,
   "interception": 0.21,
-  "pass_defended": 0.53,
-  "assisted_tackle": 1.16,
-  "tackle_for_loss": 0.11,
-  "solo_tackle": 2.52
+  "pass_defended": 0.52,
+  "assisted_tackle": 1.15,
+  "tackle_for_loss": 0.1,
+  "solo_tackle": 2.51
  },
  {
   "name": "Evan Williams",
@@ -16567,9 +16108,9 @@
   "interception": 0.22,
   "pass_defended": 0.28,
   "sack": 0.11,
-  "assisted_tackle": 2.8,
+  "assisted_tackle": 2.79,
   "tackle_for_loss": 0.17,
-  "solo_tackle": 4.48
+  "solo_tackle": 4.46
  },
  {
   "name": "Kamal Hadden",
@@ -16593,10 +16134,10 @@
   "interception": 0.06,
   "pass_defended": 0.28,
   "sack": 0.17,
-  "sack_yards": 0.9,
-  "assisted_tackle": 2.24,
-  "tackle_for_loss": 0.34,
-  "solo_tackle": 2.24
+  "sack_yards": 0.89,
+  "assisted_tackle": 2.23,
+  "tackle_for_loss": 0.33,
+  "solo_tackle": 2.23
  },
  {
   "name": "Jordan Love",
@@ -16605,15 +16146,15 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.42,
-  "fumbles_lost": 0.19,
+  "fumbles": 0.41,
+  "fumbles_lost": 0.18,
   "pass_2pt": 0.11,
-  "pass_int": 0.68,
-  "pass_td": 1.53,
-  "pass_yards": 274.83,
+  "pass_int": 0.66,
+  "pass_td": 1.47,
+  "pass_yards": 266.88,
   "rush_2pt": 0.01,
   "rush_td": 0.17,
-  "rush_yards": 11.66
+  "rush_yards": 12.08
  },
  {
   "name": "Christian Watson",
@@ -16624,12 +16165,12 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 4.17,
+  "receptions": 4.05,
   "rush_2pt": 0.04,
-  "rec_td": 0.53,
-  "rec_yards": 80.8,
+  "rec_td": 0.51,
+  "rec_yards": 78.46,
   "rush_td": 0.0,
-  "rush_yards": 0.53
+  "rush_yards": 0.55
  },
  {
   "name": "Jalen Pitre",
@@ -16639,11 +16180,11 @@
   "season": "2026",
   "games": 1,
   "forced_fumble": 0.05,
-  "interception": 0.11,
+  "interception": 0.1,
   "pass_defended": 0.42,
-  "assisted_tackle": 2.0,
+  "assisted_tackle": 1.99,
   "tackle_for_loss": 0.16,
-  "solo_tackle": 2.21
+  "solo_tackle": 2.2
  },
  {
   "name": "Chad Muma",
@@ -16654,9 +16195,9 @@
   "games": 1,
   "forced_fumble": 0.05,
   "fumble_recovered": 0.05,
-  "assisted_tackle": 0.32,
+  "assisted_tackle": 0.31,
   "tackle_for_loss": 0.05,
-  "solo_tackle": 0.32
+  "solo_tackle": 0.31
  },
  {
   "name": "Tank Dell",
@@ -16667,12 +16208,12 @@
   "games": 1,
   "fumbles": 0.02,
   "fumbles_lost": 0.01,
-  "receptions": 2.34,
+  "receptions": 2.3,
   "rush_2pt": 0.01,
   "rec_td": 0.17,
-  "rec_yards": 24.33,
+  "rec_yards": 23.93,
   "rush_td": 0.0,
-  "rush_yards": 0.23
+  "rush_yards": 0.24
  },
  {
   "name": "Lukas Van Ness",
@@ -16682,10 +16223,10 @@
   "season": "2026",
   "games": 1,
   "sack": 0.45,
-  "sack_yards": 1.85,
-  "assisted_tackle": 1.29,
+  "sack_yards": 1.84,
+  "assisted_tackle": 1.28,
   "tackle_for_loss": 0.56,
-  "solo_tackle": 2.07
+  "solo_tackle": 2.06
  },
  {
   "name": "Chris Brooks",
@@ -16696,12 +16237,12 @@
   "games": 1,
   "fumbles": 0.03,
   "fumbles_lost": 0.01,
-  "receptions": 1.32,
+  "receptions": 1.28,
   "rush_2pt": 0.0,
-  "rec_td": 0.06,
-  "rec_yards": 10.07,
-  "rush_td": 0.04,
-  "rush_yards": 9.24
+  "rec_td": 0.05,
+  "rec_yards": 9.77,
+  "rush_td": 0.05,
+  "rush_yards": 9.57
  },
  {
   "name": "Jaden Crumedy",
@@ -16711,8 +16252,8 @@
   "season": "2026",
   "games": 1,
   "sack": 0.05,
-  "sack_yards": 1.42,
-  "assisted_tackle": 0.11,
+  "sack_yards": 1.41,
+  "assisted_tackle": 0.1,
   "tackle_for_loss": 0.37,
   "solo_tackle": 0.16
  },
@@ -16724,13 +16265,13 @@
   "season": "2026",
   "games": 1,
   "fumbles": 0.03,
-  "fumbles_lost": 0.01,
-  "receptions": 2.18,
+  "fumbles_lost": 0.02,
+  "receptions": 2.69,
   "rush_2pt": 0.01,
-  "rec_td": 0.12,
-  "rec_yards": 26.2,
+  "rec_td": 0.15,
+  "rec_yards": 32.23,
   "rush_td": 0.02,
-  "rush_yards": 2.98
+  "rush_yards": 3.09
  },
  {
   "name": "Mark Redman",
@@ -16739,9 +16280,9 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "receptions": 0.89,
+  "receptions": 0.86,
   "rec_td": 0.05,
-  "rec_yards": 9.63
+  "rec_yards": 9.35
  },
  {
   "name": "Brandon Cisse",
@@ -16755,7 +16296,7 @@
   "sack": 0.14,
   "assisted_tackle": 0.84,
   "tackle_for_loss": 0.17,
-  "solo_tackle": 2.8
+  "solo_tackle": 2.79
  },
  {
   "name": "M.J. Stewart",
@@ -16766,9 +16307,9 @@
   "games": 1,
   "pass_defended": 0.05,
   "sack": 0.13,
-  "assisted_tackle": 1.68,
-  "tackle_for_loss": 0.11,
-  "solo_tackle": 1.47
+  "assisted_tackle": 1.67,
+  "tackle_for_loss": 0.1,
+  "solo_tackle": 1.46
  },
  {
   "name": "Nico Collins",
@@ -16779,12 +16320,12 @@
   "games": 1,
   "fumbles": 0.04,
   "fumbles_lost": 0.02,
-  "receptions": 4.59,
+  "receptions": 4.52,
   "rush_2pt": 0.03,
-  "rec_td": 0.45,
-  "rec_yards": 59.68,
+  "rec_td": 0.44,
+  "rec_yards": 58.69,
   "rush_td": 0.01,
-  "rush_yards": 1.05
+  "rush_yards": 1.07
  },
  {
   "name": "Christian Barmore",
@@ -16796,7 +16337,7 @@
   "forced_fumble": 0.05,
   "sack": 0.25,
   "sack_yards": 0.59,
-  "assisted_tackle": 0.35,
+  "assisted_tackle": 0.34,
   "tackle_for_loss": 0.3,
   "solo_tackle": 0.64
  },
@@ -16819,13 +16360,13 @@
   "season": "2026",
   "games": 1,
   "forced_fumble": 0.16,
-  "fumble_recovered": 0.11,
+  "fumble_recovered": 0.1,
   "pass_defended": 0.05,
-  "sack": 0.11,
+  "sack": 0.1,
   "sack_yards": 0.21,
-  "assisted_tackle": 2.37,
+  "assisted_tackle": 2.36,
   "tackle_for_loss": 0.26,
-  "solo_tackle": 2.37
+  "solo_tackle": 2.36
  },
  {
   "name": "Skyy Moore",
@@ -16836,12 +16377,12 @@
   "games": 1,
   "fumbles": 0.0,
   "fumbles_lost": 0.0,
-  "receptions": 0.18,
+  "receptions": 0.03,
   "rush_2pt": 0.0,
-  "rec_td": 0.01,
-  "rec_yards": 2.07,
+  "rec_td": 0.0,
+  "rec_yards": 0.4,
   "rush_td": 0.0,
-  "rush_yards": 0.65
+  "rush_yards": 0.67
  },
  {
   "name": "Bo Melton",
@@ -16852,12 +16393,12 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.49,
+  "receptions": 0.47,
   "rush_2pt": 0.0,
   "rec_td": 0.03,
-  "rec_yards": 6.28,
+  "rec_yards": 6.1,
   "rush_td": 0.01,
-  "rush_yards": 1.41
+  "rush_yards": 1.47
  },
  {
   "name": "Devonte Wyatt",
@@ -16868,9 +16409,9 @@
   "games": 1,
   "fumble_recovered": 0.06,
   "pass_defended": 0.17,
-  "sack": 0.34,
-  "sack_yards": 1.79,
-  "assisted_tackle": 0.73,
+  "sack": 0.33,
+  "sack_yards": 1.78,
+  "assisted_tackle": 0.72,
   "tackle_for_loss": 0.45,
   "solo_tackle": 1.06
  },
@@ -16882,10 +16423,10 @@
   "season": "2026",
   "games": 1,
   "interception": 0.05,
-  "sack": 0.11,
-  "assisted_tackle": 2.52,
-  "tackle_for_loss": 0.32,
-  "solo_tackle": 1.94
+  "sack": 0.1,
+  "assisted_tackle": 2.51,
+  "tackle_for_loss": 0.31,
+  "solo_tackle": 1.93
  },
  {
   "name": "Kayshon Boutte",
@@ -16896,10 +16437,10 @@
   "games": 1,
   "fumbles": 0.01,
   "fumbles_lost": 0.0,
-  "receptions": 0.83,
+  "receptions": 0.82,
   "rush_2pt": 0.0,
   "rec_td": 0.08,
-  "rec_yards": 12.86
+  "rec_yards": 12.64
  },
  {
   "name": "C.J. Stroud",
@@ -16908,14 +16449,14 @@
   "source": "sleeper_rotowire_ros",
   "season": "2026",
   "games": 1,
-  "fumbles": 0.4,
+  "fumbles": 0.39,
   "fumbles_lost": 0.17,
   "pass_2pt": 0.09,
-  "pass_int": 0.56,
-  "pass_td": 1.43,
-  "pass_yards": 210.39,
+  "pass_int": 0.55,
+  "pass_td": 1.4,
+  "pass_yards": 206.91,
   "rush_2pt": 0.0,
-  "rush_td": 0.07,
-  "rush_yards": 13.08
+  "rush_td": 0.08,
+  "rush_yards": 13.34
  }
 ]
